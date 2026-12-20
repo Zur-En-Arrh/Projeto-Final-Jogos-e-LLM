@@ -1,0 +1,643 @@
+{
+  "character": "Ragna",
+  "moves": [
+    {
+      "name": "HEADING",
+      "category": "normal",
+      "input": "5P",
+      "nickname": null,
+      "notes": "Quick start, short dur, main anti-air vs slow airborne",
+      "frame_data": {
+        "damage": "25",
+        "guard": "All",
+        "startup": "5",
+        "active": "3",
+        "recovery": "9",
+        "on_block": "-2",
+        "on_hit": "+1",
+        "invuln": null
+      }
+    },
+    {
+      "name": "5K",
+      "category": "normal",
+      "input": "5K",
+      "nickname": "The Second Coming of Christ",
+      "notes": null,
+      "frame_data": {
+        "damage": "33",
+        "guard": "All",
+        "startup": "9",
+        "active": "3",
+        "recovery": "19",
+        "on_block": "-8",
+        "on_hit": "-5",
+        "invuln": null
+      }
+    },
+    {
+      "name": "c.S",
+      "category": "normal",
+      "input": "c.S",
+      "nickname": null,
+      "notes": "Combos into 6S even on normal hit",
+      "frame_data": {
+        "damage": "43",
+        "guard": "All",
+        "startup": "7",
+        "active": "6",
+        "recovery": "10",
+        "on_block": "+1",
+        "on_hit": "+5",
+        "invuln": null
+      }
+    },
+    {
+      "name": "f.S",
+      "category": "normal",
+      "input": "f.S",
+      "nickname": null,
+      "notes": null,
+      "frame_data": {
+        "damage": "38",
+        "guard": "All",
+        "startup": "12",
+        "active": "2",
+        "recovery": "26",
+        "on_block": "-11",
+        "on_hit": "-8"
+      }
+    },
+    {
+      "name": "5H",
+      "category": "normal",
+      "input": "5H",
+      "nickname": null,
+      "notes": null,
+      "frame_data": {
+        "damage": "16,38",
+        "guard": "All [Guard Crush]",
+        "startup": "16",
+        "active": "5(12)3",
+        "recovery": "19",
+        "on_block": "-3 [+6]",
+        "on_hit": "KD +36",
+        "invuln": null
+      }
+    },
+    {
+      "name": "5D",
+      "category": "normal",
+      "input": "5D",
+      "nickname": null,
+      "notes": "Quick universal overhead",
+      "frame_data": {
+        "damage": "45 / 56",
+        "guard": "High",
+        "startup": "20 / 28",
+        "active": "4",
+        "recovery": "25",
+        "on_block": "-15 / -10",
+        "on_hit": "0 / KD +36",
+        "invuln": null
+      }
+    },
+    {
+      "name": "2P",
+      "category": "normal",
+      "input": "2P",
+      "nickname": null,
+      "notes": "Ragna's fastest normal; safest abare option; only viable cancel on hit is H",
+      "frame_data": {
+        "damage": "22",
+        "guard": "All",
+        "startup": "5",
+        "active": "2",
+        "recovery": "10",
+        "on_block": "-2",
+        "on_hit": "+1",
+        "invuln": null
+      }
+    },
+    {
+      "name": "2K",
+      "category": "normal",
+      "input": "2K",
+      "nickname": null,
+      "notes": null,
+      "frame_data": {
+        "damage": "24",
+        "guard": "Low",
+        "startup": "6",
+        "active": "3",
+        "recovery": "11",
+        "on_block": "-2",
+        "on_hit": "+1",
+        "invuln": null
+      }
+    },
+    {
+      "name": "2S",
+      "category": "normal",
+      "input": "2S",
+      "nickname": "Protagonist Frame Data",
+      "notes": null,
+      "frame_data": {
+        "damage": "33",
+        "guard": "All",
+        "startup": "10",
+        "active": "3",
+        "recovery": "12",
+        "on_block": "+2",
+        "on_hit": "+5",
+        "invuln": null
+      }
+    },
+    {
+      "name": "2H",
+      "category": "normal",
+      "input": "2H",
+      "nickname": null,
+      "notes": null,
+      "frame_data": {
+        "damage": "42",
+        "guard": "Low [Guard Crush]",
+        "startup": "16",
+        "active": "2",
+        "recovery": "23",
+        "on_block": "-6 [+3]",
+        "on_hit": "KD +31",
+        "invuln": null
+      }
+    },
+    {
+      "name": "2D",
+      "category": "normal",
+      "input": "2D",
+      "nickname": "Break the habit of using 3C immediately",
+      "notes": null,
+      "frame_data": {
+        "damage": "33",
+        "guard": "Low",
+        "startup": "10",
+        "active": "3",
+        "recovery": "19",
+        "on_block": "-8",
+        "on_hit": "HKD +52"
+      }
+    },
+    {
+      "name": "6P",
+      "category": "normal",
+      "input": "6P",
+      "nickname": "Now with real upper body invuln!",
+      "notes": null,
+      "frame_data": {
+        "damage": "32",
+        "guard": "Mid",
+        "startup": "10",
+        "active": "4",
+        "recovery": "24",
+        "on_block": "-14",
+        "on_hit": "-11",
+        "invuln": "1-3 Below Crouch 4-13 Low Profile"
+      }
+    },
+    {
+      "name": "6K",
+      "category": "normal",
+      "input": "6K",
+      "nickname": null,
+      "notes": null,
+      "frame_data": {
+        "damage": "39",
+        "guard": "High",
+        "startup": "27",
+        "active": "4",
+        "recovery": "8",
+        "on_block": "+2",
+        "on_hit": "+6",
+        "invuln": null
+      }
+    },
+    {
+      "name": "6S",
+      "category": "normal",
+      "input": "6S",
+      "nickname": "The party starter",
+      "notes": null,
+      "frame_data": {
+        "damage": "20,28",
+        "guard": "Low,All",
+        "startup": "20",
+        "active": "2(4)2",
+        "recovery": "31",
+        "on_block": "-16",
+        "on_hit": null,
+        "invuln": null
+      }
+    },
+    {
+      "name": "6H",
+      "category": "normal",
+      "input": "6H",
+      "nickname": "Very slow but also very rewarding",
+      "notes": null,
+      "frame_data": {
+        "damage": "48",
+        "guard": "All [Guard Crush]",
+        "startup": "22",
+        "active": "3",
+        "recovery": "29",
+        "on_block": "-13 [-10]",
+        "on_hit": "-10",
+        "invuln": "15-39 Airborne"
+      }
+    },
+    {
+      "name": "j.P",
+      "category": "normal",
+      "input": "j.P",
+      "nickname": null,
+      "notes": null,
+      "frame_data": {
+        "damage": "19",
+        "guard": "High",
+        "startup": "6",
+        "active": "3",
+        "recovery": "9",
+        "on_block": null,
+        "on_hit": null,
+        "invuln": null
+      }
+    },
+    {
+      "name": "HEADING",
+      "category": "normal",
+      "input": "j.K",
+      "nickname": null,
+      "notes": null,
+      "frame_data": {
+        "damage": "24",
+        "guard": "High",
+        "startup": "9",
+        "active": "4",
+        "recovery": "13",
+        "on_block": "-1 (IAD)",
+        "on_hit": "+2 (IAD)"
+      }
+    },
+    {
+      "name": "j.S",
+      "category": "normal",
+      "input": "j.S",
+      "nickname": null,
+      "notes": null,
+      "frame_data": {
+        "damage": "32",
+        "guard": "High",
+        "startup": "13",
+        "active": "3",
+        "recovery": "22",
+        "on_block": "+5 (IAD)",
+        "on_hit": "+8 (IAD",
+        "invuln": null
+      }
+    },
+    {
+      "name": "j.H",
+      "category": "normal",
+      "input": "j.H",
+      "nickname": null,
+      "notes": "Acerta acima de Ragna; air-to-air util; lanca alto no hit; combo filler em corner combos.",
+      "frame_data": {
+        "damage": "41",
+        "guard": "High",
+        "startup": "14",
+        "active": "4",
+        "recovery": "24",
+        "on_block": "+7 (IAD)",
+        "on_hit": "+10 (IAD)",
+        "invuln": null
+      }
+    },
+    {
+      "name": "j.D",
+      "category": "normal",
+      "input": "j.D",
+      "nickname": null,
+      "notes": null,
+      "frame_data": {
+        "damage": "46",
+        "guard": "High",
+        "startup": "17",
+        "active": "6",
+        "recovery": null,
+        "on_block": "+10 (IAD)",
+        "on_hit": "KD +43 (IAD)",
+        "invuln": null
+      }
+    },
+    {
+      "name": "Ground Throw",
+      "category": "universal",
+      "input": "6D / 4D",
+      "nickname": null,
+      "notes": null,
+      "frame_data": {
+        "damage": "80",
+        "guard": "Ground Throw",
+        "startup": "2",
+        "active": "3",
+        "recovery": "38",
+        "on_block": null,
+        "on_hit": "HKD +40",
+        "invuln": null
+      }
+    },
+    {
+      "name": "Air Throw",
+      "category": "universal",
+      "input": "j.6D / j.4D",
+      "nickname": null,
+      "notes": null,
+      "frame_data": {
+        "damage": "80",
+        "guard": "Air Throw",
+        "startup": "2",
+        "active": "3",
+        "recovery": "38 or Until Landing+10",
+        "on_block": null,
+        "on_hit": "HKD +55 (IAD)",
+        "invuln": null
+      }
+    },
+    {
+      "name": "Hell's Fang",
+      "category": "special",
+      "input": "214P / 2S",
+      "nickname": null,
+      "notes": null,
+      "frame_data": {
+        "damage": "23",
+        "guard": "All",
+        "startup": "15",
+        "active": "9",
+        "recovery": "31",
+        "on_block": "-15",
+        "on_hit": "-12",
+        "invuln": null
+      }
+    },
+    {
+      "name": "Follow-Up Attack (Hell's Fang)",
+      "category": "special",
+      "input": "H / S",
+      "nickname": null,
+      "notes": "Soft knockdown, cannot be delayed, no okizeme",
+      "frame_data": {
+        "guard": "Mid",
+        "startup": "16",
+        "active": "3",
+        "recovery": "38",
+        "on_block": "-24",
+        "on_hit": "KD +32",
+        "damage": null,
+        "invuln": null
+      }
+    },
+    {
+      "name": "Gauntlet Hades",
+      "category": "special",
+      "input": "214K / 4S",
+      "nickname": null,
+      "notes": "Air OK",
+      "frame_data": {
+        "damage": "21",
+        "guard": "High",
+        "startup": "23",
+        "active": "7",
+        "recovery": "Until Landing+9",
+        "on_block": "-4",
+        "on_hit": null,
+        "invuln": "Airborne 14-40"
+      }
+    },
+    {
+      "name": "Rising Kick",
+      "category": "special",
+      "input": "H during Gauntlet Hades / S during Gauntlet Hades",
+      "nickname": null,
+      "notes": "Follow-up to Gauntlet Hades on hit or block, delayable",
+      "frame_data": {
+        "damage": "37",
+        "guard": "All",
+        "startup": "10",
+        "active": "4",
+        "recovery": "Until Landing+14",
+        "on_block": "-19~-13",
+        "on_hit": "KD +33~+36",
+        "invuln": null
+      }
+    },
+    {
+      "name": "Inferno Divider",
+      "category": "special",
+      "input": "623S / 623H",
+      "nickname": "623S is your meterless reversal",
+      "notes": "Air OK",
+      "frame_data": {
+        "damage": "40",
+        "guard": "All",
+        "startup": "9",
+        "active": "13",
+        "recovery": "44",
+        "on_block": "-43",
+        "on_hit": "KD +4",
+        "invuln": "1-13 Full"
+      }
+    },
+    {
+      "name": "Uppercut",
+      "category": "special",
+      "input": "S during H Inferno Divider | 5S | 6S ( required input only while in Blood Kain IDEA state) | during 6S Inferno Divider",
+      "nickname": "Also known as the one in the middle",
+      "notes": "Follow-up to H Inferno Divider; can be canceled into Axe Kick; outside Blood Kain combos not required",
+      "frame_data": {
+        "damage": "20",
+        "guard": "All",
+        "startup": "14",
+        "active": "3",
+        "recovery": "Until Landing+10",
+        "on_hit": "KD+19~+31",
+        "on_block": null,
+        "invuln": null
+      }
+    },
+    {
+      "name": "Axe Kick",
+      "category": "special",
+      "input": "H/S",
+      "nickname": null,
+      "notes": "Knockdown after Uppercut, decent Oki, activates Soul Eater",
+      "frame_data": {
+        "guard": "All",
+        "startup": "19",
+        "active": "4",
+        "recovery": "Until Landing+11",
+        "on_hit": "KD +32"
+      }
+    },
+    {
+      "name": "Dead Spike",
+      "category": "special",
+      "input": "236H / 5S",
+      "nickname": null,
+      "notes": null,
+      "frame_data": {
+        "damage": "45",
+        "guard": "All",
+        "startup": "18",
+        "active": "9",
+        "recovery": "18",
+        "on_block": "-7~+1",
+        "on_hit": "KD +35~+43",
+        "invuln": null
+      }
+    },
+    {
+      "name": "Blood Scythe",
+      "category": "special",
+      "input": "214H / j.214H",
+      "nickname": null,
+      "notes": "Air OK. Alt input: 4S + L.",
+      "frame_data": {
+        "damage": "56 / 42",
+        "guard": "All",
+        "startup": "32 / 21",
+        "active": "3 / 4",
+        "recovery": "9 / Until Landing+15",
+        "on_block": "+7 / -6 (TK)",
+        "on_hit": "KD +34 / KD +26 (TK)",
+        "invuln": "Airborne 4-39"
+      }
+    },
+    {
+      "name": "Nightmare Edge",
+      "category": "special",
+      "input": "j.214S / j.S",
+      "nickname": null,
+      "notes": "Air combo ender; cancels into follow-up",
+      "frame_data": {
+        "damage": "20, 3xN",
+        "guard": "All",
+        "startup": "17",
+        "active": "Until Landing +3",
+        "recovery": "33",
+        "on_block": "-19",
+        "on_hit": "KD +13",
+        "invuln": null
+      }
+    },
+    {
+      "name": "Follow-up Attack (Nightmare Edge)",
+      "category": "special",
+      "input": "HS",
+      "notes": "Extra dmg, heal, corner carry",
+      "frame_data": {
+        "damage": "40",
+        "guard": "All",
+        "startup": "13",
+        "active": "3",
+        "recovery": "33",
+        "on_block": "-19",
+        "on_hit": "KD +30"
+      }
+    },
+    {
+      "name": "Not Over Yet",
+      "category": "special",
+      "input": "22S / 2S + L",
+      "nickname": "Can't pick up OTG, but nonetheless a valuable combo tool",
+      "notes": "Proration 90%, Level 2. Hitgrab; hard knockdown; midscreen safejump with IAD.",
+      "frame_data": {
+        "damage": "26, 31",
+        "guard": "All",
+        "startup": "12",
+        "active": "3",
+        "recovery": "19",
+        "on_block": "-8",
+        "on_hit": "HKD +40",
+        "invuln": null
+      }
+    },
+    {
+      "name": "Carnage Scissors",
+      "category": "overdrive",
+      "input": "632146S / 5S + D",
+      "nickname": "PSA to all BBCF players: this has no startup invincibility in this game",
+      "notes": "Follow-up ~H: 70 [70,8×4] dmg, active 4 [4,1×4], HKD +40",
+      "frame_data": {
+        "damage": "40",
+        "guard": "All",
+        "startup": "8+4",
+        "active": "2",
+        "recovery": "43",
+        "on_block": "-26",
+        "on_hit": "HKD +50",
+        "invuln": null
+      }
+    },
+    {
+      "category": "overdrive",
+      "frame_data": {
+        "startup": "4",
+        "on_hit": null,
+        "recovery": "11",
+        "damage": null,
+        "invuln": null,
+        "active": null,
+        "on_block": null,
+        "guard": null
+      },
+      "nickname": "Enforcing field deployed!",
+      "notes": null,
+      "name": "Blood Kain IDEA",
+      "input": "632146H / 4S + D"
+    },
+    {
+      "name": "Devoured by Darkness",
+      "category": "overdrive",
+      "input": "632146H / 4S + D",
+      "nickname": "Restriction 666 released... IDEA engine linked!",
+      "notes": "Only during Blood Kain; ends install, no extra Tension. Damage/life steal scale with Soul Eater.",
+      "frame_data": {
+        "damage": "78",
+        "guard": "All",
+        "startup": "9+1",
+        "active": "4",
+        "recovery": "54",
+        "on_block": "-39",
+        "on_hit": "HKD +9",
+        "invuln": null
+      }
+    },
+    {
+      "name": "Black Onslaught",
+      "category": "overdrive",
+      "input": "Automatic if opponent's HP ≤ 20% before Devoured by Darkness hits with 50% Tension",
+      "nickname": "I'll show you... the power of the Azure!",
+      "notes": null,
+      "frame_data": {
+        "damage": "180",
+        "guard": null,
+        "startup": null,
+        "active": null,
+        "recovery": null,
+        "on_block": null,
+        "on_hit": null,
+        "invuln": null
+      }
+    }
+  ]
+}

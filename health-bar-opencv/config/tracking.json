@@ -1,0 +1,32 @@
+{
+    "roi": {
+        "p1": {
+            "x": 0.07578125,
+            "y": 0.07916666666666666,
+            "w": 0.38125,
+            "h": 0.06388888888888888,
+            "flip": false
+        },
+        "p2": {
+            "x": 0.54296875,
+            "y": 0.0875,
+            "w": 0.3875,
+            "h": 0.04583333333333333,
+            "flip": true
+        }
+    },
+    "preprocessing": {
+        "mode": "stretch",
+        "size": 224,
+        "stretch_height": 48
+    },
+    "temporal": {
+        "min_confidence": 0.60,
+        "initial_confirmation_ms": 70,
+        "damage_confirmation_ms": 70,
+        "recovery_confirmation_ms": 400,
+        "empty_confirmation_ms": 140,
+        "max_uncertain_ms": 350,
+        "max_observation_gap_ms": 200
+    }
+}

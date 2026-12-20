@@ -1,0 +1,532 @@
+{
+  "character": "Anji_Mito",
+  "moves": [
+    {
+      "name": "5P",
+      "category": "normal",
+      "input": "5P",
+      "nickname": "Simplicity is the glory of expression.",
+      "frame_data": {
+        "damage": "26",
+        "guard": "All",
+        "startup": "6",
+        "active": "5",
+        "recovery": "9",
+        "on_block": "-2",
+        "on_hit": "+1",
+        "invuln": null
+      },
+      "notes": null
+    },
+    {
+      "name": "5K",
+      "category": "normal",
+      "input": "5K",
+      "nickname": "Excellence is doing ordinary things extraordinarily well.",
+      "frame_data": {
+        "damage": "30",
+        "guard": "All",
+        "startup": "8",
+        "active": "5",
+        "recovery": "9",
+        "on_block": "-2",
+        "on_hit": "+1",
+        "invuln": null
+      },
+      "notes": null
+    },
+    {
+      "name": "c.S",
+      "category": "normal",
+      "input": "c.S",
+      "nickname": "Sakura - Cherry Blossom",
+      "frame_data": {
+        "damage": "42",
+        "guard": "All",
+        "startup": "7",
+        "active": "7",
+        "recovery": "11",
+        "on_block": "+1",
+        "on_hit": "+4",
+        "invuln": null
+      },
+      "notes": null
+    },
+    {
+      "name": "f.S",
+      "category": "normal",
+      "input": "f.S",
+      "nickname": "Jin - Swift",
+      "frame_data": {
+        "damage": "33",
+        "guard": "All",
+        "startup": "11",
+        "active": "2",
+        "recovery": "21",
+        "on_block": "-9",
+        "on_hit": "-6",
+        "invuln": null
+      },
+      "notes": null
+    },
+    {
+      "name": "5H",
+      "category": "normal",
+      "input": "5H",
+      "nickname": "Happiness is limited, not to make your life full of sadness, but so you...",
+      "frame_data": {
+        "damage": "44",
+        "guard": "All",
+        "startup": "15",
+        "active": "4",
+        "recovery": "23",
+        "on_block": "-8",
+        "on_hit": "KD +34",
+        "invuln": null
+      },
+      "notes": "Counterpoke and launcher; great Counter-Hit reward"
+    },
+    {
+      "name": "5D",
+      "category": "normal",
+      "input": "5D",
+      "nickname": "Yumesakura - Dreamy Cherry Blossom",
+      "frame_data": {
+        "damage": "45 / 56",
+        "guard": "High",
+        "startup": "20 / 28",
+        "active": "3",
+        "recovery": "26",
+        "on_block": "-15 / -10",
+        "on_hit": "0 / KD +36",
+        "invuln": null
+      },
+      "notes": "Dust Attack / Charged Dust Attack; overhead"
+    },
+    {
+      "name": "2P",
+      "category": "normal",
+      "input": "2P",
+      "nickname": "Safety is the first thing you should keep in mind when doing anything.",
+      "frame_data": {
+        "damage": "22",
+        "guard": "All",
+        "startup": "5",
+        "active": "2",
+        "recovery": "10",
+        "on_block": "-2",
+        "on_hit": "+1",
+        "invuln": null
+      },
+      "notes": "Fastest button; main abare tool"
+    },
+    {
+      "name": "2K",
+      "category": "normal",
+      "input": "2K",
+      "nickname": null,
+      "frame_data": {
+        "damage": "25",
+        "guard": "Low",
+        "startup": "6",
+        "active": "3",
+        "recovery": "11",
+        "on_block": "-2",
+        "on_hit": "+1",
+        "invuln": null
+      },
+      "notes": "Fastest low; confirms into 2D knockdown"
+    },
+    {
+      "name": "2S",
+      "category": "normal",
+      "input": "2S",
+      "nickname": "Senyoku - Sparkling Wings",
+      "frame_data": {
+        "damage": "31",
+        "guard": "Low",
+        "startup": "10",
+        "active": "4",
+        "recovery": "16",
+        "on_block": "-6",
+        "on_hit": "-3",
+        "invuln": null
+      },
+      "notes": "Main poke in neutral; Level 2, CH Mid"
+    },
+    {
+      "name": "2H",
+      "category": "normal",
+      "input": "2H",
+      "nickname": "Miyabi - Elegance",
+      "frame_data": {
+        "damage": "44",
+        "guard": "All",
+        "startup": "27",
+        "active": "4",
+        "recovery": "9",
+        "on_block": "+6",
+        "on_hit": "KD +39",
+        "invuln": null
+      },
+      "notes": "Moves Anji forward during startup; Level 4, CH Large"
+    },
+    {
+      "name": "2D",
+      "category": "normal",
+      "input": "2D",
+      "nickname": null,
+      "frame_data": {
+        "damage": "31",
+        "guard": "Low",
+        "startup": "10",
+        "active": "3",
+        "recovery": "22",
+        "on_block": "-11",
+        "on_hit": "HKD +46",
+        "invuln": "Below Crouch 1-3; 27-30 Below Crouch (Lowest) 4-26"
+      },
+      "notes": "Low profile button; Level 2, CH Large"
+    },
+    {
+      "name": "6P",
+      "category": "normal",
+      "input": "6P",
+      "nickname": "Gyouten - Astoundment",
+      "frame_data": {
+        "damage": "33",
+        "guard": "All",
+        "startup": "10",
+        "active": "6",
+        "recovery": "21",
+        "on_block": "-13",
+        "on_hit": "KD +23",
+        "invuln": "1-3 Below Crouch 4-15 Low Profile"
+      },
+      "notes": "Upper-body invul anti-air and counter poke; Level 2, CH Mid"
+    },
+    {
+      "name": "6H",
+      "category": "normal",
+      "input": "6H",
+      "nickname": "Rasen - Spiral",
+      "frame_data": {
+        "damage": "12,12,25",
+        "guard": "All",
+        "startup": "12",
+        "active": "3(3)3(4)4",
+        "recovery": "21",
+        "on_block": "-8",
+        "on_hit": "KD +29",
+        "invuln": null
+      },
+      "notes": "Advancing command normal with 3 hits"
+    },
+    {
+      "name": "j.P",
+      "category": "normal",
+      "input": "j.P",
+      "nickname": null,
+      "frame_data": {
+        "damage": "23",
+        "guard": "High",
+        "startup": "9",
+        "active": "2",
+        "recovery": "5",
+        "on_block": "+6 (IAD j.PP)",
+        "on_hit": "+9 (IAD j.PP)",
+        "invuln": null
+      },
+      "notes": "Slow air normal for a j.P"
+    },
+    {
+      "name": "j.K",
+      "category": "normal",
+      "input": "j.K",
+      "nickname": null,
+      "frame_data": {
+        "damage": "26",
+        "guard": "High",
+        "startup": "6",
+        "active": "4",
+        "recovery": "15",
+        "on_block": null,
+        "on_hit": null,
+        "invuln": null
+      },
+      "notes": "Primary air to air; fastest air button"
+    },
+    {
+      "name": "j.S",
+      "category": "normal",
+      "input": "j.S",
+      "nickname": "Chou - Butterfly",
+      "frame_data": {
+        "damage": "31",
+        "guard": "High",
+        "startup": "7",
+        "active": "5",
+        "recovery": "20",
+        "on_block": "+1 (IAD)",
+        "on_hit": "+4 (IAD)",
+        "invuln": null
+      },
+      "notes": "Air-to-air and sometimes jump-in"
+    },
+    {
+      "name": "j.H",
+      "category": "normal",
+      "input": "j.H",
+      "nickname": "Setsuna - A Brief Moment",
+      "frame_data": {
+        "damage": "39",
+        "guard": "High",
+        "startup": "13",
+        "active": "3",
+        "recovery": "27",
+        "on_block": "+5 (IAD)",
+        "on_hit": "+8 (IAD)",
+        "invuln": null
+      },
+      "notes": null
+    },
+    {
+      "name": "j.D",
+      "category": "normal",
+      "input": "j.D",
+      "nickname": "Simplicity is prerequisite for reliability.",
+      "frame_data": {
+        "damage": "42",
+        "guard": "High",
+        "startup": "8",
+        "active": "6",
+        "recovery": "18",
+        "on_block": null,
+        "on_hit": null,
+        "invuln": null
+      },
+      "notes": null
+    },
+    {
+      "name": "Ground Throw",
+      "category": "universal",
+      "input": "6D or 4D",
+      "nickname": null,
+      "frame_data": {
+        "damage": "80",
+        "guard": "Ground Throw",
+        "startup": "2",
+        "active": "3",
+        "recovery": "38",
+        "on_block": null,
+        "on_hit": "HKD +59",
+        "invuln": null
+      },
+      "notes": null
+    },
+    {
+      "name": "Air Throw",
+      "category": "universal",
+      "input": "j.6D or j.4D",
+      "nickname": "Hakke",
+      "frame_data": {
+        "damage": "80",
+        "guard": "Air Throw",
+        "startup": "2",
+        "active": "3",
+        "recovery": "38 or Until Landing+10",
+        "on_block": null,
+        "on_hit": "HKD +51 (IAD)",
+        "invuln": null
+      },
+      "notes": null
+    },
+    {
+      "name": "Shitsu",
+      "category": "special",
+      "input": "236P",
+      "nickname": "Curse",
+      "frame_data": {
+        "damage": "20,40",
+        "guard": "All",
+        "startup": "29",
+        "active": "71",
+        "recovery": "Total 52",
+        "on_block": "-6",
+        "on_hit": "-3",
+        "invuln": null
+      },
+      "notes": "Slow butterfly projectile that becomes a bird on collision"
+    },
+    {
+      "name": "Suigetsu no Hakobi",
+      "category": "special",
+      "input": "236K",
+      "nickname": "The Moon's Reflection Moving",
+      "frame_data": {
+        "damage": null,
+        "guard": null,
+        "startup": "10",
+        "active": "16~32",
+        "recovery": "9",
+        "on_block": null,
+        "on_hit": null,
+        "invuln": "10-25~41 Guard Point"
+      },
+      "notes": "Hold OK; Spin, autoguard with no automatic followup"
+    },
+    {
+      "name": "Midare",
+      "category": "special",
+      "input": "214P",
+      "nickname": "Mizu - Water Chaos",
+      "frame_data": {
+        "damage": "40",
+        "guard": "All",
+        "startup": "7",
+        "active": "3",
+        "recovery": "30",
+        "on_block": "-2",
+        "on_hit": "HKD +53",
+        "invuln": "1-9F Full"
+      },
+      "notes": "After dodging an attack with 236K, 236S or 236H"
+    },
+    {
+      "name": "Fuujin",
+      "category": "special",
+      "input": "236H",
+      "nickname": "Wind God",
+      "frame_data": {
+        "damage": "35 [40]",
+        "guard": "All",
+        "startup": "16 [32]",
+        "active": "4",
+        "recovery": "21",
+        "on_block": "-8 [-6]",
+        "on_hit": "-5 [+17]",
+        "invuln": "[10-25 Guard Point]"
+      },
+      "notes": "Hold OK; dash punch/rekka-type move with follow-ups"
+    },
+    {
+      "name": "Shin: Ichishiki",
+      "category": "special",
+      "input": "P",
+      "nickname": "Needle: First Technique",
+      "notes": "After Fuujin. en.236H P: on block +14, on hit +17",
+      "frame_data": {
+        "damage": "32",
+        "guard": "All",
+        "startup": "30 (43 if early cancelled from Fuujin)",
+        "active": "8",
+        "recovery": "Total 43+6 after Landing",
+        "on_block": "+7",
+        "on_hit": "+10",
+        "invuln": "Airborne 3-44"
+      }
+    },
+    {
+      "name": "Issokutobi",
+      "category": "special",
+      "input": "K",
+      "nickname": "At One Bound",
+      "notes": "After Fuujin or Charged Fuujin. en.236H K: recovery 18+3 after Landing, invuln Airborne 5-18",
+      "frame_data": {
+        "damage": null,
+        "guard": null,
+        "startup": null,
+        "active": null,
+        "recovery": "22+4 after Landing",
+        "on_block": null,
+        "on_hit": null,
+        "invuln": "Airborne 5-23"
+      }
+    },
+    {
+      "name": "Nagiha",
+      "category": "special",
+      "input": "S",
+      "nickname": "Calm Blade",
+      "notes": "After Fuujin or Charged Fuujin. en.236H S: on block -3",
+      "frame_data": {
+        "damage": "36",
+        "guard": "Low",
+        "startup": "15 (28 with early cancel)",
+        "active": "4",
+        "recovery": "20",
+        "on_block": "-7",
+        "on_hit": "KD +36",
+        "invuln": null
+      }
+    },
+    {
+      "name": "Rin",
+      "category": "special",
+      "input": "H",
+      "nickname": "Oni - Demon Confront",
+      "notes": "After Fuujin",
+      "frame_data": {
+        "damage": "60",
+        "guard": "High",
+        "startup": "18 (31 with early cancel)",
+        "active": "2",
+        "recovery": "22",
+        "on_block": "-7",
+        "on_hit": "+6 [+34]",
+        "invuln": null
+      }
+    },
+    {
+      "name": "Kou",
+      "category": "special",
+      "input": "236S",
+      "nickname": "Shou - Flight Crimson",
+      "notes": "Hold OK",
+      "frame_data": {
+        "damage": "20,30",
+        "guard": "All",
+        "startup": "12 [28]",
+        "active": "9(6)5",
+        "recovery": "14",
+        "invuln": "1-9 Above Waist 10-31 Upper Body [10-25 Guard Point]",
+        "on_block": null,
+        "on_hit": "KD +42~+47"
+      }
+    },
+    {
+      "name": "Issei Ougi: Sai",
+      "category": "overdrive",
+      "input": "632146H",
+      "nickname": "Secret Art of Devotion: Blossom",
+      "notes": null,
+      "frame_data": {
+        "damage": "13×6,67",
+        "guard": "All",
+        "startup": "11+6",
+        "active": "3(6)3(6)3(6)3(6)3(6)3",
+        "recovery": "Total 122",
+        "invuln": null,
+        "on_block": "-30",
+        "on_hit": "HKD +55"
+      }
+    },
+    {
+      "name": "Kachoufuugetsu Kai",
+      "category": "overdrive",
+      "input": "632146S",
+      "nickname": "The Beauty of Nature: Renewal",
+      "notes": "Counter stance; Near and Far attack versions",
+      "frame_data": {
+        "damage": "53,13×4,49 (Near) / 53, 66 (Far)",
+        "guard": "All",
+        "startup": "1",
+        "active": "28",
+        "recovery": "16",
+        "invuln": "Guard 1-28",
+        "on_block": "-1 (Far)",
+        "on_hit": "HKD +36 (Near) / HKD +51 (Far)"
+      }
+    }
+  ]
+}

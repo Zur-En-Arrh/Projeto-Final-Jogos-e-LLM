@@ -1,0 +1,498 @@
+{
+  "character": "Ramlethal_Valentine",
+  "moves": [
+    {
+      "name": "5P",
+      "category": "normal",
+      "input": "5P",
+      "nickname": null,
+      "frame_data": {
+        "damage": "18",
+        "guard": "All",
+        "startup": "5",
+        "active": "4",
+        "recovery": "8",
+        "on_block": "-2",
+        "on_hit": "1",
+        "invuln": null
+      },
+      "notes": null
+    },
+    {
+      "name": "5K",
+      "category": "normal",
+      "input": "5K",
+      "nickname": "The 5K of the Goddess",
+      "frame_data": {
+        "damage": "24",
+        "guard": "All",
+        "startup": "7",
+        "active": "3",
+        "recovery": "11",
+        "on_block": "-2",
+        "on_hit": "1",
+        "invuln": null
+      },
+      "notes": null
+    },
+    {
+      "name": "c.S",
+      "category": "normal",
+      "input": "c.S",
+      "nickname": "Go-to meaty",
+      "frame_data": {
+        "damage": "36",
+        "guard": "All",
+        "startup": "7",
+        "active": "6",
+        "recovery": "10",
+        "on_block": "+1",
+        "on_hit": "+4",
+        "invuln": null
+      },
+      "notes": null
+    },
+    {
+      "name": "f.S",
+      "category": "normal",
+      "input": "f.S",
+      "nickname": "With Sword, main poke",
+      "frame_data": {
+        "damage": "39 [28]",
+        "guard": "All",
+        "startup": "11",
+        "active": "6",
+        "recovery": "21",
+        "on_block": "-10 [-13]",
+        "on_hit": "-7 [-10]",
+        "invuln": null
+      },
+      "notes": null
+    },
+    {
+      "name": "5H",
+      "category": "normal",
+      "input": "5H",
+      "nickname": "With Sword, f.S's big brother",
+      "frame_data": {
+        "damage": "53 [38]",
+        "guard": "All",
+        "startup": "12",
+        "active": "3",
+        "recovery": "28",
+        "on_block": "-12 [-13]",
+        "on_hit": "-9 [-11]",
+        "invuln": null
+      },
+      "notes": null
+    },
+    {
+      "name": "5D",
+      "category": "normal",
+      "input": "5D",
+      "nickname": null,
+      "frame_data": {
+        "damage": "45 / 56",
+        "guard": "High",
+        "startup": "20 / 28",
+        "active": "5 / 5",
+        "recovery": "24 / 24",
+        "on_block": "-15 / -10",
+        "on_hit": "0 / KD +36",
+        "invuln": null
+      },
+      "notes": "Dust Attack / Charged Dust Attack (hold D); universal overhead"
+    },
+    {
+      "name": "2P",
+      "category": "normal",
+      "input": "2P",
+      "nickname": null,
+      "frame_data": {
+        "damage": "18",
+        "guard": "All",
+        "startup": "6",
+        "active": "4",
+        "recovery": "9",
+        "on_block": "-3",
+        "on_hit": "0",
+        "invuln": null
+      },
+      "notes": null
+    },
+    {
+      "name": "2K",
+      "category": "normal",
+      "input": "2K",
+      "nickname": null,
+      "frame_data": {
+        "damage": "19",
+        "guard": "Low",
+        "startup": "6",
+        "active": "5",
+        "recovery": "9",
+        "on_block": "-2",
+        "on_hit": "+1",
+        "invuln": null
+      },
+      "notes": null
+    },
+    {
+      "name": "2S",
+      "category": "normal",
+      "input": "2S",
+      "nickname": "With Sword, biggest low poke",
+      "frame_data": {
+        "damage": "36 [26]",
+        "guard": "Low",
+        "startup": "10",
+        "active": "4",
+        "recovery": "18",
+        "on_block": "-5 [-8]",
+        "on_hit": "-2 [-5]",
+        "invuln": null
+      },
+      "notes": null
+    },
+    {
+      "name": "2H",
+      "category": "normal",
+      "input": "2H",
+      "nickname": "With Sword, launcher",
+      "frame_data": {
+        "damage": "50 [36]",
+        "guard": "All",
+        "startup": "14",
+        "active": "9",
+        "recovery": "25",
+        "on_block": "-15 [-17]",
+        "on_hit": "KD +24",
+        "invuln": null
+      },
+      "notes": null
+    },
+    {
+      "name": "2D",
+      "category": "normal",
+      "input": "2D",
+      "nickname": "Blankie Sweep",
+      "frame_data": {
+        "damage": "28",
+        "guard": "Low",
+        "startup": "10",
+        "active": "6",
+        "recovery": "15",
+        "on_block": "-4",
+        "on_hit": "HKD +54",
+        "invuln": null
+      },
+      "notes": null
+    },
+    {
+      "name": "6P",
+      "category": "normal",
+      "input": "6P",
+      "nickname": null,
+      "frame_data": {
+        "damage": "27",
+        "guard": "All",
+        "startup": "9",
+        "active": "5",
+        "recovery": "23",
+        "on_block": "-14",
+        "on_hit": "+1",
+        "invuln": "1-3 Below Crouch 4-13 Low Profile"
+      },
+      "notes": null
+    },
+    {
+      "name": "6H",
+      "category": "normal",
+      "input": "6H",
+      "nickname": "With Sword, combo filler and spaced frame trap",
+      "frame_data": {
+        "startup": "18",
+        "active": "2",
+        "recovery": "33",
+        "on_block": "-16 [-18]",
+        "on_hit": "KD +22",
+        "damage": "64 [46]",
+        "guard": "All",
+        "invuln": null
+      },
+      "notes": null
+    },
+    {
+      "name": "j.P",
+      "category": "normal",
+      "input": "j.P",
+      "nickname": "String 'em back to the ground",
+      "frame_data": {
+        "startup": "5",
+        "active": "4",
+        "recovery": "8",
+        "on_block": "+4~+6 (IAD j.PPP)",
+        "on_hit": "+7~+9 (IAD j.PPP)",
+        "damage": "15",
+        "guard": "High",
+        "invuln": null
+      },
+      "notes": null
+    },
+    {
+      "name": "j.K",
+      "category": "normal",
+      "input": "j.K",
+      "nickname": "You make my heart feel fuzzy",
+      "frame_data": {
+        "startup": "7",
+        "active": "4",
+        "recovery": "13",
+        "on_block": "-2 (IAD)",
+        "on_hit": "+1 (IAD)",
+        "damage": "22",
+        "guard": "High",
+        "invuln": null
+      },
+      "notes": null
+    },
+    {
+      "name": "j.S",
+      "category": "normal",
+      "input": "j.S",
+      "nickname": "With Sword, massive air poke",
+      "frame_data": {
+        "startup": "12",
+        "active": "4",
+        "recovery": "24",
+        "on_block": "+5 (IAD)",
+        "on_hit": "+8 (IAD)",
+        "damage": "33 [24]",
+        "guard": "High",
+        "invuln": null
+      },
+      "notes": null
+    },
+    {
+      "name": "j.H",
+      "category": "normal",
+      "input": "j.H",
+      "nickname": "With Sword, excellent jump-in",
+      "frame_data": {
+        "damage": "44 [32]",
+        "guard": "High",
+        "startup": "19",
+        "active": "6",
+        "recovery": "31",
+        "on_block": "+7 (SJ IAD)",
+        "on_hit": "+10 (SJ IAD)",
+        "invuln": null
+      },
+      "notes": null
+    },
+    {
+      "name": "j.D",
+      "category": "normal",
+      "input": "j.D",
+      "nickname": null,
+      "frame_data": {
+        "damage": "14×3",
+        "guard": "High",
+        "startup": "10",
+        "active": "2, 2, 2",
+        "recovery": "23",
+        "on_block": "+2 (IAD)",
+        "on_hit": "+5 (IAD)",
+        "invuln": null
+      },
+      "notes": null
+    },
+    {
+      "name": "Ground Throw",
+      "category": "universal",
+      "input": "6D or 4D",
+      "nickname": null,
+      "frame_data": {
+        "damage": "80",
+        "guard": "Ground Throw",
+        "startup": "2",
+        "active": "3",
+        "recovery": "38",
+        "on_block": null,
+        "on_hit": "HKD +55",
+        "invuln": null
+      },
+      "notes": null
+    },
+    {
+      "name": "Air Throw",
+      "category": "universal",
+      "input": "j.6D or j.4D",
+      "nickname": null,
+      "frame_data": {
+        "damage": "80",
+        "guard": "Air Throw",
+        "startup": "2",
+        "active": "3",
+        "recovery": "38 or Until Landing+10",
+        "on_block": null,
+        "on_hit": "HKD +55 (IAD)",
+        "invuln": null
+      },
+      "notes": null
+    },
+    {
+      "name": "Dauro",
+      "category": "special",
+      "input": "623P",
+      "nickname": "Duration",
+      "frame_data": {
+        "startup": "16",
+        "active": "3",
+        "recovery": "26",
+        "damage": "35",
+        "guard": "All",
+        "on_block": "-12",
+        "on_hit": "KD +36",
+        "invuln": null
+      },
+      "notes": "Combo starter, juggle extender"
+    },
+    {
+      "name": "Erarlumo",
+      "category": "special",
+      "input": "214P > 4P > 4P",
+      "nickname": "Erarlumo 1",
+      "frame_data": {
+        "startup": "20",
+        "active": "5",
+        "recovery": "17",
+        "damage": "33",
+        "guard": "All",
+        "on_block": "-8",
+        "on_hit": "+7",
+        "invuln": null
+      },
+      "notes": "Delay OK. Frame data shown is for 214P; 214P 4P: startup 14, active 4, rec 31, dmg 35 [40]; 214P 4P 4P: startup 17, active 6, rec 32, dmg 40 [50]"
+    },
+    {
+      "name": "Sildo Detruo",
+      "category": "special",
+      "input": "214K",
+      "nickname": "Shield Destroyer",
+      "frame_data": {
+        "startup": "21",
+        "active": "4",
+        "recovery": "20",
+        "damage": "33",
+        "guard": "High",
+        "on_block": "-10",
+        "on_hit": "KD +18",
+        "invuln": "4-24 Airborne"
+      },
+      "notes": "Air OK. j.214K: startup 30, active until landing, rec 19, on-block -3~-7, on-hit KD +22 (IAS)"
+    },
+    {
+      "name": "Ondo",
+      "category": "special",
+      "input": "236K",
+      "nickname": "Wave",
+      "frame_data": {
+        "startup": "27",
+        "active": "12",
+        "recovery": "9",
+        "damage": "40",
+        "guard": "All",
+        "on_block": "-3",
+        "on_hit": "KD +34",
+        "invuln": null
+      },
+      "notes": null
+    },
+    {
+      "name": "Bajoneto",
+      "category": "special",
+      "input": "236S / 236H",
+      "nickname": "S",
+      "frame_data": {
+        "startup": "15 [18], 87 (236S) / 20 (236H)",
+        "active": "10, 10 (236S) / Until Wall (34) 10 (236H)",
+        "recovery": "Total 49 (236S) / Total 43 (236H)",
+        "on_block": "+21 [+24] (236S) / +23 (236H)",
+        "on_hit": "HKD +31 (236S) / KD +26 [KD +58] (236H)",
+        "damage": "40, 30",
+        "guard": "All (Guard Crush), All* (236S) / All (236H)",
+        "invuln": null
+      },
+      "notes": "Also called Sword Toss; 236S and 236H versions"
+    },
+    {
+      "name": "Agresa Ordono",
+      "category": "special",
+      "input": "j.214S",
+      "nickname": "Slash 'em",
+      "frame_data": {
+        "startup": "12",
+        "active": "4(10)4",
+        "recovery": "Until Landing + 12",
+        "on_block": "-4 (IAS)",
+        "on_hit": "HKD +48 (IAS)",
+        "damage": "33,33 [24,24]",
+        "guard": "All",
+        "invuln": null
+      },
+      "notes": "Air only"
+    },
+    {
+      "name": "Sabrobato",
+      "category": "special",
+      "input": "214H",
+      "nickname": "With swords Saber Strike",
+      "frame_data": {
+        "startup": "21",
+        "active": "4",
+        "recovery": "42",
+        "on_block": "-27 [-27] {-32}",
+        "on_hit": "HKD +33",
+        "damage": "60 [50] {40}",
+        "guard": "All",
+        "invuln": null
+      },
+      "notes": null
+    },
+    {
+      "name": "Calvados",
+      "category": "overdrive",
+      "input": "632146H",
+      "nickname": null,
+      "frame_data": {
+        "startup": "11+13",
+        "active": "60",
+        "recovery": "17",
+        "on_block": "+16",
+        "on_hit": "HKD +72",
+        "damage": "4×29, 70",
+        "guard": "All (Guard Crush)",
+        "invuln": null
+      },
+      "notes": null
+    },
+    {
+      "name": "Mortobato",
+      "category": "overdrive",
+      "input": "236236S",
+      "nickname": "Peerless Death Blow",
+      "frame_data": {
+        "damage": "118 [92] {66}",
+        "guard": "All",
+        "startup": "7+2",
+        "active": "6",
+        "recovery": "51",
+        "on_block": "-38 [-40] {-43}",
+        "on_hit": "HKD +28",
+        "invuln": "1-14F Full"
+      },
+      "notes": "Invincible reversal; also usable as wallbreak ender in combos"
+    }
+  ]
+}

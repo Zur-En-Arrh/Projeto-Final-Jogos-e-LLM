@@ -1,0 +1,100 @@
+# Repository-wide generated and local files
+.DS_Store
+Thumbs.db
+Desktop.ini
+*.lnk
+
+# Local configuration and secrets
+.env
+.env.*
+!.env.example
+*.local
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.tox/
+.nox/
+.coverage*
+htmlcov/
+.venv/
+venv/
+env/
+ENV/
+Scripts/
+Lib/
+Include/
+pyvenv.cfg
+
+# Editors and IDEs
+.idea/
+.vscode/
+*.code-workspace
+
+# Generated/build output
+build/
+dist/
+out/
+target/
+site/
+*.egg-info/
+
+# Test and runtime output
+coverage/
+reports/
+runs/
+outputs/
+results/
+logs/
+*.log
+
+# Raw match database and large local media/datasets
+/Base de Partidas/
+/ggst_corpus_v2.zip
+
+# Large or generated binaries (keep source/data additions explicit)
+*.zip
+*.7z
+*.rar
+*.tar
+*.tar.gz
+*.tgz
+*.mp4
+*.avi
+*.mkv
+*.mov
+*.wmv
+*.wav
+*.flac
+*.mp3
+*.ogg
+*.pdf
+*.exe
+*.dll
+*.pyd
+*.so
+*.dylib
+
+# ML artifacts
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.onnx
+*.h5
+*.keras
+*.pb
+*.tflite
+*.bin
+*.model
+*.pkl
+*.pickle
+*.npy
+*.npz
+
+# Python notebook state
+.ipynb_checkpoints/

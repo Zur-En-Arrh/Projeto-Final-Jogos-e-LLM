@@ -1,0 +1,95 @@
+{
+  "version": 3,
+  "players": {
+    "p1": {
+      "controller_name": "Stick (REAL ARCADE PRO. VONE)",
+      "controller_guid": "030080a4c62400000e55000000007200",
+      "profile": "",
+      "movement": "D-pad + stick",
+      "deadzone": 15,
+      "mapping": {
+        "P": {
+          "type": "button",
+          "index": 0
+        },
+        "S": {
+          "type": "button",
+          "index": 3
+        },
+        "HS": {
+          "type": "button",
+          "index": 5
+        },
+        "RC": {
+          "type": "button",
+          "index": 8
+        },
+        "FD": {
+          "type": "button",
+          "index": 9
+        },
+        "DASH": {
+          "type": "button",
+          "index": 4
+        },
+        "K": {
+          "type": "button",
+          "index": 2
+        },
+        "D": {
+          "type": "button",
+          "index": 1
+        }
+      }
+    },
+    "p2": {
+      "controller_name": "",
+      "controller_guid": "",
+      "profile": "",
+      "movement": "D-pad + stick",
+      "deadzone": 15,
+      "mapping": {}
+    }
+  },
+  "profiles": {},
+  "split": {
+    "key_name": "F8",
+    "vk": 119,
+    "qt_key": 16777271,
+    "combo": [
+      8,
+      9
+    ],
+    "hold_ms": 500,
+    "background": true
+  },
+  "output_dir": "C:\\Users\\11\\Desktop\\Jogos e LLM\\ggst-telemetry-with-audio\\dist\\StriveInputLogger\\data",
+  "characters": {
+    "p1": "Leo Whitefang",
+    "p2": "Sol Badguy"
+  },
+  "ui_scale": null,
+  "first_run_done": true,
+  "audio": {
+    "enabled": true,
+    "device": "Alto-falantes (Captain 300) [Loopback]"
+  },
+  "health": {
+    "mode": "import_later",
+    "mode_chosen": true,
+    "device": "auto",
+    "model_path": "",
+    "config_path": "",
+    "monitor": 1,
+    "region": null,
+    "fps": 30,
+    "import_fps": 30,
+    "max_sample_age_ms": 200,
+    "temporal": {},
+    "last_video_dir": "D:\\OBS Gravações"
+  },
+  "advanced": {
+    "sdl_video_driver": "",
+    "sdl_hints": {}
+  }
+}

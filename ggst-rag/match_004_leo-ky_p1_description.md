@@ -1,0 +1,72 @@
+Descartado como menu: nada identificado no início/fim (o log começa em f92 com inputs de jogo e termina em f4264; não há botões repetidos de menu). Intervalo considerado como jogo: f92 (1.55s) → f4264 (71.08s). O restante até f4688 é ocioso.
+
+Observações sobre o lado: o personagem começa à esquerda (forward = RIGHT). Não há indicação clara de troca de lado; mantive essa suposição. Vários trechos em que o jogador segura LEFT/DOWN+LEFT (back) para defender sugerem que o oponente estava pressionando. Os "recuos" abaixo são interpretados como back = LEFT.
+
+### Linha do tempo
+- [t=1.55s f92] Agacha segurando para trás (DOWN+LEFT) por ~25f — numpad: 1 — golpe: não é golpe (defesa/agachar recuando) — confiança: média
+- [t=2.39s f143] Dash para frente, com S durante o dash (S pressionado 6f depois), solta o dash e segura S por 15f — numpad: dash + 5S (S segurado) — golpe: não identificado como golpe específico (5S não existe no RAG; normais de S: c.S/f.S) — confiança: baixa (provavelmente f.S ou c.S após dash; S segurado ~15f)
+- [t=2.85s f171] HS (12f segurado) parado — numpad: 5H — golpe: 5H — confiança: alta
+- [t=3.20s f191] DOWN → DOWN+LEFT → +S, DOWN solto, LEFT solto, S segurado por 47f — numpad: 1 + S → [1]... S segurado — golpe: não identificado com certeza; padrão de back-charge + S sem avançar para frente. Possível tentativa de [4]6S (Gravierte Würde) sem completar o RIGHT, ou 2S/Guard Stance — confiança: baixa
+- [t=4.58s f274] Dash curto para frente (9f) — numpad: 66/dash — golpe: dash — confiança: alta
+- [t=4.97s f298] Dash para frente + K durante o dash — numpad: dash → 5K — golpe: 5K (após dash) — confiança: média
+- [t=5.38s f322] K, depois K novamente (f342) — numpad: 5K, 5K — golpe: 5K ×2 — confiança: alta
+- [t=5.90s f353] S (8f) — numpad: 5S/c.S — golpe: c.S (ou f.S dependendo da distância) — confiança: média
+- [t=6.17s f369] HS (6f) — numpad: 5H — golpe: 5H — confiança: alta (sequência 5K → 5K → S → H em pressão)
+- [t=6.49s f389] DOWN → DOWN+LEFT → +S (segurado 43f) — numpad: 1 + S segurado — golpe: não identificado; mesmo padrão de back-charge + S de f191 — confiança: baixa
+- [t=7.66s f459] Anda para frente, dash curto, anda de novo — numpad: 6, 66 — golpe: movimento — confiança: alta
+- [t=8.29s f497] Dash + K — numpad: dash → 5K — golpe: 5K — confiança: média
+- [t=8.71s f522] K — numpad: 5K — golpe: 5K — confiança: alta
+- [t=8.90s f534] HS — numpad: 5H — golpe: 5H — confiança: alta
+- [t=9.79s f587] S (5f) — numpad: 5S — golpe: c.S ou f.S — confiança: média
+- [t=10.05s f602] HS (6f) — numpad: 5H — golpe: 5H — confiança: alta
+- [t=10.38s f622] DOWN → DOWN+LEFT → HS segurado (23f) — numpad: 1 + H — golpe: não identificado (back-charge + H; possível tentativa de [4]6H sem avançar, ou 2H sem completar) — confiança: baixa
+- [t=10.98s f658] Repete DOWN → DOWN+LEFT → HS (7f) — numpad: 1 + H — golpe: não identificado (mesma tentativa) — confiança: baixa
+- [t=15.19s f911] Dash + S (segurado ~35f) — numpad: dash → S segurado — golpe: não identificado; possível c.S/f.S ou Guard Attack — confiança: baixa
+- [t=16.33s f979] Anda LEFT + DOWN (28f) — numpad: 1/4 — golpe: defesa agachado recuando — confiança: média
+- [t=17.04s f1022] Dash para frente (RIGHT) → UP+RIGHT → solta, FD pressionado, depois LEFT+FD — numpad: dash, 9, FD — golpe: pulo para frente e Faultless Defense — confiança: média
+- [t=17.57s f1054] LEFT + K — numpad: 4K — golpe: 5K (andando para trás; não há 4K no RAG) — confiança: média
+- [t=18.05s f1083] Anda RIGHT (~20f), depois dash — numpad: 6, 66 — golpe: movimento — confiança: alta
+- [t=18.69s f1121] DOWN+RIGHT (16f) — numpad: 3 — golpe: agachar avançando — confiança: média
+- [t=19.06s f1143] Dash → UP+LEFT (pulo para trás) → RIGHT → FD (3f) — numpad: dash, 7, FD — golpe: movimento defensivo com FD — confiança: média
+- [t=19.63s f1177] RIGHT + K — numpad: 6K — golpe: 6K — confiança: média
+- [t=20.17s f1210] S (18f) — numpad: 5S — golpe: c.S ou f.S — confiança: média
+- [t=20.78s f1246] Dash + S (+ nova batida de DASH em f1257) — numpad: dash → S — golpe: f.S/c.S após dash — confiança: baixa
+- [t=21.32s f1279] S, depois HS (f1295) — numpad: 5S, 5H — golpe: c.S/f.S → 5H — confiança: média
+- [t=21.98s f1318] DOWN → DOWN+LEFT → +S (4f) — numpad: 1 + S — golpe: possível 2S ou tentativa de [4]6S sem completar — confiança: baixa
+- [t=22.40s f1343] Dash → Roman Cancel (RC, 4f) → DOWN — numpad: dash, RC — golpe: Roman Cancel (usado após dash) — confiança: alta (RC dedicado)
+- [t=22.67s f1360] DOWN+HS, depois DOWN+HS de novo (f1368) — numpad: 2H, 2H — golpe: 2H ×2 — confiança: alta
+- [t=22.92s f1379] DOWN → DOWN+RIGHT → +S segurado (49f) — numpad: 3 + S — golpe: não identificado; possível Guard Stance/charge — confiança: baixa
+- [t=24.31s f1458] S (5f) — numpad: 5S — golpe: c.S/f.S — confiança: média
+- [t=24.69s f1481] LEFT, DOWN+LEFT, DOWN+RIGHT, LEFT + S — numpad: 4, 1, 3, 4S — golpe: movimento defensivo/oscilação de charge ([4]/[2] → 6 → S), possível tentativa de [4]6S — confiança: baixa
+- [t=31.25s f1874] P ×3 (f1874, f1905, f1918) — numpad: 5P ×3 — golpe: 5P ×3 — confiança: alta
+- [t=35.28s f2116] LEFT (15f), depois dash para frente com DOWN+K+RIGHT — numpad: 4, dash, 2K/3K — golpe: dash → 2K (agachado, pressão baixa) — confiança: média
+- [t=35.89s f2153] RIGHT+K, depois DOWN+RIGHT+K — numpad: 6K → 3K — golpe: 6K → 2K/3K (sem 3K no RAG: 2K) — confiança: baixa
+- [t=36.53s f2191] UP + HS — numpad: 8H (pulo + H) — golpe: j.H — confiança: alta
+- [t=38.53s f2311] Dash + S (aprox.), depois novamente (f2361 dash + S) — numpad: dash → S ×2 — golpe: c.S/f.S após dash — confiança: baixa
+- [t=39.89s f2393] DOWN+HS — numpad: 2H — golpe: 2H — confiança: alta
+- [t=40.14s f2408] DOWN+LEFT + S segurado (50f) — numpad: 1 + S — golpe: não identificado (mesmo padrão de back-charge + S) — confiança: baixa
+- [t=41.43s f2485] S — numpad: 5S — golpe: c.S/f.S — confiança: média
+- [t=41.96s f2517] DOWN → DOWN+LEFT → LEFT+HS segurado (38f) — numpad: 1 → 4 + H — golpe: não identificado; possível [4]H (Guard Stance) ou tentativa de [4]6H — confiança: baixa
+- [t=46.23s f2773] Dash + S — numpad: dash → S — golpe: f.S/c.S — confiança: baixa
+- [t=46.93s f2816] DOWN+LEFT (~93f) — numpad: 1 — golpe: defesa agachado recuando (bloqueando) — confiança: média
+- [t=48.57s f2914] RIGHT + S, depois DOWN+LEFT (~95f) — numpad: 6S, 1 — golpe: c.S/f.S → defesa agachado — confiança: média
+- [t=51.08s f3078] LEFT + D (6f) — numpad: 4D — golpe: Ground Throw (4D) — confiança: média (pode ser a tentativa de arremesso)
+- [t=52.33s f3140] LEFT (andando para trás), dash com LEFT+K — numpad: 4, 44, K — golpe: backdash + 5K — confiança: baixa
+- [t=53.58s f3214] RIGHT → DOWN+RIGHT; dash; DOWN+RIGHT segurado por muito tempo (~200f) — numpad: 6, 3 — golpe: avanço/agachar (esperando) — confiança: média
+- [t=58.27s f3495] FD (9f) com DOWN+RIGHT — numpad: 3 + FD — golpe: Faultless Defense — confiança: alta
+- [t=60.10s f3606] K, depois D (DOWN+RIGHT+D) — numpad: 3K, 3D — golpe: 2K/6K, depois 2D (ou 3D = dust agachado; RAG só tem 2D) — confiança: baixa
+- [t=60.89s f3653] DOWN+LEFT + HS — numpad: 1H — golpe: 2H — confiança: média
+- [t=61.95s f3717] K ×3 (f3717, f3735, f3752), S (f3765), HS (f3783) — numpad: 5K ×3 → 5S → 5H — golpe: 5K ×3 → c.S/f.S → 5H — confiança: média
+- [t=63.44s f3806] DOWN → DOWN+LEFT → LEFT+S segurado (50f) — numpad: 1 + S segurado — golpe: não identificado (back-charge + S) — confiança: baixa
+- [t=64.87s f3891] RIGHT (~64f), depois LEFT (~11f) — numpad: 6, 4 — golpe: andar para frente e recuar — confiança: alta
+- [t=68.78s f4126] DOWN+LEFT (~46f) — numpad: 1 — golpe: defesa agachado recuando — confiança: média
+- [t=69.61s f4176] S+D simultâneos — numpad: S+D — golpe: Burst — confiança: alta
+- [t=70.00s f4199] LEFT + DOWN (~10f), depois dash com DOWN+K, RIGHT+K, DOWN+RIGHT+K ×2 — numpad: 1, dash, 2K, 3K — golpe: dash → 2K → 2K — confiança: média
+
+### Resumo
+- **Pressão em strings de normais:** o padrão mais repetido é 5K → 5K → S (c.S/f.S) → 5H, com dash antes de alguns blocos. Também aparece 5P ×3 e 2H, 2K, 6K como ferramentas de pressão.
+- **Uso de dash:** dash para frente usado com frequência para fechar distância, seguido de K ou S. Há um Roman Cancel logo após um dash (f1347).
+- **Defesa/Guard:** longos trechos de DOWN+LEFT (agachado recuando) indicam defesa; FD usado algumas vezes (f1036, f1157, f3495). Burst (S+D) em f4176, sem relação aparente com combo.
+- **Tentativas de charge:** DOWN → DOWN+LEFT → S/H segurado aparece várias vezes sem soltar para frente com RIGHT. Parece back-charge incompleto ou 2S/2H misinputs, e foi marcado como baixa confiança em vez de forçar [4]6S/[4]6H.
+- **Anti-air/aéreos:** apenas um UP+HS (j.H em f2191); nenhum golpe especial confirmado, nenhum Eisensturm ou Kaltes Gestöber identificado.
+- **Incertezas:** diferenciar c.S de f.S depende de distância (não informada); S segurado por muitos frames pode indicar Guard Attack ([H]S/[S]H), mas sem confirmação não afirmei; inputs com DOWN+RIGHT+K podem ser 2K ou 3K, só 2K existe no RAG.

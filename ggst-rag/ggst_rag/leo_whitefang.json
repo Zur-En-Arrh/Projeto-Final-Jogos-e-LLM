@@ -1,0 +1,498 @@
+{
+  "character": "Leo_Whitefang",
+  "moves": [
+    {
+      "name": "5P",
+      "category": "normal",
+      "input": "5P",
+      "nickname": "Knock knock it's time to block",
+      "frame_data": {
+        "damage": "26",
+        "guard": "All",
+        "startup": "5",
+        "active": "5",
+        "recovery": "6",
+        "on_block": "-1",
+        "on_hit": "+2",
+        "invuln": null
+      },
+      "notes": null
+    },
+    {
+      "name": "5K",
+      "category": "normal",
+      "input": "5K",
+      "nickname": null,
+      "frame_data": {
+        "damage": "32",
+        "guard": "All",
+        "startup": "9",
+        "active": "4",
+        "recovery": "13",
+        "on_block": "-3",
+        "on_hit": "0",
+        "invuln": null
+      },
+      "notes": null
+    },
+    {
+      "name": "c.S",
+      "category": "normal",
+      "input": "c.S",
+      "nickname": "Use your head when you get close",
+      "frame_data": {
+        "damage": "40",
+        "guard": "All",
+        "startup": "7",
+        "active": "6",
+        "recovery": "10",
+        "on_block": "+1",
+        "on_hit": "+4",
+        "invuln": null
+      },
+      "notes": null
+    },
+    {
+      "name": "f.S",
+      "category": "normal",
+      "input": "f.S",
+      "nickname": null,
+      "frame_data": {
+        "damage": "34",
+        "guard": "All",
+        "startup": "12",
+        "active": "6",
+        "recovery": "21",
+        "on_block": "-13",
+        "on_hit": "-10",
+        "invuln": null
+      },
+      "notes": null
+    },
+    {
+      "name": "5H",
+      "category": "normal",
+      "input": "5H",
+      "nickname": null,
+      "frame_data": {
+        "damage": "42",
+        "guard": "All",
+        "startup": "15",
+        "active": "5",
+        "recovery": "22",
+        "on_block": "-10",
+        "on_hit": "-7",
+        "invuln": null
+      },
+      "notes": "Large slow poke; later active frames hit every low profile move"
+    },
+    {
+      "name": "5D",
+      "category": "normal",
+      "input": "5D",
+      "nickname": null,
+      "frame_data": {
+        "damage": "40 / 50",
+        "guard": "High",
+        "startup": "20 / 28",
+        "active": "3",
+        "recovery": "26",
+        "on_block": "-15 / -10",
+        "on_hit": "0 / KD +36",
+        "invuln": null
+      },
+      "notes": "Universal overhead; values are Dust Attack / Charged Dust Attack (hold D)"
+    },
+    {
+      "name": "[H]S or [S]H",
+      "category": "normal",
+      "input": "[H]S or [S]H",
+      "nickname": "[S] Version",
+      "frame_data": {
+        "damage": "42",
+        "guard": "All",
+        "startup": "10",
+        "active": "3",
+        "recovery": "14",
+        "on_block": "0",
+        "on_hit": "KD +40",
+        "invuln": "1 Hit Mid/High Armour 1-9"
+      },
+      "notes": "Guard Attack data. Guard Stance after f.S or 5H: startup 5, recovery 16, guard point 5-until released"
+    },
+    {
+      "name": "2P",
+      "category": "normal",
+      "input": "2P",
+      "nickname": null,
+      "frame_data": {
+        "damage": "22",
+        "guard": "All",
+        "startup": "6",
+        "active": "4",
+        "recovery": "8",
+        "on_block": "-2",
+        "on_hit": "+1",
+        "invuln": null
+      },
+      "notes": "Jab that hits lower than 5P"
+    },
+    {
+      "name": "2K",
+      "category": "normal",
+      "input": "2K",
+      "nickname": "Swiss army kick",
+      "frame_data": {
+        "damage": "26",
+        "guard": "Low",
+        "startup": "7",
+        "active": "6",
+        "recovery": "11",
+        "on_block": "-5",
+        "on_hit": "-2",
+        "invuln": null
+      },
+      "notes": null
+    },
+    {
+      "name": "2S",
+      "category": "normal",
+      "input": "2S",
+      "nickname": null,
+      "frame_data": {
+        "damage": "26",
+        "guard": "Low",
+        "startup": "10",
+        "active": "3",
+        "recovery": "13",
+        "on_block": "-2",
+        "on_hit": "+1",
+        "invuln": null
+      },
+      "notes": null
+    },
+    {
+      "name": "2H",
+      "category": "normal",
+      "input": "2H",
+      "nickname": null,
+      "frame_data": {
+        "damage": "44",
+        "guard": "All",
+        "startup": "12",
+        "active": "8",
+        "recovery": "29",
+        "on_block": "-20",
+        "on_hit": "KD +22",
+        "invuln": null
+      },
+      "notes": null
+    },
+    {
+      "name": "2D",
+      "category": "normal",
+      "input": "2D",
+      "nickname": null,
+      "frame_data": {
+        "damage": "40",
+        "guard": "Low",
+        "startup": "12",
+        "active": "6",
+        "recovery": "19",
+        "on_block": "-8",
+        "on_hit": "HKD +48",
+        "invuln": "5-18F Semi-Airborne"
+      },
+      "notes": null
+    },
+    {
+      "name": "6P",
+      "category": "normal",
+      "input": "6P",
+      "nickname": null,
+      "frame_data": {
+        "damage": "38",
+        "guard": "All",
+        "startup": "10",
+        "active": "5",
+        "recovery": "21",
+        "on_block": "-9",
+        "on_hit": "+3",
+        "invuln": "1-3 Below Crouch 4-14 Low Profile"
+      },
+      "notes": null
+    },
+    {
+      "name": "6K",
+      "category": "normal",
+      "input": "6K",
+      "nickname": null,
+      "frame_data": {
+        "damage": "30",
+        "guard": "All",
+        "startup": "14",
+        "active": "3",
+        "recovery": "18",
+        "on_block": "-4",
+        "on_hit": "-1",
+        "invuln": null
+      },
+      "notes": null
+    },
+    {
+      "name": "6H",
+      "category": "normal",
+      "input": "6H",
+      "nickname": "Not an overhead",
+      "frame_data": {
+        "damage": "50",
+        "guard": "All",
+        "startup": "28",
+        "active": "2",
+        "recovery": "30",
+        "on_block": "-15",
+        "on_hit": "-12",
+        "invuln": null
+      },
+      "notes": null
+    },
+    {
+      "name": "j.P",
+      "category": "normal",
+      "input": "j.P",
+      "nickname": null,
+      "frame_data": {
+        "damage": "24",
+        "guard": "High",
+        "startup": "5",
+        "active": "3",
+        "recovery": "9",
+        "on_block": "+5~+6 (IAD j.PPPP)",
+        "on_hit": "+8~+9 (IAD j.PPPP)",
+        "invuln": null
+      },
+      "notes": null
+    },
+    {
+      "name": "j.K",
+      "category": "normal",
+      "input": "j.K",
+      "nickname": null,
+      "frame_data": {
+        "damage": "30",
+        "guard": "High",
+        "startup": "10",
+        "active": "7",
+        "recovery": "25",
+        "on_block": "0 (IAD)",
+        "on_hit": "+3 (IAD)",
+        "invuln": null
+      },
+      "notes": null
+    },
+    {
+      "name": "j.S",
+      "category": "normal",
+      "input": "j.S",
+      "nickname": "Hopefully not a DP misinput",
+      "frame_data": {
+        "damage": "24×2",
+        "guard": "High",
+        "startup": "7",
+        "active": "3(3)3",
+        "recovery": "17",
+        "on_block": "+6 (IAD)",
+        "on_hit": "+9 (IAD)",
+        "invuln": null
+      },
+      "notes": null
+    },
+    {
+      "name": "j.H",
+      "category": "normal",
+      "input": "j.H",
+      "nickname": null,
+      "frame_data": {
+        "damage": "42",
+        "guard": "High",
+        "startup": "11",
+        "active": "3",
+        "recovery": "19",
+        "on_block": "+3 (IAD)",
+        "on_hit": "+6 (IAD)",
+        "invuln": null
+      },
+      "notes": null
+    },
+    {
+      "name": "j.D",
+      "category": "normal",
+      "input": "j.D",
+      "nickname": null,
+      "frame_data": {
+        "damage": "44",
+        "guard": "High",
+        "startup": "22",
+        "active": "Until Landing",
+        "recovery": "15",
+        "on_block": "-6 ~ -2",
+        "on_hit": "-3 ~ +1",
+        "invuln": null
+      },
+      "notes": null
+    },
+    {
+      "name": "Ground Throw",
+      "category": "universal",
+      "input": "6D / 4D",
+      "nickname": null,
+      "notes": null,
+      "frame_data": {
+        "damage": "80",
+        "guard": "Ground Throw",
+        "startup": "2",
+        "active": "3",
+        "recovery": "38",
+        "on_block": null,
+        "on_hit": "HKD +50",
+        "invuln": null
+      }
+    },
+    {
+      "name": "Air Throw",
+      "category": "universal",
+      "input": "j.6D / j.4D",
+      "nickname": null,
+      "notes": null,
+      "frame_data": {
+        "damage": "80",
+        "guard": "Air Throw",
+        "startup": "2",
+        "active": "3",
+        "recovery": "38 or Until Landing+10",
+        "on_block": null,
+        "on_hit": "HKD +48 (IAD)",
+        "invuln": null
+      }
+    },
+    {
+      "name": "Gravierte Würde",
+      "category": "special",
+      "input": "[4]6S / [4]6H",
+      "nickname": "Boom",
+      "notes": "Charge input (back, then forward)",
+      "frame_data": {
+        "damage": "20×2 / 16×4",
+        "guard": "All / All",
+        "startup": "10 / 35",
+        "active": "31 or Until Hit*2 / Until Hit*4",
+        "recovery": "Total 50F / Total 66F",
+        "on_block": "-12 / +17",
+        "on_hit": "-9 / +20",
+        "invuln": null
+      }
+    },
+    {
+      "name": "Eisensturm",
+      "category": "special",
+      "input": "[2]8S / [2]8H",
+      "nickname": null,
+      "notes": "Charge input (down, then up); fully invulnerable reversal",
+      "frame_data": {
+        "damage": "28,25 / 28,25,28",
+        "guard": "All / All",
+        "startup": "9 / 10",
+        "active": "3,12 / 3,12(10)5",
+        "recovery": "45 / 46",
+        "on_block": "-40 / -56",
+        "on_hit": "KD +6 / KD +23",
+        "invuln": "Full 1-11 ([2]8S)"
+      }
+    },
+    {
+      "name": "Erstes Kaltes Gestöber",
+      "category": "special",
+      "input": "236S",
+      "nickname": null,
+      "frame_data": {
+        "startup": "12",
+        "active": "3",
+        "recovery": "20",
+        "on_block": "-6",
+        "on_hit": "KD +30",
+        "damage": "37",
+        "guard": "All",
+        "invuln": null
+      },
+      "notes": null
+    },
+    {
+      "name": "Zweites Kaltes Gestöber",
+      "category": "special",
+      "input": "236H",
+      "nickname": "Please cross up responsibly. Leo is not liable for throws resulting from misuse.",
+      "frame_data": {
+        "startup": "25 [27]",
+        "active": "3 [2]",
+        "recovery": "22 [15]",
+        "on_block": "-6 [+2]",
+        "on_hit": "KD +26 [KD +34]",
+        "damage": "41",
+        "guard": "All",
+        "invuln": "Pass-through 16-24"
+      },
+      "notes": null
+    },
+    {
+      "name": "Turbulenz",
+      "category": "special",
+      "input": "214S",
+      "nickname": null,
+      "frame_data": {
+        "startup": "21",
+        "active": "6",
+        "recovery": "21",
+        "on_block": "-8",
+        "on_hit": "KD +37",
+        "damage": "55",
+        "guard": "All",
+        "invuln": null
+      },
+      "notes": "Hold OK"
+    },
+    {
+      "name": "Stahlwirbel",
+      "category": "overdrive",
+      "input": "632146S",
+      "nickname": null,
+      "frame_data": {
+        "startup": "4+1",
+        "active": null,
+        "recovery": "Total 27F",
+        "on_block": "+14",
+        "on_hit": "HKD +67",
+        "damage": "160",
+        "guard": "All",
+        "invuln": null
+      },
+      "notes": "During Brynhildr Stance"
+    },
+    {
+      "name": "Leidenschaft des Dirigenten",
+      "category": "overdrive",
+      "input": "632146H",
+      "nickname": "He will not turn around when he whiffs.",
+      "frame_data": {
+        "damage": "17*4,42",
+        "guard": "All",
+        "startup": "10+1",
+        "active": "8(15)12(13)8(10)8(44)6",
+        "recovery": "43",
+        "on_block": "-33",
+        "on_hit": "HKD +34",
+        "invuln": "1-18 Full"
+      },
+      "notes": "Metered reversal with long invulnerability; combo ender for Super Wallbreak."
+    }
+  ]
+}

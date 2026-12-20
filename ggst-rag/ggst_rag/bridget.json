@@ -1,0 +1,583 @@
+{
+  "character": "Bridget",
+  "moves": [
+    {
+      "name": "5P",
+      "category": "normal",
+      "input": "5P",
+      "nickname": "This is my personal space",
+      "frame_data": {
+        "damage": "20",
+        "guard": "All",
+        "startup": "8",
+        "active": "2",
+        "recovery": "14",
+        "on_block": "-6",
+        "on_hit": "-3",
+        "invuln": null
+      },
+      "notes": "Fast mid-range poke; similar to an average 5K"
+    },
+    {
+      "name": "5K",
+      "category": "normal",
+      "input": "5K",
+      "nickname": null,
+      "frame_data": {
+        "damage": "24",
+        "guard": "All",
+        "startup": "6",
+        "active": "5",
+        "recovery": "9",
+        "on_block": "-2",
+        "on_hit": "+1",
+        "invuln": null
+      },
+      "notes": "Standing jab with fast startup and long active time"
+    },
+    {
+      "name": "c.S",
+      "category": "normal",
+      "input": "c.S",
+      "nickname": null,
+      "frame_data": {
+        "damage": "18×2",
+        "guard": "All",
+        "startup": "7",
+        "active": "3, 3",
+        "recovery": "13",
+        "on_block": "+1",
+        "on_hit": "+13",
+        "invuln": null
+      },
+      "notes": "Basic pressure starter; hits twice"
+    },
+    {
+      "name": "f.S",
+      "category": "normal",
+      "input": "f.S",
+      "nickname": null,
+      "frame_data": {
+        "damage": "30",
+        "guard": "All",
+        "startup": "10",
+        "active": "5",
+        "recovery": "18",
+        "on_block": "-9",
+        "on_hit": "-6",
+        "invuln": null
+      },
+      "notes": "Main long-range poke; disjointed at the tip"
+    },
+    {
+      "name": "S Follow-Up",
+      "category": "normal",
+      "input": "S Follow-Up (f.SS/2SS)",
+      "nickname": "You better not have pressed anything.",
+      "notes": "S after f.S or 2S, on hit or block",
+      "frame_data": {
+        "damage": "40",
+        "guard": "All",
+        "startup": "12",
+        "active": "4",
+        "recovery": "27",
+        "on_block": "-12",
+        "on_hit": "KD +31",
+        "invuln": null
+      }
+    },
+    {
+      "name": "5H",
+      "category": "normal",
+      "input": "5H",
+      "nickname": null,
+      "notes": null,
+      "frame_data": {
+        "damage": "38",
+        "guard": "All",
+        "startup": "11",
+        "active": "5",
+        "recovery": "29",
+        "on_block": "-17",
+        "on_hit": "-14",
+        "invuln": null
+      }
+    },
+    {
+      "name": "H Follow-Up",
+      "category": "normal",
+      "input": "H Follow-Up (5HH/2HH)",
+      "nickname": null,
+      "notes": "H after 5H or 2H, on hit or block",
+      "frame_data": {
+        "damage": "40",
+        "guard": "All",
+        "startup": "12",
+        "active": "4",
+        "recovery": "26",
+        "on_block": "-13",
+        "on_hit": "KD +23 [KD +29]",
+        "invuln": null
+      }
+    },
+    {
+      "name": "5D",
+      "category": "normal",
+      "input": "5D",
+      "nickname": null,
+      "notes": "Dust Attack shown. Charged: dmg 62, startup 28, on-block -10, on-hit KD +36",
+      "frame_data": {
+        "damage": "50",
+        "guard": "High",
+        "startup": "20",
+        "active": "3",
+        "recovery": "26",
+        "on_block": "-15",
+        "on_hit": "0",
+        "invuln": null
+      }
+    },
+    {
+      "name": "2P",
+      "category": "normal",
+      "input": "2P",
+      "nickname": null,
+      "frame_data": {
+        "damage": "18",
+        "guard": "All",
+        "startup": "7",
+        "active": "4",
+        "recovery": "9",
+        "on_block": "-3",
+        "on_hit": "0",
+        "invuln": null
+      },
+      "notes": "Combos into 2K on Counter Hit"
+    },
+    {
+      "name": "2K",
+      "category": "normal",
+      "input": "2K",
+      "nickname": null,
+      "frame_data": {
+        "damage": "18",
+        "guard": "Low",
+        "startup": "5",
+        "active": "3",
+        "recovery": "11",
+        "on_block": "-2",
+        "on_hit": "+1",
+        "invuln": null
+      },
+      "notes": "Fastest button; low mix-up option"
+    },
+    {
+      "name": "2S",
+      "category": "normal",
+      "input": "2S",
+      "nickname": null,
+      "frame_data": {
+        "damage": "14×2",
+        "guard": "Low",
+        "startup": "11",
+        "active": "3, 3",
+        "recovery": "20",
+        "on_block": "-9",
+        "on_hit": "-6",
+        "invuln": null
+      },
+      "notes": "Low poke; answer to low-profile moves"
+    },
+    {
+      "name": "2H",
+      "category": "normal",
+      "input": "2H",
+      "nickname": null,
+      "frame_data": {
+        "damage": "34",
+        "guard": "All",
+        "startup": "11",
+        "active": "11",
+        "recovery": "24",
+        "on_block": "-18",
+        "on_hit": "-15",
+        "invuln": null
+      },
+      "notes": "Combo tool and preemptive anti-air"
+    },
+    {
+      "name": "2D",
+      "category": "normal",
+      "input": "2D",
+      "nickname": null,
+      "frame_data": {
+        "startup": "13",
+        "active": "4",
+        "recovery": "15",
+        "on_block": "-6",
+        "on_hit": "HKD +54",
+        "guard": "Low",
+        "damage": "30",
+        "invuln": null
+      },
+      "notes": "Only way to end combos in hard knockdown without meter; leads to yo-yo setplay"
+    },
+    {
+      "name": "6P",
+      "category": "normal",
+      "input": "6P",
+      "nickname": "One of the few 6Ps to use a weapon",
+      "frame_data": {
+        "startup": "10",
+        "active": "6",
+        "recovery": "22",
+        "on_block": "-14",
+        "on_hit": "KD +21",
+        "guard": "All",
+        "damage": "27",
+        "invuln": "1-3 Below Crouch 4-17 Low Profile"
+      },
+      "notes": "Anti-air, large hitbox; hard knockdown on Counter Hit"
+    },
+    {
+      "name": "6K",
+      "category": "normal",
+      "input": "6K",
+      "nickname": null,
+      "frame_data": {
+        "startup": "11",
+        "active": "5",
+        "recovery": "13",
+        "on_block": "-4",
+        "on_hit": "-1",
+        "guard": "All",
+        "damage": "29",
+        "invuln": null
+      },
+      "notes": "Combo filler and frame trap from P / K normals"
+    },
+    {
+      "name": "6H",
+      "category": "normal",
+      "input": "6H",
+      "nickname": "Weapon of mass destruction",
+      "frame_data": {
+        "startup": "13",
+        "active": "9",
+        "recovery": "13",
+        "on_block": "-12",
+        "on_hit": "KD +34 [KD +45]",
+        "guard": "All",
+        "damage": "45",
+        "invuln": "13-??F Airborne"
+      },
+      "notes": "Wallbounce; corner combo tool and frame trap from K normals"
+    },
+    {
+      "name": "j.P",
+      "category": "normal",
+      "input": "j.P",
+      "nickname": null,
+      "frame_data": {
+        "startup": "6",
+        "active": "6",
+        "recovery": "10",
+        "damage": "15",
+        "guard": "High",
+        "on_block": "+6~+4 (IAD j.PPP)",
+        "on_hit": "+9~+7 (IAD j.PPP)",
+        "invuln": null
+      },
+      "notes": null
+    },
+    {
+      "name": "j.K",
+      "category": "normal",
+      "input": "j.K",
+      "nickname": null,
+      "frame_data": {
+        "startup": "7",
+        "active": "3",
+        "recovery": "18",
+        "damage": "20",
+        "guard": "High",
+        "on_block": "-3 (IAD)",
+        "on_hit": "0 (IAD)",
+        "invuln": null
+      },
+      "notes": null
+    },
+    {
+      "name": "j.S",
+      "category": "normal",
+      "input": "j.S",
+      "nickname": null,
+      "frame_data": {
+        "startup": "10",
+        "active": "6",
+        "recovery": "15",
+        "damage": "14×2",
+        "guard": "High",
+        "on_block": "+3 (IAD)",
+        "on_hit": "+6 (IAD)",
+        "invuln": null
+      },
+      "notes": null
+    },
+    {
+      "name": "j.H",
+      "category": "normal",
+      "input": "j.H",
+      "nickname": null,
+      "frame_data": {
+        "startup": "10",
+        "active": "4",
+        "recovery": "22",
+        "damage": "34",
+        "guard": "High",
+        "on_block": "+2 (IAD)",
+        "on_hit": "+5 (IAD)",
+        "invuln": null
+      },
+      "notes": null
+    },
+    {
+      "name": "j.D",
+      "category": "normal",
+      "input": "j.D",
+      "nickname": null,
+      "notes": null,
+      "frame_data": {
+        "damage": "16×3",
+        "guard": "High",
+        "startup": "15",
+        "active": "18",
+        "recovery": "16",
+        "on_block": "+0 (IAD)",
+        "on_hit": "KD +33 (IAD)",
+        "invuln": null
+      }
+    },
+    {
+      "name": "Ground Throw",
+      "category": "universal",
+      "input": "6D / 4D",
+      "nickname": null,
+      "notes": null,
+      "frame_data": {
+        "damage": "70",
+        "guard": "Ground Throw",
+        "startup": "2",
+        "active": "3",
+        "recovery": "38",
+        "on_block": null,
+        "on_hit": "HKD +46",
+        "invuln": null
+      }
+    },
+    {
+      "name": "Air Throw",
+      "category": "universal",
+      "input": "j.6D / j.4D",
+      "nickname": null,
+      "notes": null,
+      "frame_data": {
+        "damage": "70",
+        "guard": "Air Throw",
+        "startup": "2",
+        "active": "3",
+        "recovery": "38 or Until Landing+10",
+        "on_block": null,
+        "on_hit": "HKD +55 (IAD)",
+        "invuln": null
+      }
+    },
+    {
+      "name": "Stop and Dash (Hit on send)",
+      "category": "special",
+      "input": "236S / 236H",
+      "nickname": null,
+      "notes": "Air OK. 236S: recovery Total 46, block -12, hit -9. 236H: Total 38, block -4, hit -1",
+      "frame_data": {
+        "damage": "40",
+        "guard": "All",
+        "startup": "15",
+        "active": "21",
+        "recovery": "Total 46 (S) / Total 38 (H)",
+        "on_block": "-12 (S) / -4 (H)",
+        "on_hit": "-9 (S) / -1 (H)",
+        "invuln": null
+      }
+    },
+    {
+      "name": "Stop and Dash (Hit on return)",
+      "category": "special",
+      "input": "214S / H",
+      "nickname": "Let the fun begin!",
+      "notes": "Air OK",
+      "frame_data": {
+        "damage": "40",
+        "guard": "All",
+        "startup": "130",
+        "active": "~",
+        "recovery": "Total 30",
+        "on_block": "~",
+        "on_hit": "~",
+        "invuln": null
+      }
+    },
+    {
+      "name": "Rolling Movement",
+      "category": "special",
+      "input": "214K",
+      "nickname": "Mixup, combo, and neutral tool—all rolled into one!",
+      "notes": "With a yo-yo (Air & Hold OK); also has a version without yo-yo",
+      "frame_data": {
+        "damage": "32 [55]",
+        "guard": "All",
+        "startup": "20~38",
+        "active": "Until Landing",
+        "recovery": "0",
+        "on_block": "+16 (Airborne)",
+        "on_hit": "+19 (Airborne)",
+        "invuln": "5F onwards Airborne"
+      }
+    },
+    {
+      "name": "Starship",
+      "category": "special",
+      "input": "623P",
+      "nickname": "Break through pressure with a smile!",
+      "notes": "Invincible reversal",
+      "frame_data": {
+        "damage": "16×4",
+        "guard": "All",
+        "startup": "9",
+        "active": "3,3,3,3",
+        "recovery": "51",
+        "on_block": "-40",
+        "on_hit": "KD +4",
+        "invuln": "1-11 Full"
+      }
+    },
+    {
+      "name": "Kick Start My Heart",
+      "category": "special",
+      "input": "236K",
+      "nickname": null,
+      "notes": null,
+      "frame_data": {
+        "damage": "29",
+        "guard": "All",
+        "startup": "7",
+        "active": "25",
+        "recovery": "16",
+        "on_block": "-27~-3",
+        "on_hit": "-24~0",
+        "invuln": null
+      }
+    },
+    {
+      "name": "Brake",
+      "category": "special",
+      "input": "P during Kick Start My Heart",
+      "nickname": null,
+      "frame_data": {
+        "damage": "21",
+        "guard": "All",
+        "startup": "7",
+        "active": "7",
+        "recovery": "19",
+        "on_block": "-6",
+        "on_hit": "KD +35",
+        "invuln": null
+      },
+      "notes": "Follow-up of Kick Start My Heart"
+    },
+    {
+      "name": "Shoot",
+      "category": "special",
+      "input": "K during Kick Start My Heart",
+      "nickname": "A good time to use a Roman Cancel",
+      "frame_data": {
+        "damage": "37",
+        "guard": "All",
+        "startup": "3",
+        "active": "20",
+        "recovery": "29",
+        "on_block": "-35",
+        "on_hit": "KD +15",
+        "invuln": "3-30F Airborne"
+      },
+      "notes": "Follow-up of Kick Start My Heart; uses Tension"
+    },
+    {
+      "name": "Roger Dive",
+      "category": "special",
+      "input": "j.236K",
+      "nickname": "Not an overhead",
+      "frame_data": {
+        "damage": "25, 35",
+        "guard": "All",
+        "startup": "25",
+        "active": "Until Landing, 4",
+        "recovery": "15",
+        "on_block": "-5",
+        "on_hit": "KD +30",
+        "invuln": "Below Crouch landing-(9F after landing)"
+      },
+      "notes": "Air only"
+    },
+    {
+      "name": "Rock the Baby",
+      "category": "special",
+      "input": "63214P / j.63214P",
+      "nickname": null,
+      "frame_data": {
+        "damage": "90",
+        "guard": "Ground Throw / Air Throw [Ground Throw]",
+        "startup": "27 / 22-32 [or, 7 after landing]",
+        "active": "2",
+        "recovery": "28 / Until Landing + 3 [28]",
+        "on_block": null,
+        "on_hit": "HKD +55 / HKD +60 (IAD)",
+        "invuln": "4-20F Airborne (ground version)"
+      },
+      "notes": "Air OK; slow command grab with good range"
+    },
+    {
+      "name": "Loop the Loop",
+      "category": "overdrive",
+      "input": "632146S",
+      "nickname": "Round and round",
+      "frame_data": {
+        "damage": "[9, 6]×6, 9, 71",
+        "guard": "Mid",
+        "startup": "9+2",
+        "active": "45",
+        "recovery": "47",
+        "on_block": "-29",
+        "on_hit": "HKD +53",
+        "invuln": null
+      },
+      "notes": "Combo-ending Overdrive, often used to break the wall after a wall stick"
+    },
+    {
+      "name": "Return of the Killing Machine",
+      "category": "overdrive",
+      "input": "632146H",
+      "nickname": "Other projectiles crumble to Roger's coolness",
+      "frame_data": {
+        "damage": "15×7",
+        "guard": "All",
+        "startup": "9+1",
+        "active": "~",
+        "recovery": "Total 37",
+        "on_block": "+16",
+        "on_hit": "HKD +74",
+        "invuln": null
+      },
+      "notes": "Air OK"
+    }
+  ]
+}

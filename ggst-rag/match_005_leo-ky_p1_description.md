@@ -1,0 +1,53 @@
+Descartado como menu: sequência de P repetido de f329 a f534 (t=5.49s–8.91s) e o P isolado em f610 (t=10.17s), como navegação de menu. O fim do log não tem menu aparente. Jogo considerado: f835 (t=13.93s) até f3600 (t=60.01s). O jogador estava no lado esquerdo, virado para a direita (forward = RIGHT).
+
+### Linha do tempo
+- [t=13.93s f835] Segura S por 21f — numpad: c.S/f.S (S segurado) — golpe: não identificado com certeza; provável c.S ou f.S — confiança: baixa (S segurado por 21f sem direção; a distância define se é c.S ou f.S, e o RAG não dá efeito de segurar S nesses normais)
+- [t=14.32s f859] Agachar, DOWN→DOWN+RIGHT (diagonal 3) + S — numpad: 3S / 2S — golpe: 2S — confiança: média (S pressionado enquanto DOWN+RIGHT ainda estava segurado; sem movimento especial, então é um agachado S. Pode ser um motion 236S incompleto: DOWN→DOWN+RIGHT→RIGHT+S lembra o início de 236, mas sem o 2→3→6 completo no tempo certo)
+- [t=15.30s f917] Dash para frente — numpad: 66 — golpe: Dash — confiança: alta (DASH dedicado sem direção = dash para frente)
+- [t=15.54s f932] HS por 17f — numpad: 5H — golpe: 5H — confiança: média (pode ser 5H ou 5H segurado/Guard Stance; 17f é um hold razoavelmente longo)
+- [t=15.84s f950] Agachar + S — numpad: 2S — golpe: 2S — confiança: alta
+- [t=16.40s f984] Dash + S — numpad: 66 S — golpe: Dash → S (provável f.S/c.S) — confiança: média
+- [t=16.88s f1012] HS — numpad: 5H — golpe: 5H — confiança: média
+- [t=17.29s f1037] DOWN→DOWN+LEFT + S, S segurado por 41f — numpad: 1S — golpe: [2]8S/[4]6S (possível tentativa de charge) / 2S — confiança: baixa (DOWN segurado só 11f e LEFT 10f, tempo curto para charge, e não houve movimento para frente/cima depois; provável 2S ou charge incompleto)
+- [t=18.58s f1114] S — numpad: 5S/f.S — golpe: f.S (provável) — confiança: baixa
+- [t=18.80s f1127] HS (6f) — numpad: 5H — golpe: 5H — confiança: média
+- [t=19.11s f1146] DOWN→DOWN+LEFT, depois HS ainda com LEFT segurado — numpad: [1]H / 4H — golpe: não identificado (provável tentativa de [4]6H, mas não houve RIGHT depois) — confiança: baixa
+- [t=19.75s f1184] Repete DOWN→DOWN+LEFT → HS (24f de hold anterior encerrado em f1181) — numpad: [1]H — golpe: não identificado (charge incompleto, sem direção final) — confiança: baixa
+- [t=20.53s f1231] DASH + HS (tap) + DASH + K + S (tap) — numpad: 66 H, 66 K S — golpe: dash seguido de normais rápidos (5K/HS/S) — confiança: baixa (vários botões em 1–2f, provavelmente apertos confusos; dash cancelado e K segurado 6f)
+- [t=23.97s f1437] Dash + S — numpad: 66 S — golpe: Dash → S — confiança: média
+- [t=24.62s f1477] DOWN+LEFT segurado por 77f — numpad: [1] — golpe: charge em diagonal baixo-trás (Guard/agachar andando) — confiança: média (hold longo suficiente para carregar [2] ou [4])
+- [t=25.95s f1557] Dash + K + DOWN → RIGHT — numpad: 66 K, 3 — golpe: não identificado (provável 5K após dash, depois diagonal 3) — confiança: baixa
+- [t=26.77s f1606] LEFT, depois DOWN+LEFT por 37f — numpad: [4], [1] — golpe: charge back/down-back — confiança: média
+- [t=27.75s f1665] RIGHT+UP (diagonal 9), depois FD+LEFT — numpad: 9, FD — golpe: pulo para frente (jump forward) seguido de FD no ar — confiança: média (FD dedicado por 2f com LEFT; possível tentativa de FD no ar)
+- [t=28.26s f1695] LEFT + K — numpad: 4K — golpe: 5K (4K não existe no RAG) — confiança: média
+- [t=28.76s f1725] Dash + S — numpad: 66 S — golpe: Dash → S — confiança: média
+- [t=29.46s f1767] Dash + S — numpad: 66 S — golpe: Dash → S — confiança: média
+- [t=29.93s f1795] DOWN + HS, depois DOWN+LEFT + S — numpad: 2H, [1]S — golpe: 2H; depois possível charge incompleto — confiança: média para 2H, baixa para o resto
+- [t=31.41s f1884] Dash + P — numpad: 66 P — golpe: Dash → 5P — confiança: média
+- [t=31.87s f1912] K — numpad: 5K — golpe: 5K — confiança: alta
+- [t=32.18s f1930] Dash + K, depois S, depois HS — numpad: 66 K, 5S, 5H — golpe: Dash → 5K → S → 5H (sequência de normais encadeados) — confiança: média
+- [t=32.92s f1975] DOWN→DOWN+LEFT, depois HS (hold 105f, até f2093) — numpad: [1]H segurado — golpe: Gravierte Würde / Eisensturm (tentativa) ou Guard Stance — confiança: baixa (HS segurado por ~105f, que seria um [H]S/Guard Attack; sem direção final clara)
+- [t=34.82s f2089] RIGHT durante HS segurado; solta HS; DOWN+RIGHT → DOWN → DOWN+LEFT → LEFT — numpad: 6, 3, 2, 1, 4 — golpe: não identificado (possível soltar HS = [H]S?) — confiança: baixa (sequência de movimentos desordenados)
+- [t=35.18s f2110] RIGHT + S — numpad: 6S — golpe: não identificado como comando de 6S no RAG; provável c.S/f.S andando — confiança: baixa
+- [t=41.99s f2519] P — numpad: 5P — golpe: 5P — confiança: alta
+- [t=45.52s f2731] S segurado por 25f, depois DOWN→DOWN+RIGHT + S — numpad: 5S, 3S — golpe: S segurado (possível f.S) e depois 2S — confiança: baixa
+- [t=46.93s f2815] Dash curto, novo Dash + S, depois HS + S — numpad: 66, 66 S, H+S — golpe: Dash → S, HS+S (segurados) — confiança: baixa
+- [t=48.78s f2926] Dash, Dash + S, HS — numpad: 66, 66 S, H — golpe: Dash → S → 5H — confiança: média
+- [t=50.05s f3003] S, depois HS — numpad: 5S, 5H — golpe: S/f.S, 5H — confiança: média
+- [t=50.77s f3045] DOWN→DOWN+RIGHT + S — numpad: 3S — golpe: 2S (ou 236S incompleto) — confiança: baixa
+- [t=51.81s f3108] Dash, Dash + S — numpad: 66, 66 S — golpe: Dash → S — confiança: média
+- [t=52.69s f3161] S segurado (ainda segurado), HS apertado depois (45f), soltos juntos — numpad: S+H — golpe: não identificado (S+H segurados; possível [S]H/[H]S Guard Attack) — confiança: baixa
+- [t=54.09s f3245] Dash, S, HS (hold 48f até f3332) + S — numpad: 66, 5S, [H]S — golpe: Guard Attack/[H]S — confiança: baixa/média (HS segurado por ~57f, depois S pressionado enquanto HS continua, que casa com [H]S)
+- [t=56.31s f3378] Dash, Dash + S (segurado 46f) — numpad: 66, 66 S — golpe: Dash → S — confiança: média
+- [t=57.59s f3455] S, depois HS — numpad: 5S, 5H — golpe: S/f.S, 5H — confiança: média
+- [t=58.44s f3506] DOWN→DOWN+RIGHT + S — numpad: 3S — golpe: 2S — confiança: baixa
+- [t=59.47s f3567] RIGHT → DOWN+RIGHT → DOWN → DOWN+LEFT → LEFT — numpad: 6, 3, 2, 1, 4 — golpe: movimento semicircular tipo 63214 (não completa 632146S) — confiança: baixa (parece tentativa de 632146 invertida; termina em LEFT sem voltar para RIGHT)
+- [t=59.95s f3591] RIGHT + HS — numpad: 6H — golpe: 6H — confiança: média
+
+### Resumo
+- **Padrão predominante:** dash para frente + S (primeira descrição "Dash → S") e normais de médio alcance (S, HS/5H), indicando jogo de espaçamento e poke.
+- **Golpes mais usados:** 5H, S (provável f.S/c.S), 2S, 5K, 5P (no início do trecho útil).
+- **Tentativas de especiais:** vários padrões DOWN→DOWN+LEFT→HS e DOWN→DOWN+RIGHT→S com tempos curtos (6–11f), que parecem charge incompleto ou 236 incompleto, não especiais confirmados. O final traz uma sequência 6-3-2-1-4 que lembra uma tentativa de overdrive (632146) sem completar.
+- **Guard Attack/[H]S:** há possíveis ocorrências (HS segurado por 105f em f2093 e 57f em f3341), mas a identificação é de confiança baixa.
+- **Defesa:** FD isolado em f1675 (2f), sem burst, DS ou RC identificados.
+- **Incertezas:** diferenciação entre c.S e f.S depende da distância, que não está no log; vários movimentos curtos de direção podem ser reposicionamento, não comandos.

@@ -1,0 +1,53 @@
+# Local environment and secrets
+.env
+.env.*
+!.env.example
+.venv/
+venv/
+
+# Python and test caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage*
+
+# Generated training, runs, and output
+build/
+dist/
+runs/
+outputs/
+results/
+*.egg-info/
+
+# Local datasets and large/generated artifacts
+data/
+knowledge/
+captures.json
+events.jsonl
+event_windows.jsonl
+model_inputs.jsonl
+narration_windows.jsonl
+processing_report.json
+split_map.json
+unsupported_patterns.json
+validation_report.json
+*.zip
+*.tar
+*.tar.gz
+*.mp4
+*.avi
+*.mkv
+*.mov
+*.wav
+*.pdf
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.onnx
+*.pkl
+*.pickle
+*.npy
+*.npz

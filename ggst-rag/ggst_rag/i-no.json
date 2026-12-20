@@ -1,0 +1,498 @@
+{
+  "character": "I-No",
+  "moves": [
+    {
+      "name": "5P",
+      "category": "normal",
+      "input": "5P",
+      "nickname": "A literal poke",
+      "frame_data": {
+        "damage": "22",
+        "guard": "All",
+        "startup": "5",
+        "active": "4",
+        "recovery": "9",
+        "on_block": "-3",
+        "on_hit": "0",
+        "invuln": null
+      },
+      "notes": "Fast anti-air; follow up with 6H or c.S on regular and CH AA"
+    },
+    {
+      "name": "5K",
+      "category": "normal",
+      "input": "5K",
+      "nickname": null,
+      "frame_data": {
+        "damage": "28",
+        "guard": "All",
+        "startup": "7",
+        "active": "3",
+        "recovery": "11",
+        "on_block": "-2",
+        "on_hit": "+1",
+        "invuln": null
+      },
+      "notes": "Quick poke with great range and low recovery; easy to low profile"
+    },
+    {
+      "name": "c.S",
+      "category": "normal",
+      "input": "c.S",
+      "nickname": null,
+      "frame_data": {
+        "damage": "39",
+        "guard": "All",
+        "startup": "7",
+        "active": "4",
+        "recovery": "12",
+        "on_block": "+1",
+        "on_hit": "+4",
+        "invuln": null
+      },
+      "notes": "Frametrap tool after j.S; punishes unsafe moves"
+    },
+    {
+      "name": "f.S",
+      "category": "normal",
+      "input": "f.S",
+      "nickname": "The Anti-Disjoint disjoint",
+      "frame_data": {
+        "damage": "31",
+        "guard": "All",
+        "startup": "12",
+        "active": "9",
+        "recovery": "18",
+        "on_block": "-13",
+        "on_hit": "-10",
+        "invuln": null
+      },
+      "notes": "Slow disjointed grounded poke; can hit crouching opponents"
+    },
+    {
+      "name": "5H",
+      "category": "normal",
+      "input": "5H",
+      "nickname": "I-No wanted a 59' Gold Top",
+      "frame_data": {
+        "damage": "41",
+        "guard": "All",
+        "startup": "14",
+        "active": "4",
+        "recovery": "23",
+        "invuln": null,
+        "on_block": "-8",
+        "on_hit": "KD +34"
+      },
+      "notes": "Advancing whiff punish and frametrap tool"
+    },
+    {
+      "name": "5D",
+      "category": "normal",
+      "input": "5D",
+      "nickname": null,
+      "frame_data": {
+        "damage": "45 / 56",
+        "guard": "High / High",
+        "startup": "20 / 28",
+        "active": "3 / 3",
+        "recovery": "26 / 26",
+        "invuln": null,
+        "on_block": "-15 / -10",
+        "on_hit": "0 / KD +36"
+      },
+      "notes": "Dust Attack / Charged Dust Attack; universal overhead"
+    },
+    {
+      "name": "2P",
+      "category": "normal",
+      "input": "2P",
+      "nickname": null,
+      "frame_data": {
+        "damage": "20",
+        "guard": "All",
+        "startup": "5",
+        "active": "2",
+        "recovery": "10",
+        "invuln": null,
+        "on_block": "-2",
+        "on_hit": "+1"
+      },
+      "notes": "Fastest Abare button, poor range"
+    },
+    {
+      "name": "2K",
+      "category": "normal",
+      "input": "2K",
+      "nickname": "Hold onto your hats for this one!",
+      "frame_data": {
+        "damage": "23",
+        "guard": "Low",
+        "startup": "6",
+        "active": "2",
+        "recovery": "12",
+        "invuln": null,
+        "on_block": "-2",
+        "on_hit": "+1"
+      },
+      "notes": "Fastest low, good range"
+    },
+    {
+      "name": "2S",
+      "category": "normal",
+      "input": "2S",
+      "nickname": null,
+      "frame_data": {
+        "startup": "10",
+        "active": "2",
+        "recovery": "23",
+        "on_block": "-11",
+        "on_hit": "-8",
+        "damage": "28",
+        "guard": "All",
+        "invuln": "Below Crouch 10-28"
+      },
+      "notes": "Primary poke. Doesn't hit low. Great range, hitbox catches low profile moves."
+    },
+    {
+      "name": "2H",
+      "category": "normal",
+      "input": "2H",
+      "nickname": "Putting the hurt in hurtbox",
+      "frame_data": {
+        "startup": "11",
+        "active": "8",
+        "recovery": "14",
+        "on_block": "-5",
+        "on_hit": "-2",
+        "damage": "42",
+        "guard": "All",
+        "invuln": null
+      },
+      "notes": "Used to fish for counter hits and to frame trap/end pressure after f.S or 2S."
+    },
+    {
+      "name": "2D",
+      "category": "normal",
+      "input": "2D",
+      "nickname": null,
+      "frame_data": {
+        "startup": "12",
+        "active": "3",
+        "recovery": "18",
+        "on_block": "-7",
+        "on_hit": "HKD +50",
+        "damage": "33",
+        "guard": "Low",
+        "invuln": null
+      },
+      "notes": "Universal sweep. Key for okizeme setups."
+    },
+    {
+      "name": "6P",
+      "category": "normal",
+      "input": "6P",
+      "nickname": null,
+      "frame_data": {
+        "startup": "9",
+        "active": "5",
+        "recovery": "24",
+        "on_block": "-14",
+        "on_hit": "-11",
+        "damage": "31",
+        "guard": "All",
+        "invuln": "1-2 Below Crouch 3-13 Low Profile"
+      },
+      "notes": "Universal anti-air and counterpoke. Combos into 236S or 214K on regular hit."
+    },
+    {
+      "name": "6H",
+      "category": "normal",
+      "input": "6H",
+      "nickname": null,
+      "frame_data": {
+        "damage": "20,45",
+        "guard": "All",
+        "startup": "7",
+        "active": "2(12)8",
+        "recovery": "19",
+        "on_block": "-4",
+        "on_hit": "KD +42",
+        "invuln": null
+      },
+      "notes": null
+    },
+    {
+      "name": "j.P",
+      "category": "normal",
+      "input": "j.P",
+      "nickname": null,
+      "frame_data": {
+        "damage": "18",
+        "guard": "High",
+        "startup": "5",
+        "active": "4",
+        "recovery": "12",
+        "on_block": "0 (IHD)",
+        "on_hit": "+3 (IHD)",
+        "invuln": null
+      },
+      "notes": null
+    },
+    {
+      "name": "j.K",
+      "category": "normal",
+      "input": "j.K",
+      "nickname": "Stage dive",
+      "frame_data": {
+        "damage": "24",
+        "guard": "High",
+        "startup": "7",
+        "active": "12",
+        "recovery": "14",
+        "on_block": "+3 (IHD)",
+        "on_hit": "+6 (IHD)",
+        "invuln": null
+      },
+      "notes": null
+    },
+    {
+      "name": "j.S",
+      "category": "normal",
+      "input": "j.S",
+      "nickname": "Time to guess",
+      "frame_data": {
+        "damage": "29",
+        "guard": "High",
+        "startup": "8",
+        "active": "4",
+        "recovery": "20",
+        "on_block": "+6 (IHD)",
+        "on_hit": "+9 (IHD)",
+        "invuln": null
+      },
+      "notes": null
+    },
+    {
+      "name": "j.H",
+      "category": "normal",
+      "input": "j.H",
+      "nickname": "Block this overhead",
+      "frame_data": {
+        "damage": "41",
+        "guard": "High",
+        "startup": "12",
+        "active": "6",
+        "recovery": "21",
+        "on_block": "+10 (min. height)",
+        "on_hit": "+13 (min. height)",
+        "invuln": null
+      },
+      "notes": "Strong air to air; useful after a longer hover dash. Can fake overhead after short hover dash."
+    },
+    {
+      "name": "j.D",
+      "category": "normal",
+      "input": "j.D",
+      "nickname": "Now block this one",
+      "frame_data": {
+        "damage": "35",
+        "guard": "High",
+        "startup": "16",
+        "active": "5",
+        "recovery": "20",
+        "on_block": "-3 (IHD)",
+        "on_hit": "+12 (IHD)",
+        "invuln": null
+      },
+      "notes": "Mixup tool that alters momentum; extra overhead in air blockstrings. Can crossup."
+    },
+    {
+      "name": "Ground Throw",
+      "category": "universal",
+      "input": "6D or 4D",
+      "nickname": "Be my bottom bitch",
+      "frame_data": {
+        "damage": "80",
+        "guard": "Ground Throw",
+        "startup": "2",
+        "active": "3",
+        "recovery": "38",
+        "on_block": null,
+        "on_hit": "HKD +56",
+        "invuln": null
+      },
+      "notes": "I-No's fastest attack; useful as abare tool. Extremely dangerous to whiff."
+    },
+    {
+      "name": "Air Throw",
+      "category": "universal",
+      "input": "j.6D or j.4D",
+      "nickname": null,
+      "frame_data": {
+        "damage": "80",
+        "guard": "Air Throw",
+        "startup": "2",
+        "active": "3",
+        "recovery": "38 or Until Landing+10",
+        "on_block": null,
+        "on_hit": "HKD +51 (IHD)",
+        "invuln": null
+      },
+      "notes": null
+    },
+    {
+      "name": "Antidepressant Scale",
+      "category": "special",
+      "input": "214P",
+      "nickname": "The siren song of okizeme",
+      "notes": "Air OK",
+      "frame_data": {
+        "damage": "12+[9×4]",
+        "guard": "All",
+        "startup": "29",
+        "active": null,
+        "recovery": "Total 51 / Until Landing + 6",
+        "on_block": "-8",
+        "on_hit": null,
+        "invuln": null
+      }
+    },
+    {
+      "name": "Stroke the Big Tree",
+      "category": "special",
+      "input": "236S / H",
+      "nickname": "Don't take offense at my innuendo",
+      "notes": "Versoes S / H",
+      "frame_data": {
+        "damage": "36 / 42",
+        "guard": "Low",
+        "startup": "16 / 28",
+        "active": "5 / 5",
+        "recovery": "16 / 16",
+        "on_block": "-7 / -2",
+        "on_hit": "Stagger +9 / Stagger +20",
+        "invuln": "Below Crouch (Gradual) 2-4 Low Profile 5-20 / Below Crouch (Gradual) 3-8 Low Profile 9-32"
+      }
+    },
+    {
+      "name": "Sultry Performance K",
+      "category": "special",
+      "input": "j.236K",
+      "nickname": null,
+      "notes": "Hold OK",
+      "frame_data": {
+        "damage": "35 / 50",
+        "guard": "All",
+        "startup": "10 / 37",
+        "active": "Until Landing",
+        "recovery": "15",
+        "on_block": "-3 ~ -6 / +2 ~ -1",
+        "on_hit": "+1 ~ -2 / KD +43 ~ +46",
+        "invuln": null
+      }
+    },
+    {
+      "name": "Sultry Performance S",
+      "category": "special",
+      "input": "j.236S",
+      "nickname": null,
+      "notes": "Hold OK",
+      "frame_data": {
+        "damage": "35 / 50",
+        "guard": "All",
+        "startup": "10 / 37",
+        "active": "Until Landing",
+        "recovery": "Until Landing + 15",
+        "on_block": "-3 ~ -8 / +2 ~ -3",
+        "on_hit": "+1 ~ -4 / KD +41 ~ +47",
+        "invuln": null
+      }
+    },
+    {
+      "name": "Sultry Performance H",
+      "category": "special",
+      "input": "j.236H",
+      "nickname": null,
+      "notes": "Hold OK; j.236[H]: startup 22, on-block -25 (IHD); follow-up H",
+      "frame_data": {
+        "damage": "10×2,20",
+        "guard": "All",
+        "startup": "8",
+        "active": "32",
+        "recovery": "Until Landing + 6",
+        "on_hit": "KD +16 (IHD)",
+        "on_block": "-34 (IHD)",
+        "invuln": null
+      }
+    },
+    {
+      "name": "Chemical Love",
+      "category": "special",
+      "input": "214K",
+      "nickname": null,
+      "notes": "Air OK; j.214K: recovery until Landing + 7, on-block +3 (IHD)",
+      "frame_data": {
+        "damage": "45",
+        "guard": "All",
+        "startup": "11",
+        "active": "14",
+        "recovery": "22",
+        "on_hit": "KD +31~+43",
+        "on_block": "-9~+3",
+        "invuln": "2-27 Below Waist"
+      }
+    },
+    {
+      "name": "Mad Love Agitato",
+      "category": "special",
+      "input": "214S",
+      "nickname": null,
+      "notes": null,
+      "frame_data": {
+        "damage": "50",
+        "guard": "All (Guard Crush)",
+        "startup": "29",
+        "active": "9",
+        "recovery": "9 (17 OH)",
+        "on_hit": "KD +35",
+        "on_block": "+17(aerial)",
+        "invuln": null
+      }
+    },
+    {
+      "name": "Megalomania",
+      "category": "overdrive",
+      "input": "632146H",
+      "nickname": "20-second-long super animation to let the mental damage truly sink in",
+      "notes": null,
+      "frame_data": {
+        "damage": "13×18 (17×11)",
+        "guard": "Ground Throw (All)",
+        "startup": "11+0(41)",
+        "active": null,
+        "recovery": null,
+        "on_hit": "HKD +64 (HKD +41)",
+        "on_block": "N/A (-18)",
+        "invuln": "11-86 full invuln on whiff"
+      }
+    },
+    {
+      "name": "Ultimate Fortissimo",
+      "category": "overdrive",
+      "input": "632146S",
+      "nickname": "Grounded attack",
+      "notes": "Air OK; air version is j.632146S",
+      "frame_data": {
+        "damage": "40,18x2,89",
+        "guard": "All",
+        "startup": "7+2",
+        "active": "4 (42) 9",
+        "recovery": "13",
+        "on_block": "-17",
+        "on_hit": "HKD +34",
+        "invuln": "1-11F Full"
+      }
+    }
+  ]
+}

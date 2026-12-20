@@ -1,0 +1,977 @@
+{
+  "format": "ggst-input-log/2",
+  "app": {
+    "name": "Strive Input Logger",
+    "version": "2.0.0"
+  },
+  "session_id": "match_019_ragna-sol",
+  "started_at": "2026-12-18T04:14:32.573146-03:00",
+  "ended_at": "2026-12-18T04:16:06.154227-03:00",
+  "duration_s": 93.582,
+  "rows": 23362,
+  "sample_hz": 250,
+  "frame_rate": 60,
+  "files": {
+    "commands": "match_019_ragna-sol_comandos.csv",
+    "metadata": "match_019_ragna-sol_metadados.json"
+  },
+  "timestamp": {
+    "column": "Timestamp",
+    "unit": "seconds since session start",
+    "perf_counter_t0_ns": 47018600390500,
+    "wall_clock_t0_s": 1797578072.570086,
+    "app_run_id": "7327339e4c14"
+  },
+  "columns": [
+    "Timestamp",
+    "Round",
+    "LEFTJ1",
+    "RIGHTJ1",
+    "UPJ1",
+    "DOWNJ1",
+    "PJ1",
+    "KJ1",
+    "SJ1",
+    "HSJ1",
+    "DJ1",
+    "DASHJ1",
+    "FDJ1",
+    "RCJ1",
+    "LEFTJ2",
+    "RIGHTJ2",
+    "UPJ2",
+    "DOWNJ2",
+    "PJ2",
+    "KJ2",
+    "SJ2",
+    "HSJ2",
+    "DJ2",
+    "DASHJ2",
+    "FDJ2",
+    "RCJ2",
+    "Evento",
+    "p1_health_state",
+    "p2_health_state",
+    "p1_health_raw",
+    "p2_health_raw",
+    "p1_health_confidence",
+    "p2_health_confidence",
+    "health_sample_timestamp_s",
+    "health_sample_age_ms",
+    "health_validity",
+    "health_source"
+  ],
+  "input_columns": {
+    "p1": [
+      "LEFTJ1",
+      "RIGHTJ1",
+      "UPJ1",
+      "DOWNJ1",
+      "PJ1",
+      "KJ1",
+      "SJ1",
+      "HSJ1",
+      "DJ1",
+      "DASHJ1",
+      "FDJ1",
+      "RCJ1"
+    ],
+    "p2": [
+      "LEFTJ2",
+      "RIGHTJ2",
+      "UPJ2",
+      "DOWNJ2",
+      "PJ2",
+      "KJ2",
+      "SJ2",
+      "HSJ2",
+      "DJ2",
+      "DASHJ2",
+      "FDJ2",
+      "RCJ2"
+    ]
+  },
+  "event_codes": {
+    "0": "neutral",
+    "1": "press",
+    "2": "hold",
+    "3": "release"
+  },
+  "event_codes_note": "Per input column, per sample. A key already held when the capture started is coded 2 (hold) on the first row.",
+  "event_column": {
+    "column": "Evento",
+    "format": "tokens separated by ';' on the row of the event: duel:N, round_end:N, character:pX=Name, mapping:pX"
+  },
+  "round_rule": {
+    "column": "Round",
+    "values": [
+      1,
+      2,
+      3
+    ],
+    "rule": "1 from capture start; 2 from the instant 'Duel 2' is spoken; 3 from 'Duel 3'. Detected from game audio (late by a few seconds) and applied retroactively to the real instant of the Duel.",
+    "retroactive_hold_s": 10.0
+  },
+  "players": {
+    "p1": {
+      "column_suffix": "J1",
+      "character": "Ragna",
+      "controller": {
+        "index": 0,
+        "name": "Controller (Xbox One For Windows)",
+        "guid": "0300938d5e040000ff02000000007200"
+      },
+      "movement": "D-pad + stick",
+      "deadzone": 15,
+      "mapping": {
+        "P": {
+          "type": "button",
+          "index": 2
+        },
+        "K": {
+          "type": "button",
+          "index": 0
+        },
+        "S": {
+          "type": "button",
+          "index": 3
+        },
+        "HS": {
+          "type": "button",
+          "index": 1
+        },
+        "D": {
+          "type": "button",
+          "index": 5
+        },
+        "RC": {
+          "type": "button",
+          "index": 4
+        },
+        "FD": {
+          "type": "axis",
+          "index": 4,
+          "direction": 1
+        },
+        "DASH": {
+          "type": "axis",
+          "index": 5,
+          "direction": 1
+        }
+      },
+      "character_changes": [],
+      "mapping_changes": []
+    },
+    "p2": {
+      "column_suffix": "J2",
+      "character": "Sol Badguy",
+      "controller": {
+        "index": 1,
+        "name": "Xbox 360 Controller",
+        "guid": "030003f05e0400008e02000000007200"
+      },
+      "movement": "D-pad + stick",
+      "deadzone": 15,
+      "mapping": {
+        "P": {
+          "type": "button",
+          "index": 2
+        },
+        "K": {
+          "type": "button",
+          "index": 0
+        },
+        "HS": {
+          "type": "button",
+          "index": 1
+        },
+        "RC": {
+          "type": "axis",
+          "index": 4,
+          "direction": 1
+        },
+        "FD": {
+          "type": "button",
+          "index": 4
+        },
+        "S": {
+          "type": "button",
+          "index": 3
+        },
+        "D": {
+          "type": "button",
+          "index": 5
+        },
+        "DASH": {
+          "type": "axis",
+          "index": 5,
+          "direction": 1
+        }
+      },
+      "character_changes": [],
+      "mapping_changes": []
+    }
+  },
+  "rounds": [
+    {
+      "round": 1,
+      "start_s": 0.0,
+      "source": "capture_start",
+      "health": {
+        "p1": {
+          "initial_state": "full",
+          "initial_at_s": 1.297588,
+          "final_state": "full",
+          "final_at_s": 93.563517,
+          "unknown_samples": 38
+        },
+        "p2": {
+          "initial_state": "medium",
+          "initial_at_s": 0.103982,
+          "final_state": "full",
+          "final_at_s": 93.563517,
+          "unknown_samples": 168
+        },
+        "samples": 2804,
+        "first_sample_s": 0.031157,
+        "last_sample_s": 93.563517,
+        "coverage": 0.9995
+      }
+    }
+  ],
+  "round_ends": [],
+  "health": {
+    "enrichment_version": 1,
+    "mode": "screen",
+    "status": "complete",
+    "source": "screen",
+    "model": {
+      "file": "best.pt",
+      "sha256": "340adb2b3a98fd8a3734328f156a1c6b6be6c66408383cef5be5863a141c6543",
+      "architecture": "YOLO11n-cls",
+      "classes": [
+        "empty",
+        "full",
+        "low",
+        "medium"
+      ],
+      "device": "0"
+    },
+    "config": {
+      "roi": {
+        "p1": {
+          "x": 0.07578125,
+          "y": 0.07916666666666666,
+          "w": 0.38125,
+          "h": 0.06388888888888888,
+          "flip": false
+        },
+        "p2": {
+          "x": 0.54296875,
+          "y": 0.0875,
+          "w": 0.3875,
+          "h": 0.04583333333333333,
+          "flip": true
+        }
+      },
+      "preprocessing": {
+        "mode": "stretch",
+        "size": 224,
+        "stretch_height": 48
+      },
+      "temporal": {
+        "min_confidence": 0.6,
+        "initial_confirmation_ms": 70,
+        "damage_confirmation_ms": 70,
+        "recovery_confirmation_ms": 400,
+        "empty_confirmation_ms": 140,
+        "max_uncertain_ms": 350,
+        "max_observation_gap_ms": 200
+      }
+    },
+    "clock": {
+      "domain": "time.perf_counter_ns (same clock as inputs and audio markers)",
+      "sample_timestamp": "taken right before the screen grab (acquisition)"
+    },
+    "capture": {
+      "backend": "mss",
+      "monitor": 1,
+      "region": null,
+      "target_hz": 30.0
+    },
+    "stats": {
+      "target_hz": 30.0,
+      "effective_hz": 29.97,
+      "frames_grabbed": 2805,
+      "frames_dropped": 0,
+      "frames_processed": 2804,
+      "frame_errors": 0,
+      "grab_errors": 0,
+      "late_grabs": 1,
+      "processing_ms": {
+        "p50": 18.61,
+        "p95": 25.54,
+        "max": 170.82
+      },
+      "inference_ms": {
+        "p50": 17.01,
+        "p95": 23.64,
+        "max": 168.58
+      },
+      "latency_ms": {
+        "p50": 34.61,
+        "p95": 41.83,
+        "max": 185.9
+      },
+      "capture_area": [
+        0,
+        0,
+        1920,
+        1080
+      ],
+      "capture_strip": [
+        146,
+        86,
+        1640,
+        68
+      ],
+      "confirmation_delay_ms": {
+        "p50": 100.1,
+        "p95": 433.1
+      },
+      "samples": 2804,
+      "sample_errors": 0,
+      "out_of_order_dropped": 0,
+      "out_of_round_samples": 0,
+      "gaps": 0,
+      "transitions": 52,
+      "rows": {
+        "ok": 23354,
+        "no_sample": 8,
+        "stale": 0,
+        "out_of_round": 0,
+        "unavailable": 0
+      },
+      "row_coverage": 0.9997
+    },
+    "columns": [
+      "p1_health_state",
+      "p2_health_state",
+      "p1_health_raw",
+      "p2_health_raw",
+      "p1_health_confidence",
+      "p2_health_confidence",
+      "health_sample_timestamp_s",
+      "health_sample_age_ms",
+      "health_validity",
+      "health_source"
+    ],
+    "states": [
+      "full",
+      "medium",
+      "low",
+      "empty",
+      "unknown"
+    ],
+    "validity_values": [
+      "ok",
+      "no_sample",
+      "stale",
+      "out_of_round",
+      "unavailable"
+    ],
+    "association": {
+      "rule": "last sample with sample timestamp <= row Timestamp, same game and same round",
+      "max_sample_age_ms": 200.0,
+      "out_of_round": "between a round_end and the next Duel rows are unknown/out_of_round"
+    },
+    "event_token": {
+      "column": "Evento",
+      "format": "health_state_changed:<id>:<player>:<previous>><new>:<observed_at_s>",
+      "row": "first row with Timestamp >= confirmed_at_s (causal; never moved back to observed_at_s)"
+    },
+    "temporal": {
+      "min_confidence": 0.6,
+      "initial_confirmation_ms": 70,
+      "damage_confirmation_ms": 70,
+      "recovery_confirmation_ms": 400,
+      "empty_confirmation_ms": 140,
+      "max_uncertain_ms": 350,
+      "max_observation_gap_ms": 200
+    },
+    "transitions": [
+      {
+        "id": "h0001",
+        "player": "p2",
+        "previous": "unknown",
+        "new": "medium",
+        "observed_at_s": 0.031157,
+        "confirmed_at_s": 0.103982,
+        "reason": "confirmed",
+        "round": 1,
+        "round_index": 0
+      },
+      {
+        "id": "h0002",
+        "player": "p2",
+        "previous": "medium",
+        "new": "unknown",
+        "observed_at_s": 0.764602,
+        "confirmed_at_s": 1.131541,
+        "reason": "uncertain",
+        "round": 1,
+        "round_index": 0
+      },
+      {
+        "id": "h0003",
+        "player": "p1",
+        "previous": "unknown",
+        "new": "full",
+        "observed_at_s": 1.197767,
+        "confirmed_at_s": 1.297588,
+        "reason": "confirmed",
+        "round": 1,
+        "round_index": 0
+      },
+      {
+        "id": "h0004",
+        "player": "p2",
+        "previous": "unknown",
+        "new": "medium",
+        "observed_at_s": 1.364603,
+        "confirmed_at_s": 1.464432,
+        "reason": "confirmed",
+        "round": 1,
+        "round_index": 0
+      },
+      {
+        "id": "h0005",
+        "player": "p2",
+        "previous": "medium",
+        "new": "unknown",
+        "observed_at_s": 1.498286,
+        "confirmed_at_s": 1.864645,
+        "reason": "uncertain",
+        "round": 1,
+        "round_index": 0
+      },
+      {
+        "id": "h0006",
+        "player": "p2",
+        "previous": "unknown",
+        "new": "medium",
+        "observed_at_s": 2.464305,
+        "confirmed_at_s": 2.564312,
+        "reason": "confirmed",
+        "round": 1,
+        "round_index": 0
+      },
+      {
+        "id": "h0007",
+        "player": "p2",
+        "previous": "medium",
+        "new": "unknown",
+        "observed_at_s": 2.597993,
+        "confirmed_at_s": 2.967138,
+        "reason": "uncertain",
+        "round": 1,
+        "round_index": 0
+      },
+      {
+        "id": "h0008",
+        "player": "p2",
+        "previous": "unknown",
+        "new": "full",
+        "observed_at_s": 3.464508,
+        "confirmed_at_s": 3.564351,
+        "reason": "confirmed",
+        "round": 1,
+        "round_index": 0
+      },
+      {
+        "id": "h0009",
+        "player": "p1",
+        "previous": "full",
+        "new": "medium",
+        "observed_at_s": 4.798045,
+        "confirmed_at_s": 4.897899,
+        "reason": "confirmed",
+        "round": 1,
+        "round_index": 0
+      },
+      {
+        "id": "h0010",
+        "player": "p2",
+        "previous": "full",
+        "new": "medium",
+        "observed_at_s": 4.831121,
+        "confirmed_at_s": 4.931173,
+        "reason": "confirmed",
+        "round": 1,
+        "round_index": 0
+      },
+      {
+        "id": "h0011",
+        "player": "p1",
+        "previous": "medium",
+        "new": "full",
+        "observed_at_s": 7.46509,
+        "confirmed_at_s": 7.897843,
+        "reason": "confirmed",
+        "round": 1,
+        "round_index": 0
+      },
+      {
+        "id": "h0012",
+        "player": "p2",
+        "previous": "medium",
+        "new": "full",
+        "observed_at_s": 7.46509,
+        "confirmed_at_s": 7.897843,
+        "reason": "confirmed",
+        "round": 1,
+        "round_index": 0
+      },
+      {
+        "id": "h0013",
+        "player": "p2",
+        "previous": "full",
+        "new": "medium",
+        "observed_at_s": 10.164429,
+        "confirmed_at_s": 10.264355,
+        "reason": "confirmed",
+        "round": 1,
+        "round_index": 0
+      },
+      {
+        "id": "h0014",
+        "player": "p2",
+        "previous": "medium",
+        "new": "unknown",
+        "observed_at_s": 16.331006,
+        "confirmed_at_s": 16.697903,
+        "reason": "uncertain",
+        "round": 1,
+        "round_index": 0
+      },
+      {
+        "id": "h0015",
+        "player": "p2",
+        "previous": "unknown",
+        "new": "medium",
+        "observed_at_s": 16.797752,
+        "confirmed_at_s": 16.897963,
+        "reason": "confirmed",
+        "round": 1,
+        "round_index": 0
+      },
+      {
+        "id": "h0016",
+        "player": "p1",
+        "previous": "full",
+        "new": "medium",
+        "observed_at_s": 19.971445,
+        "confirmed_at_s": 20.064788,
+        "reason": "confirmed",
+        "round": 1,
+        "round_index": 0
+      },
+      {
+        "id": "h0017",
+        "player": "p1",
+        "previous": "medium",
+        "new": "full",
+        "observed_at_s": 20.197699,
+        "confirmed_at_s": 20.598039,
+        "reason": "confirmed",
+        "round": 1,
+        "round_index": 0
+      },
+      {
+        "id": "h0018",
+        "player": "p2",
+        "previous": "medium",
+        "new": "low",
+        "observed_at_s": 21.430982,
+        "confirmed_at_s": 21.531751,
+        "reason": "confirmed",
+        "round": 1,
+        "round_index": 0
+      },
+      {
+        "id": "h0019",
+        "player": "p1",
+        "previous": "full",
+        "new": "medium",
+        "observed_at_s": 28.231015,
+        "confirmed_at_s": 28.331718,
+        "reason": "confirmed",
+        "round": 1,
+        "round_index": 0
+      },
+      {
+        "id": "h0020",
+        "player": "p2",
+        "previous": "low",
+        "new": "full",
+        "observed_at_s": 38.264213,
+        "confirmed_at_s": 38.664476,
+        "reason": "confirmed",
+        "round": 1,
+        "round_index": 0
+      },
+      {
+        "id": "h0021",
+        "player": "p2",
+        "previous": "full",
+        "new": "medium",
+        "observed_at_s": 39.831226,
+        "confirmed_at_s": 39.931159,
+        "reason": "confirmed",
+        "round": 1,
+        "round_index": 0
+      },
+      {
+        "id": "h0022",
+        "player": "p2",
+        "previous": "medium",
+        "new": "empty",
+        "observed_at_s": 40.830953,
+        "confirmed_at_s": 40.99772,
+        "reason": "confirmed",
+        "round": 1,
+        "round_index": 0
+      },
+      {
+        "id": "h0023",
+        "player": "p2",
+        "previous": "empty",
+        "new": "unknown",
+        "observed_at_s": 41.397906,
+        "confirmed_at_s": 41.764258,
+        "reason": "uncertain",
+        "round": 1,
+        "round_index": 0
+      },
+      {
+        "id": "h0024",
+        "player": "p2",
+        "previous": "unknown",
+        "new": "full",
+        "observed_at_s": 44.031132,
+        "confirmed_at_s": 44.131012,
+        "reason": "confirmed",
+        "round": 1,
+        "round_index": 0
+      },
+      {
+        "id": "h0025",
+        "player": "p1",
+        "previous": "medium",
+        "new": "full",
+        "observed_at_s": 44.131012,
+        "confirmed_at_s": 44.531337,
+        "reason": "confirmed",
+        "round": 1,
+        "round_index": 0
+      },
+      {
+        "id": "h0026",
+        "player": "p2",
+        "previous": "full",
+        "new": "medium",
+        "observed_at_s": 48.698032,
+        "confirmed_at_s": 48.798077,
+        "reason": "confirmed",
+        "round": 1,
+        "round_index": 0
+      },
+      {
+        "id": "h0027",
+        "player": "p2",
+        "previous": "medium",
+        "new": "full",
+        "observed_at_s": 49.065138,
+        "confirmed_at_s": 49.497687,
+        "reason": "confirmed",
+        "round": 1,
+        "round_index": 0
+      },
+      {
+        "id": "h0028",
+        "player": "p2",
+        "previous": "full",
+        "new": "medium",
+        "observed_at_s": 52.031264,
+        "confirmed_at_s": 52.130927,
+        "reason": "confirmed",
+        "round": 1,
+        "round_index": 0
+      },
+      {
+        "id": "h0029",
+        "player": "p2",
+        "previous": "medium",
+        "new": "full",
+        "observed_at_s": 52.964667,
+        "confirmed_at_s": 53.397803,
+        "reason": "confirmed",
+        "round": 1,
+        "round_index": 0
+      },
+      {
+        "id": "h0030",
+        "player": "p2",
+        "previous": "full",
+        "new": "medium",
+        "observed_at_s": 54.364292,
+        "confirmed_at_s": 54.464553,
+        "reason": "confirmed",
+        "round": 1,
+        "round_index": 0
+      },
+      {
+        "id": "h0031",
+        "player": "p2",
+        "previous": "medium",
+        "new": "full",
+        "observed_at_s": 54.698147,
+        "confirmed_at_s": 55.098184,
+        "reason": "confirmed",
+        "round": 1,
+        "round_index": 0
+      },
+      {
+        "id": "h0032",
+        "player": "p1",
+        "previous": "full",
+        "new": "medium",
+        "observed_at_s": 58.930882,
+        "confirmed_at_s": 59.031238,
+        "reason": "confirmed",
+        "round": 1,
+        "round_index": 0
+      },
+      {
+        "id": "h0033",
+        "player": "p2",
+        "previous": "full",
+        "new": "medium",
+        "observed_at_s": 65.664613,
+        "confirmed_at_s": 65.764683,
+        "reason": "confirmed",
+        "round": 1,
+        "round_index": 0
+      },
+      {
+        "id": "h0034",
+        "player": "p2",
+        "previous": "medium",
+        "new": "full",
+        "observed_at_s": 66.73136,
+        "confirmed_at_s": 67.164603,
+        "reason": "confirmed",
+        "round": 1,
+        "round_index": 0
+      },
+      {
+        "id": "h0035",
+        "player": "p2",
+        "previous": "full",
+        "new": "medium",
+        "observed_at_s": 71.464966,
+        "confirmed_at_s": 71.564636,
+        "reason": "confirmed",
+        "round": 1,
+        "round_index": 0
+      },
+      {
+        "id": "h0036",
+        "player": "p2",
+        "previous": "medium",
+        "new": "full",
+        "observed_at_s": 71.764212,
+        "confirmed_at_s": 72.164428,
+        "reason": "confirmed",
+        "round": 1,
+        "round_index": 0
+      },
+      {
+        "id": "h0037",
+        "player": "p2",
+        "previous": "full",
+        "new": "medium",
+        "observed_at_s": 73.297895,
+        "confirmed_at_s": 73.397634,
+        "reason": "confirmed",
+        "round": 1,
+        "round_index": 0
+      },
+      {
+        "id": "h0038",
+        "player": "p2",
+        "previous": "medium",
+        "new": "full",
+        "observed_at_s": 74.897995,
+        "confirmed_at_s": 75.331227,
+        "reason": "confirmed",
+        "round": 1,
+        "round_index": 0
+      },
+      {
+        "id": "h0039",
+        "player": "p2",
+        "previous": "full",
+        "new": "low",
+        "observed_at_s": 76.430322,
+        "confirmed_at_s": 76.530192,
+        "reason": "confirmed",
+        "round": 1,
+        "round_index": 0
+      },
+      {
+        "id": "h0040",
+        "player": "p1",
+        "previous": "medium",
+        "new": "low",
+        "observed_at_s": 78.030302,
+        "confirmed_at_s": 78.130232,
+        "reason": "confirmed",
+        "round": 1,
+        "round_index": 0
+      },
+      {
+        "id": "h0041",
+        "player": "p1",
+        "previous": "low",
+        "new": "medium",
+        "observed_at_s": 78.497276,
+        "confirmed_at_s": 78.897563,
+        "reason": "confirmed",
+        "round": 1,
+        "round_index": 0
+      },
+      {
+        "id": "h0042",
+        "player": "p1",
+        "previous": "medium",
+        "new": "low",
+        "observed_at_s": 86.397272,
+        "confirmed_at_s": 86.497079,
+        "reason": "confirmed",
+        "round": 1,
+        "round_index": 0
+      },
+      {
+        "id": "h0043",
+        "player": "p2",
+        "previous": "low",
+        "new": "full",
+        "observed_at_s": 86.630516,
+        "confirmed_at_s": 87.063581,
+        "reason": "confirmed",
+        "round": 1,
+        "round_index": 0
+      },
+      {
+        "id": "h0044",
+        "player": "p2",
+        "previous": "full",
+        "new": "medium",
+        "observed_at_s": 87.897195,
+        "confirmed_at_s": 87.997275,
+        "reason": "confirmed",
+        "round": 1,
+        "round_index": 0
+      },
+      {
+        "id": "h0045",
+        "player": "p2",
+        "previous": "medium",
+        "new": "empty",
+        "observed_at_s": 88.263715,
+        "confirmed_at_s": 88.430364,
+        "reason": "confirmed",
+        "round": 1,
+        "round_index": 0
+      },
+      {
+        "id": "h0046",
+        "player": "p1",
+        "previous": "low",
+        "new": "medium",
+        "observed_at_s": 88.130407,
+        "confirmed_at_s": 88.530638,
+        "reason": "confirmed",
+        "round": 1,
+        "round_index": 0
+      },
+      {
+        "id": "h0047",
+        "player": "p2",
+        "previous": "empty",
+        "new": "unknown",
+        "observed_at_s": 89.163688,
+        "confirmed_at_s": 89.530359,
+        "reason": "uncertain",
+        "round": 1,
+        "round_index": 0
+      },
+      {
+        "id": "h0048",
+        "player": "p2",
+        "previous": "unknown",
+        "new": "full",
+        "observed_at_s": 90.063958,
+        "confirmed_at_s": 90.163771,
+        "reason": "confirmed",
+        "round": 1,
+        "round_index": 0
+      },
+      {
+        "id": "h0049",
+        "player": "p1",
+        "previous": "medium",
+        "new": "full",
+        "observed_at_s": 90.297296,
+        "confirmed_at_s": 90.697402,
+        "reason": "confirmed",
+        "round": 1,
+        "round_index": 0
+      },
+      {
+        "id": "h0050",
+        "player": "p2",
+        "previous": "full",
+        "new": "medium",
+        "observed_at_s": 91.230391,
+        "confirmed_at_s": 91.330311,
+        "reason": "confirmed",
+        "round": 1,
+        "round_index": 0
+      },
+      {
+        "id": "h0051",
+        "player": "p2",
+        "previous": "medium",
+        "new": "unknown",
+        "observed_at_s": 92.163883,
+        "confirmed_at_s": 92.530763,
+        "reason": "uncertain",
+        "round": 1,
+        "round_index": 0
+      },
+      {
+        "id": "h0052",
+        "player": "p2",
+        "previous": "unknown",
+        "new": "full",
+        "observed_at_s": 93.130826,
+        "confirmed_at_s": 93.230343,
+        "reason": "confirmed",
+        "round": 1,
+        "round_index": 0
+      }
+    ]
+  }
+}

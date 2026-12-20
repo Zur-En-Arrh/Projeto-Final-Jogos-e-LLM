@@ -1,0 +1,464 @@
+{
+  "character": "Giovanna",
+  "moves": [
+    {
+      "name": "5P",
+      "category": "normal",
+      "input": "5P",
+      "nickname": null,
+      "frame_data": {
+        "damage": "26",
+        "guard": "All",
+        "startup": "5",
+        "active": "3",
+        "recovery": "9",
+        "on_block": "-2",
+        "on_hit": "+1",
+        "invuln": null
+      },
+      "notes": null
+    },
+    {
+      "name": "5K",
+      "category": "normal",
+      "input": "5K",
+      "nickname": "Footsies : dash momentum edition",
+      "frame_data": {
+        "damage": "30",
+        "guard": "All",
+        "startup": "6",
+        "active": "2",
+        "recovery": "12",
+        "on_block": "-2",
+        "on_hit": "+1",
+        "invuln": null
+      },
+      "notes": null
+    },
+    {
+      "name": "c.S",
+      "category": "normal",
+      "input": "c.S",
+      "nickname": "Pressure starts from the knee down.",
+      "frame_data": {
+        "damage": "40",
+        "guard": "All",
+        "startup": "7",
+        "active": "6",
+        "recovery": "10",
+        "on_block": "+3",
+        "on_hit": "+13",
+        "invuln": null
+      },
+      "notes": null
+    },
+    {
+      "name": "f.S",
+      "category": "normal",
+      "input": "f.S",
+      "nickname": null,
+      "frame_data": {
+        "damage": "10, 10, 16",
+        "guard": "All",
+        "startup": "9",
+        "active": "2(6)2(6)2",
+        "recovery": "16",
+        "on_block": "-4",
+        "on_hit": "-1",
+        "invuln": null
+      },
+      "notes": null
+    },
+    {
+      "name": "5H",
+      "category": "normal",
+      "input": "5H",
+      "nickname": "The money maker",
+      "frame_data": {
+        "damage": "45",
+        "guard": "All",
+        "startup": "10",
+        "active": "3",
+        "recovery": "19",
+        "invuln": null,
+        "on_block": "-5",
+        "on_hit": "-2"
+      },
+      "notes": null
+    },
+    {
+      "name": "5D",
+      "category": "normal",
+      "input": "5D",
+      "nickname": null,
+      "frame_data": {
+        "damage": "45 / 56",
+        "guard": "High",
+        "startup": "20 / 28",
+        "active": "4",
+        "recovery": "25",
+        "invuln": null,
+        "on_block": "-15 / -10",
+        "on_hit": "0 / KD +36"
+      },
+      "notes": "Valores: Dust Attack / Charged Dust Attack"
+    },
+    {
+      "name": "2P",
+      "category": "normal",
+      "input": "2P",
+      "nickname": "Mash your way out",
+      "frame_data": {
+        "damage": "22",
+        "guard": "All",
+        "startup": "5",
+        "active": "2",
+        "recovery": "10",
+        "invuln": null,
+        "on_block": "-2",
+        "on_hit": "+1"
+      },
+      "notes": null
+    },
+    {
+      "name": "2K",
+      "category": "normal",
+      "input": "2K",
+      "nickname": "Mash your way in",
+      "frame_data": {
+        "damage": "28",
+        "guard": "Low",
+        "startup": "6",
+        "active": "3",
+        "recovery": "11",
+        "invuln": null,
+        "on_block": "-2",
+        "on_hit": "+1"
+      },
+      "notes": null
+    },
+    {
+      "name": "2S",
+      "category": "normal",
+      "input": "2S",
+      "nickname": "Two lows for the price of one",
+      "frame_data": {
+        "damage": "16, 18",
+        "guard": "Low",
+        "startup": "9",
+        "active": "3(5)3",
+        "recovery": "17",
+        "on_block": "-6",
+        "on_hit": "-3",
+        "invuln": null
+      },
+      "notes": null
+    },
+    {
+      "name": "2H",
+      "category": "normal",
+      "input": "2H",
+      "nickname": "Somehow shorter than 5P and 2P",
+      "frame_data": {
+        "damage": "40",
+        "guard": "All",
+        "startup": "11",
+        "active": "6",
+        "recovery": "21",
+        "on_block": "-8",
+        "on_hit": "-5",
+        "invuln": null
+      },
+      "notes": null
+    },
+    {
+      "name": "2D",
+      "category": "normal",
+      "input": "2D",
+      "nickname": "A Dust button that actually involves dust",
+      "frame_data": {
+        "damage": "40",
+        "guard": "Low",
+        "startup": "17",
+        "active": "10",
+        "recovery": "12",
+        "on_block": "-8",
+        "on_hit": "HKD +49",
+        "invuln": "Below Crouch (Gradual) 1-16; 30-32 Low Profile 17-29"
+      },
+      "notes": null
+    },
+    {
+      "name": "6P",
+      "category": "normal",
+      "input": "6P",
+      "nickname": null,
+      "frame_data": {
+        "damage": "32",
+        "guard": "All",
+        "startup": "12",
+        "active": "6",
+        "recovery": "19",
+        "on_block": "-11",
+        "on_hit": "KD +20",
+        "invuln": "1-3 Below Crouch 4-19 Low Profile"
+      },
+      "notes": null
+    },
+    {
+      "name": "6H",
+      "category": "normal",
+      "input": "6H",
+      "nickname": "632146H on landing for damage",
+      "notes": "Rekka style; delay-able followups 6HH and 6HHH. Frame data listed as 6H / 6HH / 6HHH",
+      "frame_data": {
+        "damage": "32 / 32 / 40",
+        "guard": "All",
+        "startup": "17 / 11 / 13",
+        "active": "9 / 3 / 3",
+        "recovery": "5 + 10 After Landing / Until Landing + 10 / Until Landing + 10",
+        "on_block": "-2~10 / -11 / -10",
+        "on_hit": "KD +30 / KD +31 / HKD +57",
+        "invuln": "14-28F Airborne"
+      }
+    },
+    {
+      "name": "j.P",
+      "category": "normal",
+      "input": "j.P",
+      "nickname": null,
+      "notes": "Standard air jab",
+      "frame_data": {
+        "damage": "20",
+        "guard": "High",
+        "startup": "6",
+        "active": "5",
+        "recovery": "9",
+        "on_block": "+3~+6 (IAD j.PP)",
+        "on_hit": "+6~+9 (IAD j.PP)",
+        "invuln": null
+      }
+    },
+    {
+      "name": "j.K",
+      "category": "normal",
+      "input": "j.K",
+      "nickname": "Cover your back and break the opponent's",
+      "notes": "Low hitbox on either side; cancels into j.214S on cross-up",
+      "frame_data": {
+        "damage": "25",
+        "guard": "High",
+        "startup": "6",
+        "active": "3",
+        "recovery": "19",
+        "on_block": "0 (IAD)",
+        "on_hit": "+3 (IAD)",
+        "invuln": null
+      }
+    },
+    {
+      "name": "j.S",
+      "category": "normal",
+      "input": "j.S",
+      "nickname": null,
+      "notes": "Good air-to-air; useful vertical hitbox",
+      "frame_data": {
+        "damage": "30",
+        "guard": "High",
+        "startup": "7",
+        "active": "3",
+        "recovery": "24",
+        "on_block": "+3 (IAD)",
+        "on_hit": "+6 (IAD)",
+        "invuln": null
+      }
+    },
+    {
+      "name": "j.H",
+      "category": "normal",
+      "input": "j.H",
+      "nickname": null,
+      "frame_data": {
+        "damage": "35",
+        "guard": "High",
+        "startup": "8",
+        "active": "5",
+        "recovery": "18",
+        "on_block": "+4 (IAD)",
+        "on_hit": "+7 (IAD)",
+        "invuln": null
+      },
+      "notes": null
+    },
+    {
+      "name": "j.D",
+      "category": "normal",
+      "input": "j.D",
+      "nickname": "Welcome to Giovanna airlines",
+      "frame_data": {
+        "damage": "20, 20",
+        "guard": "High",
+        "startup": "7",
+        "active": "3(5)3",
+        "recovery": "18",
+        "on_block": "+3 (IAD)",
+        "on_hit": "+6 (IAD)",
+        "invuln": null
+      },
+      "notes": null
+    },
+    {
+      "name": "Ground Throw",
+      "category": "universal",
+      "input": "6D or 4D",
+      "nickname": "They'll never see it coming",
+      "frame_data": {
+        "damage": "80",
+        "guard": "Ground Throw",
+        "startup": "2",
+        "active": "3",
+        "recovery": "38",
+        "on_block": null,
+        "on_hit": "HKD +39",
+        "invuln": null
+      },
+      "notes": null
+    },
+    {
+      "name": "Air Throw",
+      "category": "universal",
+      "input": "j.6D or j.4D",
+      "nickname": null,
+      "frame_data": {
+        "damage": "80",
+        "guard": "Air Throw",
+        "startup": "2",
+        "active": "3",
+        "recovery": "38 or Until Landing+10",
+        "on_block": null,
+        "on_hit": "HKD +43 (IAD)",
+        "invuln": null
+      },
+      "notes": null
+    },
+    {
+      "name": "Chave",
+      "category": "special",
+      "input": "214H",
+      "nickname": "Key",
+      "frame_data": {
+        "startup": null,
+        "active": null,
+        "recovery": "30",
+        "on_block": null,
+        "on_hit": null,
+        "damage": null,
+        "guard": null,
+        "invuln": null
+      },
+      "notes": "Command dash; cancel into other specials to enhance them"
+    },
+    {
+      "name": "Sepultura",
+      "category": "special",
+      "input": "214K / 4K during Chave",
+      "nickname": "Tombstone",
+      "frame_data": {
+        "startup": "13 / 14+5",
+        "active": "3",
+        "recovery": "20",
+        "on_block": "-4",
+        "on_hit": "KD +33 / HKD +59",
+        "damage": "38 / 45",
+        "guard": "All",
+        "invuln": null
+      },
+      "notes": "Values: 214K / 214H~4K"
+    },
+    {
+      "name": "Trovão",
+      "category": "special",
+      "input": "236K / 6K during Chave",
+      "nickname": "Thunder",
+      "frame_data": {
+        "startup": "27 / 14+27",
+        "active": "10",
+        "recovery": "13 / 11",
+        "on_block": "+4 / +6",
+        "on_hit": "+7 / +36",
+        "damage": "48 / 57",
+        "guard": "All",
+        "invuln": "27-37F Airborne / 41-51F Airborne"
+      },
+      "notes": "Values: 236K / 214H~6K"
+    },
+    {
+      "name": "Sol Nascente",
+      "category": "special",
+      "input": "623S / 6S during Chave",
+      "nickname": "Rising Sun",
+      "frame_data": {
+        "startup": "7 / 14+7",
+        "active": "8",
+        "recovery": "21",
+        "on_block": "-15",
+        "on_hit": "KD +27 / KD +37",
+        "damage": "40 / 48",
+        "guard": "All",
+        "invuln": "Low Profile 4-6 Below Crouch 7-8 Airborne 9-26 / Low Profile 18-20 Below Crouch 21-22 Airborne 23-40"
+      },
+      "notes": "Values: 623S / 214H~6S"
+    },
+    {
+      "name": "Sol Poente",
+      "category": "special",
+      "input": "214S / 4S",
+      "nickname": "Setting Sun",
+      "notes": "Air OK; 4S during Chave; frame data da versão 214S",
+      "frame_data": {
+        "damage": "40, 30",
+        "guard": "All, High",
+        "startup": "{4} 27",
+        "active": "6(20)3",
+        "recovery": "21",
+        "on_block": "-5",
+        "on_hit": "HKD +62, KD +26",
+        "invuln": "4-37F Airborne"
+      }
+    },
+    {
+      "name": "Ventania",
+      "category": "overdrive",
+      "input": "632146H",
+      "nickname": "Windstorm",
+      "notes": null,
+      "frame_data": {
+        "damage": "17×4, 71",
+        "guard": "All",
+        "startup": "5+4",
+        "active": "4(4)4(4)4(4)4(4)7",
+        "recovery": "49",
+        "on_block": "-37",
+        "on_hit": "HKD +18",
+        "invuln": "1-10F Full"
+      }
+    },
+    {
+      "name": "Tempestade",
+      "category": "overdrive",
+      "input": "j.236236H",
+      "nickname": "Thunderstorm",
+      "notes": null,
+      "frame_data": {
+        "damage": "39, 10×2, 9x3, 19, 28",
+        "guard": "All",
+        "startup": "3+1",
+        "active": "Until L",
+        "recovery": "18[39]",
+        "on_block": "-8~-2",
+        "on_hit": "HKD +36",
+        "invuln": null
+      }
+    }
+  ]
+}

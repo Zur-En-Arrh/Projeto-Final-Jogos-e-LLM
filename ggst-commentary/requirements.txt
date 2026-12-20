@@ -1,0 +1,7 @@
+numpy>=1.26,<3
+pandas>=2.2,<3
+# Use the existing ggst_narrator environment with PyTorch CUDA installed.
+transformers==4.57.1
+peft>=0.17,<0.19
+accelerate>=1.10,<2
+safetensors>=0.4.3

@@ -1,0 +1,213 @@
+{
+  "total": {
+    "captures": 205,
+    "rows": 6866487,
+    "duration_s": 27541.587,
+    "negative_ts": 101,
+    "nonmonotone": 0,
+    "equal_ts": 0,
+    "row_mismatch": 0,
+    "max_gap_gt_100ms": 409,
+    "rounds": 253,
+    "round_ends": 36,
+    "csv_round_changes": 46,
+    "attack_presses": 66277,
+    "rc_presses": 1177,
+    "token_health_state_changed": 7103,
+    "token_duel": 48,
+    "health_captures": 171,
+    "health_rows": 5550921,
+    "ok_health_rows": 4825136,
+    "known_p1": 4730238,
+    "known_p2": 4612325,
+    "token_round_end": 36,
+    "no_health_captures": 34
+  },
+  "by_archive": [
+    {
+      "archive": "Giovanna vs Sol.zip",
+      "captures": 16,
+      "rows": 375347,
+      "duration_s": 1511.296,
+      "negative_ts": 6,
+      "nonmonotone": 0,
+      "equal_ts": 0,
+      "row_mismatch": 0,
+      "max_gap_gt_100ms": 62,
+      "rounds": 30,
+      "round_ends": 7,
+      "csv_round_changes": 14,
+      "attack_presses": 4265,
+      "rc_presses": 62,
+      "token_health_state_changed": 565,
+      "token_duel": 14,
+      "health_captures": 16,
+      "health_rows": 375347,
+      "ok_health_rows": 276777,
+      "known_p1": 271750,
+      "known_p2": 265125,
+      "token_round_end": 7
+    },
+    {
+      "archive": "Leo vs Zato.zip",
+      "captures": 19,
+      "rows": 627718,
+      "duration_s": 2518.0909999999994,
+      "negative_ts": 8,
+      "nonmonotone": 0,
+      "equal_ts": 0,
+      "row_mismatch": 0,
+      "max_gap_gt_100ms": 51,
+      "rounds": 24,
+      "round_ends": 3,
+      "csv_round_changes": 4,
+      "attack_presses": 5749,
+      "rc_presses": 191,
+      "token_health_state_changed": 515,
+      "health_captures": 19,
+      "health_rows": 627718,
+      "ok_health_rows": 536135,
+      "known_p1": 531742,
+      "known_p2": 519874,
+      "token_duel": 5,
+      "token_round_end": 3
+    },
+    {
+      "archive": "Ragna Sets corrigido(1).zip",
+      "captures": 59,
+      "rows": 2078339,
+      "duration_s": 8352.322,
+      "negative_ts": 32,
+      "nonmonotone": 0,
+      "equal_ts": 0,
+      "row_mismatch": 0,
+      "max_gap_gt_100ms": 264,
+      "rounds": 88,
+      "round_ends": 26,
+      "csv_round_changes": 28,
+      "attack_presses": 21313,
+      "rc_presses": 449,
+      "token_health_state_changed": 2364,
+      "health_captures": 59,
+      "health_rows": 2078339,
+      "ok_health_rows": 1542962,
+      "known_p1": 1516344,
+      "known_p2": 1477792,
+      "token_duel": 29,
+      "token_round_end": 26
+    },
+    {
+      "archive": "Sherxmatheus 2-20261218T170645Z-1-001.zip",
+      "captures": 26,
+      "rows": 1020269,
+      "duration_s": 4089.5920000000006,
+      "negative_ts": 14,
+      "nonmonotone": 0,
+      "equal_ts": 0,
+      "row_mismatch": 0,
+      "max_gap_gt_100ms": 0,
+      "rounds": 26,
+      "round_ends": 0,
+      "csv_round_changes": 0,
+      "attack_presses": 9839,
+      "rc_presses": 64,
+      "no_health_captures": 26
+    },
+    {
+      "archive": "Sherxmatheus-20261218T170552Z-1-001.zip",
+      "captures": 8,
+      "rows": 295297,
+      "duration_s": 1184.631,
+      "negative_ts": 4,
+      "nonmonotone": 0,
+      "equal_ts": 0,
+      "row_mismatch": 0,
+      "max_gap_gt_100ms": 0,
+      "rounds": 8,
+      "round_ends": 0,
+      "csv_round_changes": 0,
+      "attack_presses": 2700,
+      "rc_presses": 22,
+      "no_health_captures": 8
+    },
+    {
+      "archive": "sherex ultimate corrigido(1).zip",
+      "captures": 77,
+      "rows": 2469517,
+      "duration_s": 9885.654999999997,
+      "negative_ts": 37,
+      "nonmonotone": 0,
+      "equal_ts": 0,
+      "row_mismatch": 0,
+      "max_gap_gt_100ms": 32,
+      "rounds": 77,
+      "round_ends": 0,
+      "csv_round_changes": 0,
+      "attack_presses": 22411,
+      "rc_presses": 389,
+      "token_health_state_changed": 3659,
+      "health_captures": 77,
+      "health_rows": 2469517,
+      "ok_health_rows": 2469262,
+      "known_p1": 2410402,
+      "known_p2": 2349534
+    }
+  ],
+  "matchups": [
+    {
+      "characters": [
+        "Giovanna",
+        "Sol Badguy"
+      ],
+      "captures": 16
+    },
+    {
+      "characters": [
+        "Leo Whitefang",
+        "Zato-1"
+      ],
+      "captures": 19
+    },
+    {
+      "characters": [
+        "Leo Whitefang",
+        "Ragna"
+      ],
+      "captures": 34
+    },
+    {
+      "characters": [
+        "Ramlethal Valentine",
+        "Ragna"
+      ],
+      "captures": 25
+    },
+    {
+      "characters": [
+        "Asuka R♯",
+        "Sol Badguy"
+      ],
+      "captures": 34
+    },
+    {
+      "characters": [
+        "Ragna",
+        "Sol Badguy"
+      ],
+      "captures": 55
+    },
+    {
+      "characters": [
+        "Ragna",
+        "Zato-1"
+      ],
+      "captures": 22
+    }
+  ],
+  "examples": {
+    "health_state_changed": "health_state_changed:h0001:p1:unknown>full:0.019880",
+    "duel": "duel:2",
+    "round_end": "round_end:2"
+  },
+  "unique_csvs": 205
+}

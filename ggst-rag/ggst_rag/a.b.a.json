@@ -1,0 +1,532 @@
+{
+  "character": "A.B.A",
+  "moves": [
+    {
+      "name": "5P",
+      "category": "normal",
+      "input": "5P",
+      "nickname": null,
+      "frame_data": {
+        "damage": "20",
+        "guard": "All",
+        "startup": "5",
+        "active": "3",
+        "recovery": "8",
+        "on_block": "-1",
+        "on_hit": "+2",
+        "invuln": null
+      },
+      "notes": "JR 5P: damage 23, other values iguais"
+    },
+    {
+      "name": "5K",
+      "category": "normal",
+      "input": "5K",
+      "nickname": null,
+      "frame_data": {
+        "damage": "25",
+        "guard": "All",
+        "startup": "6",
+        "active": "5",
+        "recovery": "10",
+        "on_block": "-3",
+        "on_hit": "0",
+        "invuln": null
+      },
+      "notes": "JR 5K: damage 31, other values iguais"
+    },
+    {
+      "name": "c.S",
+      "category": "normal",
+      "input": "c.S",
+      "nickname": null,
+      "frame_data": {
+        "damage": "38",
+        "guard": "All",
+        "startup": "7",
+        "active": "6",
+        "recovery": "10",
+        "on_block": "+1",
+        "on_hit": "+4",
+        "invuln": null
+      },
+      "notes": "JR c.S: damage 43, on-hit KD +39"
+    },
+    {
+      "name": "f.S",
+      "category": "normal",
+      "input": "f.S",
+      "nickname": "An attempt at a f.S",
+      "frame_data": {
+        "damage": "29",
+        "guard": "All",
+        "startup": "10",
+        "active": "3",
+        "recovery": "22",
+        "on_block": "-11",
+        "on_hit": "-8",
+        "invuln": null
+      },
+      "notes": "JR f.S: dmg 35, startup 9, recovery 16, block -5, hit -2"
+    },
+    {
+      "name": "5H",
+      "category": "normal",
+      "input": "5H",
+      "nickname": "Normal Mode",
+      "frame_data": {
+        "damage": "39",
+        "guard": "All",
+        "startup": "15",
+        "active": "3",
+        "recovery": "31",
+        "on_block": "-15",
+        "on_hit": "KD +16",
+        "invuln": null
+      },
+      "notes": "JR 5H: dmg 53, startup 11, active 8, rec 15, block -5, hit -2"
+    },
+    {
+      "name": "5D",
+      "category": "normal",
+      "input": "5D",
+      "nickname": null,
+      "frame_data": {
+        "damage": "45",
+        "guard": "High",
+        "startup": "20",
+        "active": "4",
+        "recovery": "25",
+        "on_block": "-15",
+        "on_hit": "0",
+        "invuln": null
+      },
+      "notes": "Dust Attack. Charged: dmg 56, startup 28, active 4, rec 25, block -10, hit KD +36"
+    },
+    {
+      "name": "2P",
+      "category": "normal",
+      "input": "2P",
+      "nickname": null,
+      "frame_data": {
+        "damage": "19",
+        "guard": "All",
+        "startup": "5",
+        "active": "2",
+        "recovery": "9",
+        "on_block": "-1",
+        "on_hit": "+2",
+        "invuln": null
+      },
+      "notes": "JR 2P: dmg 21, other values same"
+    },
+    {
+      "name": "2K",
+      "category": "normal",
+      "input": "2K",
+      "nickname": null,
+      "frame_data": {
+        "damage": "22",
+        "guard": "Low",
+        "startup": "6",
+        "active": "5",
+        "recovery": "9",
+        "on_block": "-2",
+        "on_hit": "+1",
+        "invuln": null
+      },
+      "notes": "JR 2K: dmg 26, other values same"
+    },
+    {
+      "name": "2S",
+      "category": "normal",
+      "input": "2S",
+      "nickname": "The anti-Millia button",
+      "frame_data": {
+        "damage": "33",
+        "guard": "All",
+        "startup": "7",
+        "active": "6",
+        "recovery": "20",
+        "on_block": "-12",
+        "on_hit": "-9",
+        "invuln": null
+      },
+      "notes": "JR 2S: dmg 44, startup 9, active 6, rec 17, block -9, hit -6"
+    },
+    {
+      "name": "2H",
+      "category": "normal",
+      "input": "2H",
+      "nickname": "Normal Mode",
+      "frame_data": {
+        "damage": "19,19",
+        "guard": "All",
+        "startup": "14",
+        "active": "3(3)3",
+        "recovery": "25",
+        "on_block": "-11",
+        "on_hit": "KD +30",
+        "invuln": null
+      },
+      "notes": "JR 2H: dmg 20,31, guard Low, Low, startup 16, active 2,3, rec 25, block -9, KD +36"
+    },
+    {
+      "name": "2D",
+      "category": "normal",
+      "input": "2D",
+      "nickname": "Normal mode",
+      "frame_data": {
+        "damage": "29",
+        "guard": "Low",
+        "startup": "10",
+        "active": "6",
+        "recovery": "17",
+        "on_block": "-9",
+        "on_hit": "HKD +52",
+        "invuln": null
+      },
+      "notes": "JR 2D: dmg 36, startup 12, active 3, rec 20, block -9, HKD +51"
+    },
+    {
+      "name": "6P",
+      "category": "normal",
+      "input": "6P",
+      "nickname": null,
+      "frame_data": {
+        "damage": "29",
+        "guard": "All",
+        "startup": "11",
+        "active": "6",
+        "recovery": "23",
+        "on_block": "-15",
+        "on_hit": "-12",
+        "invuln": "1-3 Below Crouch 4-16 Low Profile"
+      },
+      "notes": "JR 6P: dmg 34, invuln 1-3 Upper Body/4-16 Above Knees"
+    },
+    {
+      "name": "6H",
+      "category": "normal",
+      "input": "6H",
+      "nickname": "Normal mode",
+      "frame_data": {
+        "damage": "49",
+        "guard": "All",
+        "startup": "17",
+        "active": "6",
+        "recovery": "25",
+        "on_block": "-12",
+        "on_hit": "KD +30",
+        "invuln": null
+      },
+      "notes": "JR 6H: dano 62, on-hit KD +27, demais valores iguais"
+    },
+    {
+      "name": "j.P",
+      "category": "normal",
+      "input": "j.P",
+      "nickname": null,
+      "frame_data": {
+        "damage": "17",
+        "guard": "High",
+        "startup": "5",
+        "active": "4",
+        "recovery": "14",
+        "on_block": null,
+        "on_hit": null,
+        "invuln": null
+      },
+      "notes": "JR j.P: dano 22, demais valores iguais"
+    },
+    {
+      "name": "j.K",
+      "category": "normal",
+      "input": "j.K",
+      "nickname": null,
+      "frame_data": {
+        "damage": "22",
+        "guard": "High",
+        "startup": "6",
+        "active": "8",
+        "recovery": "12",
+        "on_block": "+1 (IAD)",
+        "on_hit": "+4 (IAD)",
+        "invuln": null
+      },
+      "notes": "JR j.K: dano 28, on-block +3 (IAD), on-hit +6 (IAD)"
+    },
+    {
+      "name": "j.S",
+      "category": "normal",
+      "input": "j.S",
+      "nickname": "Normal mode",
+      "frame_data": {
+        "damage": "28",
+        "guard": "High",
+        "startup": "7",
+        "active": "4",
+        "recovery": "16",
+        "on_block": "-1 (IAD)",
+        "on_hit": "+2 (IAD)",
+        "invuln": null
+      },
+      "notes": "JR j.S: dano 36, 8/6/18, on-block +3 (IAD), on-hit +6 (IAD)"
+    },
+    {
+      "name": "j.H",
+      "category": "normal",
+      "input": "j.H",
+      "nickname": "Normal Mode",
+      "frame_data": {
+        "damage": "34",
+        "guard": "High",
+        "startup": "24",
+        "active": "7",
+        "recovery": "13",
+        "on_block": "+10 (min. height)",
+        "on_hit": "+13 (min. height)",
+        "invuln": null
+      },
+      "notes": "JR j.H: dmg 48, startup 11, active 4, rec 18, block +6 (IAD), hit KD +46 (IAD)"
+    },
+    {
+      "name": "j.D",
+      "category": "normal",
+      "input": "j.D",
+      "nickname": "Normal Mode",
+      "frame_data": {
+        "damage": "38",
+        "guard": "All",
+        "startup": "17",
+        "active": "Until Landing",
+        "recovery": "6",
+        "on_block": "+5 (IAD)",
+        "on_hit": "+8 (IAD)",
+        "invuln": null
+      },
+      "notes": "JR j.D: dmg 48, guard High, startup 11, active 4, rec 13, block +6 (IAD), hit KD +42 (IAD)"
+    },
+    {
+      "name": "Ground Throw",
+      "category": "universal",
+      "input": "6D / 4D",
+      "nickname": null,
+      "frame_data": {
+        "damage": "80",
+        "guard": "Ground Throw",
+        "startup": "2",
+        "active": "3",
+        "recovery": "38",
+        "on_block": null,
+        "on_hit": "HKD +49",
+        "invuln": null
+      },
+      "notes": null
+    },
+    {
+      "name": "Air Throw",
+      "category": "universal",
+      "input": "j.6D / j.4D",
+      "nickname": "Stay down",
+      "frame_data": {
+        "damage": "80",
+        "guard": "Air Throw",
+        "startup": "2",
+        "active": "3",
+        "recovery": "38 or Until Landing+10",
+        "on_block": null,
+        "on_hit": "HKD +48 (IAD)",
+        "invuln": null
+      },
+      "notes": null
+    },
+    {
+      "name": "Bonding and Dissolving",
+      "category": "special",
+      "input": "214H",
+      "nickname": "This is where the fun begins",
+      "notes": "Air OK; hitgrab, Guard Crush on block; switches stance on hit. Values: ground / air",
+      "frame_data": {
+        "damage": "10,20,30",
+        "guard": "All (Guard Crush) / All",
+        "startup": "14 / 12",
+        "active": "4",
+        "recovery": "30 / Until Landing + 3",
+        "on_block": "-2 / -17 (IAS)",
+        "on_hit": "KD +31 / HKD +47 (IAS)",
+        "invuln": null
+      }
+    },
+    {
+      "name": "Changing and Swaying",
+      "category": "special",
+      "input": "63214P",
+      "nickname": "Activation",
+      "notes": "Manually swaps to/from Jealous Rage if enough Jealousy Meter",
+      "frame_data": {
+        "damage": null,
+        "guard": null,
+        "startup": "19",
+        "active": null,
+        "recovery": "Total 29",
+        "on_block": null,
+        "on_hit": null,
+        "invuln": null
+      }
+    },
+    {
+      "name": "Haul and Heed",
+      "category": "special",
+      "input": "214K",
+      "nickname": "Slides under high pokes",
+      "notes": "Command dash with low profile; values: normal / JR",
+      "frame_data": {
+        "damage": null,
+        "guard": null,
+        "startup": null,
+        "active": null,
+        "recovery": "Total 26",
+        "on_block": null,
+        "on_hit": null,
+        "invuln": "Below Crouch 1-2; 19-23 Low Profile 3-18 / 1-2 Upper Body/3-18 Above Knees/19-23 Upper Body"
+      }
+    },
+    {
+      "name": "Intertwine and Tilt",
+      "category": "special",
+      "input": "236K",
+      "nickname": "Leaps over lows",
+      "notes": "Values: normal / JR 236K",
+      "frame_data": {
+        "damage": "34 / 40",
+        "guard": "All / High",
+        "startup": "17 / 18",
+        "active": "6",
+        "recovery": "15 / 17",
+        "on_block": "-4",
+        "on_hit": "KD +22 / KD +38",
+        "invuln": "7-10 Below Waist/11-16 Below Head/17-22 Below Waist / 5-17 Below Head"
+      }
+    },
+    {
+      "name": "Menace and Groan",
+      "category": "special",
+      "input": "236S",
+      "nickname": null,
+      "frame_data": {
+        "startup": "12",
+        "active": "3",
+        "recovery": "16",
+        "on_block": "-5",
+        "on_hit": "-2",
+        "damage": "25",
+        "guard": "All",
+        "invuln": null
+      },
+      "notes": "Jealous Rage version: damage 30, on-block -2, on-hit +1"
+    },
+    {
+      "name": "Restriction and Constraint",
+      "category": "special",
+      "input": "6S during Menace and Groan",
+      "nickname": "The fun begins here, also.",
+      "frame_data": {
+        "startup": "11",
+        "active": "3",
+        "recovery": "43",
+        "on_block": "-27",
+        "on_hit": "HKD +30",
+        "damage": "38",
+        "guard": "Low",
+        "invuln": null
+      },
+      "notes": "Follow-up to 236S; Jealous Rage version: damage 52, on-hit HKD +48"
+    },
+    {
+      "name": "Frenzy and Astonishment",
+      "category": "special",
+      "input": "214S",
+      "nickname": "Paracelsus is a big fan of this",
+      "frame_data": {
+        "startup": "5",
+        "active": "16",
+        "recovery": "31",
+        "on_block": null,
+        "on_hit": null,
+        "damage": null,
+        "guard": null,
+        "invuln": "5-22F Guard Point"
+      },
+      "notes": "In Normal Mode; known as Parry"
+    },
+    {
+      "name": "Judgment and Sentiment",
+      "category": "special",
+      "input": "623H",
+      "nickname": "I wanna be",
+      "frame_data": {
+        "startup": "17",
+        "active": "6(20)3",
+        "recovery": "25",
+        "on_block": "+4",
+        "on_hit": "HKD +51",
+        "damage": "30, 70",
+        "guard": "All (Guard Crush)",
+        "invuln": "9-45 Guard Point"
+      },
+      "notes": "During Jealous Rage; known as Danzai"
+    },
+    {
+      "name": "Jealous Rage Deactivation",
+      "category": "special",
+      "input": "Automatically after Jealousy Gauge empties",
+      "nickname": "Arcsys loves to keep you guessing.",
+      "notes": "Also called Suka Motion; forced exit from Jealous Rage when gauge is empty",
+      "frame_data": {
+        "startup": "1+(59 Flash)",
+        "active": null,
+        "recovery": "10",
+        "on_block": null,
+        "on_hit": null,
+        "guard": null,
+        "damage": null,
+        "invuln": "1F All 1~10F Throw"
+      }
+    },
+    {
+      "name": "The Law is Key, Key is King",
+      "category": "overdrive",
+      "input": "632146H",
+      "nickname": null,
+      "notes": "JR 632146H: dmg 50, 25x2, HKD +74 on hit; swaps in/out of Jealous Rage",
+      "frame_data": {
+        "startup": "7+3",
+        "active": "4(64)8",
+        "recovery": "58",
+        "on_block": "-47",
+        "on_hit": "HKD +36",
+        "guard": "All",
+        "damage": "30,70",
+        "invuln": "1-13F Full"
+      }
+    },
+    {
+      "name": "Keeper of the Key",
+      "category": "overdrive",
+      "input": "632146K",
+      "nickname": "Normal Mode",
+      "notes": "JR 632146K: dmg 30,30,60, +24 on block, +74 HKD on hit; Door Super",
+      "frame_data": {
+        "startup": "7+7",
+        "active": "10",
+        "recovery": "Total 83",
+        "on_block": "+6",
+        "on_hit": "+41 HKD",
+        "guard": "All (Guard Crush)",
+        "damage": "60",
+        "invuln": null
+      }
+    }
+  ]
+}

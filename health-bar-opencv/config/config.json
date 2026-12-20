@@ -1,0 +1,30 @@
+{
+    "video": "videos/Match_001.mkv",
+    "reference_width": 1920,
+    "reference_height": 1080,
+    "roi_p1": [
+        141,
+        99,
+        746,
+        49
+    ],
+    "roi_p2": [
+        1045,
+        95,
+        732,
+        53
+    ],
+    "sample_interval": 0.1,
+    "hsv_normal_lower": [20, 50, 50],
+    "hsv_normal_upper": [100, 255, 255],
+
+    "hsv_critical_lower": [5, 80, 100],
+    "hsv_critical_upper": [22, 255, 255],
+
+    "critical_color_ratio": 0.35,
+    "thresholds": {
+        "full": 0.85,
+        "medium": 0.5,
+        "low": 0.01
+    }
+}

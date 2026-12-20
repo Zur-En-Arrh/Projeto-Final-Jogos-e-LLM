@@ -1,0 +1,599 @@
+{
+  "character": "Zato-1",
+  "moves": [
+    {
+      "name": "5P",
+      "category": "normal",
+      "input": "5P",
+      "nickname": null,
+      "frame_data": {
+        "damage": "18",
+        "guard": "All",
+        "startup": "5",
+        "active": "4",
+        "recovery": "8",
+        "on_block": "-2 [0]",
+        "on_hit": "+1 [+3]",
+        "invuln": null
+      },
+      "notes": null
+    },
+    {
+      "name": "5K",
+      "category": "normal",
+      "input": "5K",
+      "nickname": null,
+      "frame_data": {
+        "damage": "24",
+        "guard": "Low",
+        "startup": "8",
+        "active": "4",
+        "recovery": "10",
+        "on_block": "-2",
+        "on_hit": "+1",
+        "invuln": null
+      },
+      "notes": null
+    },
+    {
+      "name": "c.S",
+      "category": "normal",
+      "input": "c.S",
+      "nickname": null,
+      "frame_data": {
+        "damage": "38",
+        "guard": "All",
+        "startup": "8",
+        "active": "6",
+        "recovery": "10",
+        "on_block": "+1",
+        "on_hit": "+4",
+        "invuln": null
+      },
+      "notes": null
+    },
+    {
+      "name": "f.S",
+      "category": "normal",
+      "input": "f.S",
+      "nickname": null,
+      "frame_data": {
+        "damage": "20×2",
+        "guard": "All",
+        "startup": "10",
+        "active": "3,3",
+        "recovery": "23",
+        "on_block": "-9",
+        "on_hit": "-6",
+        "invuln": null
+      },
+      "notes": null
+    },
+    {
+      "name": "5H",
+      "category": "normal",
+      "input": "5H",
+      "nickname": null,
+      "frame_data": {
+        "damage": "48",
+        "guard": "All",
+        "startup": "13",
+        "active": "9",
+        "recovery": "19",
+        "on_block": "-9",
+        "on_hit": "-6",
+        "invuln": null
+      },
+      "notes": null
+    },
+    {
+      "name": "5D",
+      "category": "normal",
+      "input": "5D",
+      "nickname": null,
+      "frame_data": {
+        "damage": "40",
+        "guard": "High",
+        "startup": "20",
+        "active": "3",
+        "recovery": "26",
+        "on_block": "-15",
+        "on_hit": "0",
+        "invuln": null
+      },
+      "notes": "Dust Attack. Charged: dmg 50, startup 28, active 3, rec 26, block -10, hit KD +36"
+    },
+    {
+      "name": "2P",
+      "category": "normal",
+      "input": "2P",
+      "nickname": null,
+      "frame_data": {
+        "damage": "18",
+        "guard": "All",
+        "startup": "6",
+        "active": "4",
+        "recovery": "9",
+        "on_block": "-3 [-1]",
+        "on_hit": "0 [+2]",
+        "invuln": null
+      },
+      "notes": null
+    },
+    {
+      "name": "2K",
+      "category": "normal",
+      "input": "2K",
+      "nickname": null,
+      "frame_data": {
+        "damage": "26",
+        "guard": "Low",
+        "startup": "6",
+        "active": "2",
+        "recovery": "13",
+        "on_block": "-3",
+        "on_hit": "0",
+        "invuln": null
+      },
+      "notes": null
+    },
+    {
+      "name": "2S",
+      "category": "normal",
+      "input": "2S",
+      "nickname": null,
+      "frame_data": {
+        "startup": "11",
+        "active": "6",
+        "recovery": "18",
+        "on_block": "-10",
+        "on_hit": "-7",
+        "guard": "All",
+        "damage": "35",
+        "invuln": null
+      },
+      "notes": null
+    },
+    {
+      "name": "2H",
+      "category": "normal",
+      "input": "2H",
+      "nickname": null,
+      "frame_data": {
+        "startup": "13",
+        "active": "6",
+        "recovery": "26",
+        "on_block": "-13",
+        "on_hit": "KD +31",
+        "guard": "All",
+        "damage": "40",
+        "invuln": null
+      },
+      "notes": null
+    },
+    {
+      "name": "2D",
+      "category": "normal",
+      "input": "2D",
+      "nickname": "The win condition.",
+      "frame_data": {
+        "startup": "10",
+        "active": "6",
+        "recovery": "17",
+        "on_block": "-9",
+        "on_hit": "HKD +47",
+        "guard": "Low",
+        "damage": "27",
+        "invuln": null
+      },
+      "notes": null
+    },
+    {
+      "name": "6P",
+      "category": "normal",
+      "input": "6P",
+      "nickname": null,
+      "frame_data": {
+        "startup": "12",
+        "active": "6",
+        "recovery": "20",
+        "on_block": "-12",
+        "on_hit": "KD +17",
+        "guard": "All",
+        "damage": "30",
+        "invuln": "1-3 Below Crouch 4-18 Low Profile"
+      },
+      "notes": null
+    },
+    {
+      "name": "6K",
+      "category": "normal",
+      "input": "6K",
+      "nickname": null,
+      "frame_data": {
+        "damage": "30",
+        "guard": "High",
+        "startup": "28",
+        "active": "5",
+        "recovery": "7",
+        "on_block": "+2",
+        "on_hit": "+6",
+        "invuln": null
+      },
+      "notes": "Slow one-hit overhead; utility move for pressure and okizeme"
+    },
+    {
+      "name": "6H",
+      "category": "normal",
+      "input": "6H",
+      "nickname": null,
+      "frame_data": {
+        "damage": "65",
+        "guard": "All",
+        "startup": "27",
+        "active": "6",
+        "recovery": "17",
+        "on_block": "-6",
+        "on_hit": "-3",
+        "invuln": "5-31 Airborne 5-32 Low Crush"
+      },
+      "notes": "Command normal; throw bait, pressure tool and combo ender"
+    },
+    {
+      "name": "j.P",
+      "category": "normal",
+      "input": "j.P",
+      "nickname": null,
+      "frame_data": {
+        "damage": "13x3",
+        "guard": "High",
+        "startup": "8",
+        "active": "5, 5, 2",
+        "recovery": "15",
+        "on_block": "+5 (IAD)",
+        "on_hit": "+8 (IAD)",
+        "invuln": null
+      },
+      "notes": "Rising air-to-air; long total duration"
+    },
+    {
+      "name": "j.K",
+      "category": "normal",
+      "input": "j.K",
+      "nickname": null,
+      "frame_data": {
+        "damage": "20",
+        "guard": "High",
+        "startup": "7",
+        "active": "4",
+        "recovery": "11",
+        "on_block": "+1 (IAD)",
+        "on_hit": "+4 (IAD)",
+        "invuln": null
+      },
+      "notes": "Air-to-air for low jumps; overhead in Eddie mixups; gatlings into j.D"
+    },
+    {
+      "name": "j.S",
+      "category": "normal",
+      "input": "j.S",
+      "nickname": null,
+      "frame_data": {
+        "startup": "9",
+        "active": "4",
+        "recovery": "14",
+        "on_block": "+5 (IAD)",
+        "on_hit": "+8 (IAD)",
+        "guard": "High",
+        "damage": "26",
+        "invuln": null
+      },
+      "notes": null
+    },
+    {
+      "name": "j.H",
+      "category": "normal",
+      "input": "j.H",
+      "nickname": null,
+      "frame_data": {
+        "startup": "12",
+        "active": "14",
+        "recovery": "13",
+        "on_block": "+12 (IAD)",
+        "on_hit": "+15 (IAD)",
+        "guard": "High",
+        "damage": "38",
+        "invuln": null
+      },
+      "notes": null
+    },
+    {
+      "name": "j.D",
+      "category": "normal",
+      "input": "j.D",
+      "nickname": null,
+      "frame_data": {
+        "startup": "11",
+        "active": "4",
+        "recovery": "22",
+        "on_block": "-7 (IAD)",
+        "on_hit": "-4 (IAD)",
+        "guard": "High",
+        "damage": "40",
+        "invuln": null
+      },
+      "notes": null
+    },
+    {
+      "name": "Ground Throw",
+      "category": "universal",
+      "input": "6D / 4D",
+      "nickname": null,
+      "frame_data": {
+        "startup": "2",
+        "active": "3",
+        "recovery": "38",
+        "on_block": null,
+        "on_hit": "HKD +43",
+        "guard": "Ground Throw",
+        "damage": "80",
+        "invuln": null
+      },
+      "notes": null
+    },
+    {
+      "name": "Air Throw",
+      "category": "universal",
+      "input": "j.6D / j.4D",
+      "frame_data": {
+        "damage": "20, 60",
+        "guard": "Air Throw",
+        "startup": "2",
+        "active": "3",
+        "recovery": "38 or Until Landing + 10",
+        "invuln": null,
+        "on_block": null,
+        "on_hit": "HKD +45 (IAD)"
+      },
+      "nickname": null,
+      "notes": null
+    },
+    {
+      "name": "Note about Zato's Special moves",
+      "category": "special",
+      "input": "Note about Zato's Special moves",
+      "frame_data": null,
+      "nickname": null,
+      "notes": null
+    },
+    {
+      "name": "Flight",
+      "category": "special",
+      "input": "Dash in any direction",
+      "frame_data": null,
+      "nickname": null,
+      "notes": "Air only"
+    },
+    {
+      "name": "Summon Eddie",
+      "category": "special",
+      "input": "214H",
+      "frame_data": {
+        "damage": null,
+        "guard": null,
+        "startup": "9",
+        "active": null,
+        "recovery": "Total 20",
+        "invuln": "9-20 Full",
+        "on_block": null,
+        "on_hit": null
+      },
+      "nickname": null,
+      "notes": "Unsummon startup 1. Tension input: summon 100, unsummon 50"
+    },
+    {
+      "name": "Pierce",
+      "category": "special",
+      "input": "]P[ / 236P",
+      "nickname": null,
+      "notes": "Versoes: ]P[ quando invocado / 236P / 236P while summoned (valores de startup nessa ordem)",
+      "frame_data": {
+        "startup": "12 / 20 / 24",
+        "active": "6(18)2",
+        "recovery": "24",
+        "damage": "18×2",
+        "guard": "All",
+        "on_block": "-12",
+        "on_hit": "KD +34",
+        "invuln": null
+      }
+    },
+    {
+      "name": "That's A Lot!",
+      "category": "special",
+      "input": "]K[ / 236K",
+      "nickname": "Tendies!",
+      "notes": "Versoes: ]K[ quando invocado / 236K / 236K while summoned (valores nessa ordem)",
+      "frame_data": {
+        "startup": "19→34→49→64 / 27→42→57→72 / 31→46→61→76",
+        "active": "71 (26×4)",
+        "recovery": "Total 66 / Total 74 / Total 78",
+        "damage": "17×4",
+        "guard": "All",
+        "on_block": "+17",
+        "on_hit": "KD +51",
+        "invuln": null
+      }
+    },
+    {
+      "name": "Leap",
+      "category": "special",
+      "input": "]S[ / 236S",
+      "nickname": null,
+      "notes": "Versoes: ]S[ quando invocado / 236S / 236S while summoned (valores nessa ordem)",
+      "frame_data": {
+        "startup": "13 / 21 / 25",
+        "active": "11(6)9",
+        "recovery": "34",
+        "damage": "19, 46",
+        "guard": "All",
+        "on_block": "-26",
+        "on_hit": "HKD +35",
+        "invuln": "11-36 High Profile / 19-44 High Profile / 23-48 High Profile"
+      }
+    },
+    {
+      "name": "Oppose",
+      "category": "special",
+      "input": "]H[ / 236H",
+      "nickname": "Guardpoint",
+      "notes": "Versoes: ]H[ quando invocado / 236H / 236H while summoned (valores nessa ordem)",
+      "frame_data": {
+        "startup": "65 / 73 / 77",
+        "active": "3,7,8",
+        "recovery": "27",
+        "damage": "28×3",
+        "guard": "All",
+        "on_block": "-16",
+        "on_hit": "KD +38",
+        "invuln": "7-64 Guardpoint / 15-72 Guardpoint / 19-76 Guardpoint"
+      }
+    },
+    {
+      "name": "Invite Hell",
+      "category": "special",
+      "input": "22H",
+      "nickname": "Tallest point",
+      "frame_data": {
+        "damage": "30",
+        "guard": "All",
+        "startup": "16",
+        "active": "34",
+        "recovery": "Total 49",
+        "on_hit": "KD +30",
+        "on_block": "-7",
+        "invuln": null
+      },
+      "notes": "Projectile with many active frames; used for okizeme and filler"
+    },
+    {
+      "name": "Break The Law",
+      "category": "special",
+      "input": "214K",
+      "nickname": "VANISH INTO DARK",
+      "frame_data": {
+        "damage": null,
+        "guard": null,
+        "startup": "13",
+        "active": "1~59",
+        "recovery": "Total 28~95",
+        "on_hit": null,
+        "on_block": null,
+        "invuln": "13-[13~71] Pass-through 11-12 Below Crouch 13-[20~77] Full"
+      },
+      "notes": "Hold OK; invincible while held, longer recovery the longer it is held"
+    },
+    {
+      "name": "Eddie Teleport",
+      "category": "special",
+      "input": "22",
+      "nickname": null,
+      "frame_data": {
+        "damage": null,
+        "guard": null,
+        "startup": null,
+        "active": null,
+        "recovery": "Total 24",
+        "on_hit": null,
+        "on_block": null,
+        "invuln": "1-13 Pass-through 1-20 Full"
+      },
+      "notes": "During 214K (Hold) when summoned; teleports Zato to Eddie (Traverse)"
+    },
+    {
+      "name": "Damned Fang",
+      "category": "special",
+      "input": "623S",
+      "nickname": "I love shark week - Eddie",
+      "frame_data": {
+        "damage": "1x13, 69",
+        "guard": "Ground Throw",
+        "startup": "6",
+        "active": "2",
+        "recovery": "38",
+        "on_hit": "HKD +7",
+        "on_block": null,
+        "invuln": null
+      },
+      "notes": "Command grab; fully refills the Eddie gauge on hit"
+    },
+    {
+      "name": "Drunkard Shade",
+      "category": "special",
+      "input": "214S",
+      "nickname": "Attack / Projectile Reflection / Eddie launcher",
+      "frame_data": {
+        "damage": "31",
+        "guard": "All",
+        "startup": "9",
+        "active": "10",
+        "recovery": "12",
+        "on_block": "-8",
+        "on_hit": "-5",
+        "invuln": "3-18F Projectile Reflect / Nullify"
+      },
+      "notes": "Eddie Dash version: startup 1, active 18, recovery 12, invuln 1-15 Full"
+    },
+    {
+      "name": "Float",
+      "category": "special",
+      "input": "214P",
+      "nickname": "You have likely never seen this move used in a real match",
+      "frame_data": {
+        "damage": null,
+        "guard": null,
+        "startup": "9",
+        "active": null,
+        "recovery": "14 + reach Zato",
+        "on_block": null,
+        "on_hit": null,
+        "invuln": "9- Full"
+      },
+      "notes": "Eddie floats around Zato; Negative Edge to launch Eddie at different angles"
+    },
+    {
+      "name": "Amorphous",
+      "category": "overdrive",
+      "input": "632146H",
+      "nickname": null,
+      "frame_data": {
+        "damage": "135",
+        "guard": "All",
+        "startup": "9+8",
+        "active": "9",
+        "recovery": "Total 23",
+        "on_block": "+12",
+        "on_hit": "HKD +82",
+        "invuln": null
+      },
+      "notes": "Ground shadow projectile that activates under the opponent"
+    },
+    {
+      "name": "Sun Void",
+      "category": "overdrive",
+      "input": "632146S / j.632146S",
+      "nickname": null,
+      "frame_data": {
+        "damage": "24×3",
+        "guard": "All",
+        "startup": "11+14",
+        "active": "See notes",
+        "recovery": "Total 65",
+        "on_block": "-2",
+        "on_hit": "HKD +61",
+        "invuln": null
+      },
+      "notes": "Air OK. j. version: recovery Until Landing+9, block -11 (IAS), hit HKD +47 (IAS)"
+    }
+  ]
+}

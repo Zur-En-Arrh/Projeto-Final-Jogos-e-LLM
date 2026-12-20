@@ -1,0 +1,481 @@
+{
+  "character": "Asuka R#",
+  "moves": [
+    {
+      "name": "5P",
+      "category": "normal",
+      "input": "5P",
+      "nickname": null,
+      "frame_data": {
+        "damage": "21",
+        "guard": "All",
+        "startup": "6",
+        "active": "3",
+        "recovery": "9",
+        "on_block": "-2",
+        "on_hit": "+1",
+        "invuln": null
+      },
+      "notes": "Fast anti-air and occasional mash option"
+    },
+    {
+      "name": "5K",
+      "category": "normal",
+      "input": "5K",
+      "nickname": null,
+      "frame_data": {
+        "damage": "25",
+        "guard": "All",
+        "startup": "7",
+        "active": "3",
+        "recovery": "12",
+        "on_block": "-3",
+        "on_hit": "±0",
+        "invuln": null
+      },
+      "notes": "Fast, non-commital poke; cancel options"
+    },
+    {
+      "name": "c.S",
+      "category": "normal",
+      "input": "c.S",
+      "nickname": null,
+      "frame_data": {
+        "damage": "39",
+        "guard": "All",
+        "startup": "7",
+        "active": "6",
+        "recovery": "10",
+        "on_block": "+1",
+        "on_hit": "+4",
+        "invuln": null
+      },
+      "notes": "Go-to close range pressure and punish tool; plus on block"
+    },
+    {
+      "name": "f.S",
+      "category": "normal",
+      "input": "f.S",
+      "nickname": null,
+      "frame_data": {
+        "damage": "33",
+        "guard": "All",
+        "startup": "11",
+        "active": "3",
+        "recovery": "17",
+        "on_block": "-6",
+        "on_hit": "-3",
+        "invuln": null
+      },
+      "notes": "Quick neutral poke, disjointed at the tip"
+    },
+    {
+      "name": "5H",
+      "category": "normal",
+      "input": "5H",
+      "nickname": null,
+      "frame_data": {
+        "damage": "49",
+        "guard": "All",
+        "startup": "15",
+        "active": "3",
+        "recovery": "29",
+        "on_block": "-13",
+        "on_hit": "KD +21",
+        "invuln": null
+      },
+      "notes": null
+    },
+    {
+      "name": "5D",
+      "category": "normal",
+      "input": "5D",
+      "nickname": null,
+      "frame_data": {
+        "damage": "40 / 50",
+        "guard": "High",
+        "startup": "20 / 28",
+        "active": "3",
+        "recovery": "26",
+        "on_block": "-15 / -10",
+        "on_hit": "±0 / KD +36",
+        "invuln": null
+      },
+      "notes": "Dust Attack / Charged Dust Attack; values given as normal / charged"
+    },
+    {
+      "name": "2P",
+      "category": "normal",
+      "input": "2P",
+      "nickname": null,
+      "frame_data": {
+        "damage": "18",
+        "guard": "All",
+        "startup": "5",
+        "active": "2",
+        "recovery": "10",
+        "on_block": "-2",
+        "on_hit": "+1",
+        "invuln": null
+      },
+      "notes": null
+    },
+    {
+      "name": "2K",
+      "category": "normal",
+      "input": "2K",
+      "nickname": null,
+      "frame_data": {
+        "damage": "22",
+        "guard": "Low",
+        "startup": "6",
+        "active": "3",
+        "recovery": "12",
+        "on_block": "-3",
+        "on_hit": "±0",
+        "invuln": null
+      },
+      "notes": null
+    },
+    {
+      "name": "2S",
+      "category": "normal",
+      "input": "2S",
+      "nickname": null,
+      "notes": "Low poke with decent range and disjoint; juggles airborne opponents",
+      "frame_data": {
+        "startup": "12",
+        "active": "3",
+        "recovery": "18",
+        "on_block": "-7",
+        "on_hit": "-4",
+        "damage": "31",
+        "guard": "Low",
+        "invuln": null
+      }
+    },
+    {
+      "name": "2H",
+      "category": "normal",
+      "input": "2H",
+      "nickname": null,
+      "notes": "Main launcher in combos",
+      "frame_data": {
+        "startup": "14",
+        "active": "2,2, 2",
+        "recovery": "18",
+        "on_block": "-3",
+        "on_hit": "KD +43",
+        "damage": "13×3",
+        "guard": "All",
+        "invuln": null
+      }
+    },
+    {
+      "name": "2D",
+      "category": "normal",
+      "input": "2D",
+      "nickname": "Your most powerful ally",
+      "notes": "Grounded projectile sweep; Asuka is in Counter Hit state during recovery",
+      "frame_data": {
+        "startup": "12",
+        "active": "9",
+        "recovery": "20",
+        "on_block": "-9",
+        "on_hit": "HKD +47~+55",
+        "damage": "31",
+        "guard": "Low",
+        "invuln": null
+      }
+    },
+    {
+      "name": "6P",
+      "category": "normal",
+      "input": "6P",
+      "nickname": null,
+      "notes": "Primary anti air; combos into most Spells on air hit",
+      "frame_data": {
+        "startup": "11",
+        "active": "6",
+        "recovery": "20",
+        "on_block": "-12",
+        "on_hit": "KD +23",
+        "damage": "29",
+        "guard": "All",
+        "invuln": "1-3 Below Crouch 4-16 Low Profile"
+      }
+    },
+    {
+      "name": "6K",
+      "category": "normal",
+      "input": "6K",
+      "nickname": "Anti-fuzzy jump tool",
+      "frame_data": {
+        "damage": "19×2",
+        "guard": "Low",
+        "startup": "14",
+        "active": "2, 2",
+        "recovery": "16",
+        "on_block": "-4",
+        "on_hit": "KD +34",
+        "invuln": null
+      },
+      "notes": null
+    },
+    {
+      "name": "6H",
+      "category": "normal",
+      "input": "6H",
+      "nickname": "Not an overhead",
+      "frame_data": {
+        "damage": "57",
+        "guard": "All",
+        "startup": "21",
+        "active": "7",
+        "recovery": "25",
+        "on_block": "-13",
+        "on_hit": "HKD +47~+49",
+        "invuln": null
+      },
+      "notes": null
+    },
+    {
+      "name": "j.P",
+      "category": "normal",
+      "input": "j.P",
+      "nickname": null,
+      "frame_data": {
+        "damage": "17",
+        "guard": "High",
+        "startup": "6",
+        "active": "3",
+        "recovery": "13",
+        "on_block": null,
+        "on_hit": null,
+        "invuln": null
+      },
+      "notes": null
+    },
+    {
+      "name": "j.K",
+      "category": "normal",
+      "input": "j.K",
+      "nickname": null,
+      "frame_data": {
+        "damage": "21",
+        "guard": "High",
+        "startup": "7",
+        "active": "4",
+        "recovery": "15",
+        "on_block": "-3 (IAD)",
+        "on_hit": "+0 (IAD)",
+        "invuln": null
+      },
+      "notes": null
+    },
+    {
+      "name": "j.S",
+      "category": "normal",
+      "input": "j.S",
+      "nickname": null,
+      "frame_data": {
+        "startup": "9",
+        "active": "5",
+        "recovery": "18",
+        "on_block": "+1 (IAD)",
+        "on_hit": "+4 (IAD)",
+        "damage": "27",
+        "guard": "High",
+        "invuln": null
+      },
+      "notes": null
+    },
+    {
+      "name": "j.H",
+      "category": "normal",
+      "input": "j.H",
+      "nickname": null,
+      "frame_data": {
+        "startup": "11",
+        "active": "4",
+        "recovery": "32",
+        "on_block": "+4 (IAD)",
+        "on_hit": "+7 (IAD)",
+        "damage": "37",
+        "guard": "High",
+        "invuln": null
+      },
+      "notes": null
+    },
+    {
+      "name": "j.D",
+      "category": "normal",
+      "input": "j.D",
+      "nickname": null,
+      "frame_data": {
+        "startup": "14",
+        "active": "3",
+        "recovery": "25",
+        "on_block": "+7 (IAD)",
+        "on_hit": "+10 (IAD)",
+        "damage": "39",
+        "guard": "High",
+        "invuln": null
+      },
+      "notes": null
+    },
+    {
+      "name": "Ground Throw",
+      "category": "universal",
+      "input": "6D / 4D",
+      "nickname": null,
+      "frame_data": {
+        "startup": "2",
+        "active": "3",
+        "recovery": "38",
+        "on_block": null,
+        "on_hit": "HKD +57",
+        "damage": "70",
+        "guard": "Ground Throw: 90",
+        "invuln": null
+      },
+      "notes": null
+    },
+    {
+      "name": "Air Throw",
+      "category": "universal",
+      "input": "j.6D / j.4D",
+      "nickname": null,
+      "notes": "Forced 50% proration; R.I.S.C. loss 2500; wall damage 1000",
+      "frame_data": {
+        "damage": "70",
+        "guard": "Air Throw: 200",
+        "startup": "2",
+        "active": "3",
+        "recovery": "38 or Until Landing+10",
+        "on_hit": "HKD +52 (IAD)",
+        "on_block": null,
+        "invuln": null
+      }
+    },
+    {
+      "name": "Chant",
+      "category": "special",
+      "input": "236P / K / S / H",
+      "nickname": "Spell used determines the animation and frame data",
+      "notes": "Air OK; also 6P/K/S/H after Chant or Bookmark (Air OK)",
+      "frame_data": {
+        "damage": "30",
+        "guard": null,
+        "startup": "16",
+        "active": "4",
+        "recovery": "20",
+        "on_hit": "KD +20",
+        "on_block": "-6",
+        "invuln": null
+      }
+    },
+    {
+      "name": "Chant (Synthesize)",
+      "category": "special",
+      "input": "22P / K",
+      "nickname": "Setups on a literal stick",
+      "notes": "Also 2P / K after Chant or Bookmark",
+      "frame_data": {
+        "damage": null,
+        "guard": null,
+        "startup": "19",
+        "active": null,
+        "recovery": "Total 45",
+        "on_hit": null,
+        "on_block": null,
+        "invuln": null
+      }
+    },
+    {
+      "name": "Bookmark",
+      "category": "special",
+      "input": "214P / K / S / H",
+      "nickname": "Bookmarking",
+      "notes": "Air OK; also 4P/K/S/H after Chant or Bookmark (Air OK). Draw and Discard have same data",
+      "frame_data": {
+        "damage": null,
+        "guard": null,
+        "startup": "7",
+        "active": null,
+        "recovery": "Total 28",
+        "on_hit": null,
+        "on_block": null,
+        "invuln": null
+      }
+    },
+    {
+      "name": "Recover Mana",
+      "category": "special",
+      "input": "22S / 2S",
+      "notes": "Hold OK; 2S version after Chant or Bookmark",
+      "nickname": null,
+      "frame_data": {
+        "startup": "13",
+        "active": "7",
+        "recovery": "Total 25 (No Hold)",
+        "damage": null,
+        "guard": null,
+        "invuln": null,
+        "on_block": null,
+        "on_hit": null
+      }
+    },
+    {
+      "name": "Change Test Case",
+      "category": "special",
+      "input": "22H~P/K/S / 2H~P/K/S",
+      "notes": "Air OK; 2H version after Chant or Bookmark",
+      "nickname": null,
+      "frame_data": {
+        "startup": "2",
+        "active": null,
+        "recovery": "Total 28",
+        "damage": null,
+        "guard": null,
+        "invuln": null,
+        "on_block": null,
+        "on_hit": null
+      }
+    },
+    {
+      "name": "High Compression Submicron Particle Sphere",
+      "category": "overdrive",
+      "input": "632146P / K",
+      "notes": null,
+      "nickname": null,
+      "frame_data": {
+        "startup": "6+1",
+        "active": "Until Hit",
+        "recovery": "Total 32",
+        "damage": "22×5",
+        "guard": "All [Guard Crush]",
+        "invuln": null,
+        "on_block": "+6 [+17]",
+        "on_hit": "HKD +53 (point-blank)"
+      }
+    },
+    {
+      "name": "Bookmark (Full Order)",
+      "category": "overdrive",
+      "input": "632146S",
+      "notes": null,
+      "nickname": "Draw your win condition for 50 meter",
+      "frame_data": {
+        "startup": "16",
+        "active": null,
+        "recovery": "Total 17",
+        "damage": null,
+        "guard": null,
+        "invuln": null,
+        "on_block": null,
+        "on_hit": null
+      }
+    }
+  ]
+}

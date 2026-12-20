@@ -1,0 +1,50 @@
+# Local environment and secrets
+.env
+.env.*
+!.env.example
+.venv/
+venv/
+Scripts/
+Lib/
+Include/
+pyvenv.cfg
+
+# Python and test caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage*
+
+# Build and generated output
+build/
+dist/
+runs/
+outputs/
+results/
+_backup_antes_da_vida/
+*.egg-info/
+
+# Captures and generated telemetry
+audio_capture/
+audio_refs/
+audio_rounds/
+*.wav
+*.flac
+*.mp3
+*.ogg
+*.mp4
+*.avi
+*.mkv
+*.mov
+*.zip
+*.pdf
+*.exe
+*.dll
+*.pyd
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.onnx

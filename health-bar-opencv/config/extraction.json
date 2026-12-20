@@ -1,0 +1,23 @@
+{
+    "videos_dir": "videos",
+    "output_dir": "data/samples_v3",
+    "metadata_path": "data/samples_v3.csv",
+
+    "samples_per_video": 60,
+    "seed": 42,
+
+    "skip_start_seconds": 5,
+    "skip_end_seconds": 2,
+
+    "flip_p1": false,
+    "flip_p2": true,
+
+    "save_full_frames": false,
+
+    "extensions": [
+        ".mp4",
+        ".mkv",
+        ".avi",
+        ".mov"
+    ]
+}

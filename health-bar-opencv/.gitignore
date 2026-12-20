@@ -1,0 +1,43 @@
+# Local environment
+.venv/
+venv/
+
+# Python and test caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage*
+
+# Generated training and runtime output
+build/
+dist/
+runs/
+output/
+
+# Local media/datasets
+data/
+videos/
+*.mp4
+*.avi
+*.mkv
+*.mov
+*.wmv
+*.wav
+*.zip
+*.tar
+*.tar.gz
+
+# ML artifacts
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.onnx
+*.h5
+*.keras
+*.pkl
+*.pickle
+*.npy
+*.npz

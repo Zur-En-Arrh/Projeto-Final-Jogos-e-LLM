@@ -1,0 +1,13 @@
+PySide6>=6.6
+pygame>=2.5
+numpy>=1.26
+scipy>=1.11
+pocketsphinx>=5.0
+PyAudioWPatch>=0.2.12; sys_platform == "win32"
+# --- health bar telemetry (P1/P2 bars) ---
+# torch comes in as a dependency of ultralytics. If a CUDA build of PyTorch is already installed, pip keeps it.
+# For GPU on a fresh machine, install the CUDA build of PyTorch FIRST: https://pytorch.org/get-started/locally/
+ultralytics>=8.3
+opencv-python>=4.8
+mss>=9.0
+av>=11.0

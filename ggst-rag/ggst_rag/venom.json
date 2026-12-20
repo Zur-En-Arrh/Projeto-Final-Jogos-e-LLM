@@ -1,0 +1,532 @@
+{
+  "character": "Venom",
+  "moves": [
+    {
+      "name": "5P",
+      "category": "normal",
+      "input": "5P",
+      "nickname": "I-No swatting button",
+      "frame_data": {
+        "damage": "24",
+        "guard": "All",
+        "startup": "5",
+        "active": "4",
+        "recovery": "8",
+        "on_block": "-2",
+        "on_hit": "+1",
+        "invuln": null
+      },
+      "notes": null
+    },
+    {
+      "name": "5K",
+      "category": "normal",
+      "input": "5K",
+      "nickname": "Active for as long as the average billiards game",
+      "frame_data": {
+        "damage": "29",
+        "guard": "All",
+        "startup": "7",
+        "active": "8",
+        "recovery": "6",
+        "on_block": "-2",
+        "on_hit": "+1",
+        "invuln": null
+      },
+      "notes": null
+    },
+    {
+      "name": "c.S",
+      "category": "normal",
+      "input": "c.S",
+      "nickname": null,
+      "frame_data": {
+        "damage": "22,22",
+        "guard": "All",
+        "startup": "7",
+        "active": "3,3",
+        "recovery": "13",
+        "on_block": "+1",
+        "on_hit": "+4",
+        "invuln": null
+      },
+      "notes": null
+    },
+    {
+      "name": "f.S",
+      "category": "normal",
+      "input": "f.S",
+      "nickname": "Often will rest on this normal",
+      "frame_data": {
+        "damage": "34",
+        "guard": "All",
+        "startup": "11",
+        "active": "4",
+        "recovery": "18",
+        "on_block": "-8",
+        "on_hit": "-5",
+        "invuln": null
+      },
+      "notes": null
+    },
+    {
+      "name": "5H",
+      "category": "normal",
+      "input": "5H",
+      "nickname": null,
+      "frame_data": {
+        "damage": "47",
+        "guard": "All",
+        "startup": "13",
+        "active": "6",
+        "recovery": "20",
+        "on_block": "-7",
+        "on_hit": "-4",
+        "invuln": null
+      },
+      "notes": null
+    },
+    {
+      "name": "5D",
+      "category": "normal",
+      "input": "5D",
+      "nickname": null,
+      "frame_data": {
+        "damage": "45",
+        "guard": "High",
+        "startup": "20",
+        "active": "3",
+        "recovery": "26",
+        "on_block": "-15",
+        "on_hit": "±0",
+        "invuln": null
+      },
+      "notes": "Dust Attack shown. Charged: dmg 56, startup 28, active 3, rec 26, block -10, hit KD +36"
+    },
+    {
+      "name": "2P",
+      "category": "normal",
+      "input": "2P",
+      "nickname": "Unreasonably long abare",
+      "frame_data": {
+        "damage": "22",
+        "guard": "All",
+        "startup": "5",
+        "active": "4",
+        "recovery": "8",
+        "on_block": "-2",
+        "on_hit": "+1",
+        "invuln": null
+      },
+      "notes": null
+    },
+    {
+      "name": "2K",
+      "category": "normal",
+      "input": "2K",
+      "nickname": null,
+      "frame_data": {
+        "damage": "25",
+        "guard": "Low",
+        "startup": "6",
+        "active": "4",
+        "recovery": "10",
+        "on_block": "-2",
+        "on_hit": "+1",
+        "invuln": null
+      },
+      "notes": null
+    },
+    {
+      "name": "2S",
+      "category": "normal",
+      "input": "2S",
+      "nickname": null,
+      "frame_data": {
+        "damage": "32",
+        "guard": "All",
+        "startup": "12",
+        "active": "6",
+        "recovery": "16",
+        "on_block": "-8",
+        "on_hit": "-5",
+        "invuln": null
+      },
+      "notes": null
+    },
+    {
+      "name": "2H",
+      "category": "normal",
+      "input": "2H",
+      "nickname": null,
+      "frame_data": {
+        "damage": "21,25",
+        "guard": "Low, All",
+        "startup": "15",
+        "active": "8",
+        "recovery": "36",
+        "on_block": "-23",
+        "on_hit": "+24 KD",
+        "invuln": null
+      },
+      "notes": "Combo filler; very punishable on block, must be cancelled"
+    },
+    {
+      "name": "2D",
+      "category": "normal",
+      "input": "2D",
+      "nickname": null,
+      "frame_data": {
+        "damage": "16,22",
+        "guard": "Low",
+        "startup": "11",
+        "active": "3, 6",
+        "recovery": "15",
+        "on_block": "-7",
+        "on_hit": "+52 HKD",
+        "invuln": "7-28 Low Profile"
+      },
+      "notes": "Two hits; cancels from 2K; grants hard knockdown"
+    },
+    {
+      "name": "6P",
+      "category": "normal",
+      "input": "6P",
+      "nickname": null,
+      "frame_data": {
+        "damage": "30",
+        "guard": "All",
+        "startup": "9",
+        "active": "6",
+        "recovery": "21",
+        "on_block": "-13",
+        "on_hit": "+20 KD",
+        "invuln": "1-3 Below Crouch 4-14 Low Profile"
+      },
+      "notes": "Universal anti-air with a great hitbox"
+    },
+    {
+      "name": "6K",
+      "category": "normal",
+      "input": "6K",
+      "nickname": "Get the Carcass Raid ready!",
+      "frame_data": {
+        "damage": "36",
+        "guard": "All",
+        "startup": "15",
+        "active": "4",
+        "recovery": "13",
+        "on_block": "-3 [+5]",
+        "on_hit": "0 [+8]",
+        "invuln": null
+      },
+      "notes": "Vacuums on hit and block; can combo into H Carcass Raid."
+    },
+    {
+      "name": "6H",
+      "category": "normal",
+      "input": "6H",
+      "nickname": "A good time to set up new balls",
+      "frame_data": {
+        "damage": "60",
+        "guard": "All",
+        "startup": "18",
+        "active": "6",
+        "recovery": "31",
+        "on_block": "-18",
+        "on_hit": "+54 HKD",
+        "invuln": null
+      },
+      "notes": "Highest damage normal; ideal combo ender for hard knockdown."
+    },
+    {
+      "name": "j.P",
+      "category": "normal",
+      "input": "j.P",
+      "nickname": null,
+      "frame_data": {
+        "damage": "18",
+        "guard": "High",
+        "startup": "5",
+        "active": "4",
+        "recovery": "8",
+        "on_block": null,
+        "on_hit": null,
+        "invuln": null
+      },
+      "notes": "Good air-to-air; fast with long range."
+    },
+    {
+      "name": "j.K",
+      "category": "normal",
+      "input": "j.K",
+      "nickname": null,
+      "frame_data": {
+        "damage": "25",
+        "guard": "High",
+        "startup": "7",
+        "active": "4",
+        "recovery": "10",
+        "on_block": null,
+        "on_hit": null,
+        "invuln": null
+      },
+      "notes": "Huge hitbox, upward angle; excellent rising anti-air."
+    },
+    {
+      "name": "j.S",
+      "category": "normal",
+      "input": "j.S",
+      "nickname": null,
+      "notes": null,
+      "frame_data": {
+        "startup": "9",
+        "active": "6",
+        "recovery": "15",
+        "on_block": "+0 (IAD)",
+        "on_hit": "+3 (IAD)",
+        "damage": "32",
+        "guard": "High",
+        "invuln": null
+      }
+    },
+    {
+      "name": "j.H",
+      "category": "normal",
+      "input": "j.H",
+      "nickname": null,
+      "notes": null,
+      "frame_data": {
+        "startup": "11",
+        "active": "4",
+        "recovery": "19",
+        "on_block": "+2 (IAD)",
+        "on_hit": "+5 (IAD)",
+        "damage": "46",
+        "guard": "High",
+        "invuln": null
+      }
+    },
+    {
+      "name": "j.D",
+      "category": "normal",
+      "input": "j.D",
+      "nickname": "Valuable mixup tool. If only it could do a cool flip...",
+      "notes": "Special cancelable divekick; each hit must be blocked high",
+      "frame_data": {
+        "startup": "19",
+        "active": "Until Landing",
+        "recovery": "Until Landing+15",
+        "on_block": "-3 (IAS)",
+        "on_hit": "KD +36 (IAS)",
+        "damage": "4xN,30",
+        "guard": "High",
+        "invuln": null
+      }
+    },
+    {
+      "name": "Ground Throw",
+      "category": "universal",
+      "input": "6D or 4D",
+      "nickname": "He's still got it",
+      "notes": null,
+      "frame_data": {
+        "startup": "2",
+        "active": "3",
+        "recovery": "38",
+        "on_block": null,
+        "on_hit": "HKD +59",
+        "damage": "8x1,72",
+        "guard": "Ground Throw",
+        "invuln": null
+      }
+    },
+    {
+      "name": "Air Throw",
+      "category": "universal",
+      "input": "j.6D / j.4D",
+      "nickname": null,
+      "frame_data": {
+        "damage": "80",
+        "guard": "Air Throw",
+        "startup": "2",
+        "active": "3",
+        "recovery": "38 or Until Landing+10",
+        "on_hit": "HKD +50 (IAD)",
+        "on_block": null,
+        "invuln": null
+      },
+      "notes": null
+    },
+    {
+      "name": "Ball Set",
+      "category": "special",
+      "input": "214P / K / S / H",
+      "nickname": "All games need a good break shot!",
+      "frame_data": {
+        "damage": null,
+        "guard": null,
+        "startup": "15",
+        "active": null,
+        "recovery": "Total 30",
+        "on_hit": null,
+        "on_block": null,
+        "invuln": null
+      },
+      "notes": null
+    },
+    {
+      "name": "Ball Set (Multiple)",
+      "category": "special",
+      "input": "41236K",
+      "nickname": "So many balls, so little time",
+      "frame_data": {
+        "damage": null,
+        "guard": null,
+        "startup": "39",
+        "active": null,
+        "recovery": "Total 54",
+        "on_hit": null,
+        "on_block": null,
+        "invuln": null
+      },
+      "notes": null
+    },
+    {
+      "name": "Ball Hit",
+      "category": "special",
+      "input": "Ball Hit",
+      "nickname": "Try not to scratch",
+      "frame_data": {
+        "damage": "40",
+        "guard": "All",
+        "startup": null,
+        "active": "60",
+        "recovery": null,
+        "on_hit": null,
+        "on_block": null,
+        "invuln": null
+      },
+      "notes": null
+    },
+    {
+      "name": "QV",
+      "category": "special",
+      "input": "623P / K / S / H",
+      "nickname": "Pronounced Cue Five",
+      "notes": "Hold OK. Frame data in order: 623X / 623{X} / 623[X]",
+      "frame_data": {
+        "damage": "30 / 40 / 50",
+        "guard": "All",
+        "startup": "16 / 28 / 37",
+        "active": "3",
+        "recovery": "24",
+        "on_block": "-7 / 0 / +3",
+        "on_hit": "+38 KD / +75 HKD / +91 HKD",
+        "invuln": null
+      }
+    },
+    {
+      "name": "Stinger Aim",
+      "category": "special",
+      "input": "[4]6S / H",
+      "nickname": "Lightning fast, best used fullscreen",
+      "notes": "Hold OK. Frame data in order: S / H",
+      "frame_data": {
+        "damage": "25, 40 [40, 40]",
+        "guard": "All",
+        "startup": "14 [39] / 12 [36]",
+        "active": "2 (1) 60",
+        "recovery": "Total 47 / Total 55",
+        "on_block": "-10 {-19} / -21 {-30}",
+        "on_hit": "KD +24 {KD +20} / KD +13 {KD +9}",
+        "invuln": null
+      }
+    },
+    {
+      "name": "Carcass Raid",
+      "category": "special",
+      "input": "[2]8S / H",
+      "nickname": null,
+      "notes": "Hold OK. Frame data in order: S / H",
+      "frame_data": {
+        "damage": "30, 40 [30, 40]",
+        "guard": "All",
+        "startup": "15 [39] / 12 [39]",
+        "active": "2 (1) 60",
+        "recovery": "Total 35 / Total 28",
+        "on_block": "+5 / +9",
+        "on_hit": "KD +37 / KD +41",
+        "invuln": null
+      }
+    },
+    {
+      "name": "Carcass Raid (mid-air)",
+      "category": "special",
+      "input": "j.236S / H",
+      "nickname": null,
+      "notes": "Hold OK. Frame data in order: S / H",
+      "frame_data": {
+        "damage": "30, 30 [30, 30]",
+        "guard": "All",
+        "startup": "16 [40] / 14 [41]",
+        "active": "2 (1) 60",
+        "recovery": "Until Landing + 6 (Landing + 16)",
+        "on_block": "-10 (IAS) / -9 (IAS)",
+        "on_hit": "KD +23 [KD +31] (IAS) / KD +24 [KD +31] (IAS)",
+        "invuln": null
+      }
+    },
+    {
+      "name": "Tryambaka",
+      "category": "special",
+      "input": "632146K",
+      "nickname": "The One Who Has Three Eyes",
+      "frame_data": {
+        "damage": "0,5",
+        "guard": "Ground Throw",
+        "startup": "9",
+        "active": "3",
+        "recovery": "45",
+        "on_hit": "KD +117 (Without hits)",
+        "on_block": null,
+        "invuln": null
+      },
+      "notes": "Command grab that turns the opponent into a pool ball"
+    },
+    {
+      "name": "Dark Angel",
+      "category": "overdrive",
+      "input": "632146S",
+      "nickname": "Did you need more plus frames?",
+      "frame_data": {
+        "damage": "2×10,20,10,40",
+        "guard": "All",
+        "startup": "11+13",
+        "active": null,
+        "recovery": "Total 46",
+        "on_block": "+77",
+        "on_hit": "HKD +181",
+        "invuln": null
+      },
+      "notes": "Huge dark ball; Robo-Ky follow-up missile on hit"
+    },
+    {
+      "name": "Navaratna Runout",
+      "category": "overdrive",
+      "input": "632146H",
+      "nickname": "Nine Gems",
+      "frame_data": {
+        "damage": "1×11,100+",
+        "guard": "All",
+        "startup": "9+5",
+        "active": "65",
+        "recovery": "34",
+        "on_block": "-10",
+        "on_hit": "HKD +50",
+        "invuln": null
+      },
+      "notes": "Multi-hit pocket ending in explosion; sucks in balls on screen"
+    }
+  ]
+}

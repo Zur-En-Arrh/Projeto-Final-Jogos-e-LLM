@@ -1,0 +1,549 @@
+{
+  "character": "Jack-O'",
+  "moves": [
+    {
+      "name": "5P",
+      "category": "normal",
+      "input": "5P",
+      "nickname": null,
+      "frame_data": {
+        "damage": "23",
+        "guard": "All",
+        "startup": "5",
+        "active": "4",
+        "recovery": "8",
+        "on_block": "-2",
+        "on_hit": "+1",
+        "invuln": null
+      },
+      "notes": null
+    },
+    {
+      "name": "5K",
+      "category": "normal",
+      "input": "5K",
+      "nickname": "The Swiss Army Knife of kicks",
+      "frame_data": {
+        "damage": "27",
+        "guard": "All",
+        "startup": "7",
+        "active": "6",
+        "recovery": "10",
+        "on_block": "-4",
+        "on_hit": "-1",
+        "invuln": null
+      },
+      "notes": null
+    },
+    {
+      "name": "c.S",
+      "category": "normal",
+      "input": "c.S",
+      "nickname": null,
+      "frame_data": {
+        "damage": "39",
+        "guard": "All",
+        "startup": "7",
+        "active": "6",
+        "recovery": "10",
+        "on_block": "+1",
+        "on_hit": "+4",
+        "invuln": null
+      },
+      "notes": null
+    },
+    {
+      "name": "f.S",
+      "category": "normal",
+      "input": "f.S",
+      "nickname": null,
+      "frame_data": {
+        "damage": "32",
+        "guard": "All",
+        "startup": "11",
+        "active": "6",
+        "recovery": "17",
+        "on_block": "-9",
+        "on_hit": "-6",
+        "invuln": null
+      },
+      "notes": null
+    },
+    {
+      "name": "5H",
+      "category": "normal",
+      "input": "5H",
+      "nickname": null,
+      "frame_data": {
+        "damage": "24×2",
+        "guard": "All",
+        "startup": "10",
+        "active": "3(3)2",
+        "recovery": "23",
+        "on_block": "-6",
+        "on_hit": "KD +28",
+        "invuln": null
+      },
+      "notes": null
+    },
+    {
+      "name": "5D",
+      "category": "normal",
+      "input": "5D",
+      "nickname": null,
+      "frame_data": {
+        "damage": "45 / 56",
+        "guard": "High",
+        "startup": "20 / 28",
+        "active": "3",
+        "recovery": "26",
+        "on_block": "-15 / -10",
+        "on_hit": "0 / KD +36",
+        "invuln": null
+      },
+      "notes": "Values: Dust Attack / Charged Dust Attack (hold)"
+    },
+    {
+      "name": "2P",
+      "category": "normal",
+      "input": "2P",
+      "nickname": null,
+      "frame_data": {
+        "damage": "21",
+        "guard": "All",
+        "startup": "5",
+        "active": "4",
+        "recovery": "9",
+        "on_block": "-3",
+        "on_hit": "0",
+        "invuln": null
+      },
+      "notes": null
+    },
+    {
+      "name": "2K",
+      "category": "normal",
+      "input": "2K",
+      "nickname": "The queen of 2Ks",
+      "frame_data": {
+        "damage": "24",
+        "guard": "Low",
+        "startup": "6",
+        "active": "3",
+        "recovery": "12",
+        "on_block": "-3",
+        "on_hit": "+0",
+        "invuln": "Low Profile 6-20"
+      },
+      "notes": null
+    },
+    {
+      "name": "2S",
+      "category": "normal",
+      "input": "2S",
+      "nickname": null,
+      "frame_data": {
+        "startup": "9",
+        "active": "7",
+        "recovery": "22",
+        "on_block": "-15",
+        "on_hit": "-12",
+        "damage": "31",
+        "guard": "All",
+        "invuln": null
+      },
+      "notes": null
+    },
+    {
+      "name": "2H",
+      "category": "normal",
+      "input": "2H",
+      "nickname": null,
+      "frame_data": {
+        "startup": "15",
+        "active": "6",
+        "recovery": "18",
+        "on_block": "-5",
+        "on_hit": "KD +37",
+        "damage": "55",
+        "guard": "All",
+        "invuln": null
+      },
+      "notes": null
+    },
+    {
+      "name": "2D",
+      "category": "normal",
+      "input": "2D",
+      "nickname": "This is riskier than you or your opponent will think it is.",
+      "frame_data": {
+        "startup": "10",
+        "active": "15",
+        "recovery": "18",
+        "on_block": "-19~-5",
+        "on_hit": "HKD +41~+55",
+        "damage": "29",
+        "guard": "Low",
+        "invuln": "Below Crouch 10-33"
+      },
+      "notes": null
+    },
+    {
+      "name": "6P",
+      "category": "normal",
+      "input": "6P",
+      "nickname": "Smile through the pain",
+      "frame_data": {
+        "startup": "10",
+        "active": "6",
+        "recovery": "22",
+        "on_block": "-14",
+        "on_hit": "KD +19",
+        "damage": "28",
+        "guard": "All",
+        "invuln": "1-3 Below Crouch 4-12 Low Profile"
+      },
+      "notes": null
+    },
+    {
+      "name": "6H",
+      "category": "normal",
+      "input": "6H",
+      "nickname": "Get used to cancelling off this hit",
+      "frame_data": {
+        "damage": "20, 40",
+        "guard": "All",
+        "startup": "8,19",
+        "active": "2(9)11",
+        "recovery": "14",
+        "on_block": "-6",
+        "on_hit": "HKD +53, -3",
+        "invuln": null
+      },
+      "notes": "Two hits; launches servants; anti-air with hard knockdown on second hit"
+    },
+    {
+      "name": "j.P",
+      "category": "normal",
+      "input": "j.P",
+      "nickname": null,
+      "frame_data": {
+        "damage": "19",
+        "guard": "High",
+        "startup": "6",
+        "active": "4",
+        "recovery": "6",
+        "on_block": "+4~+6 (IAD j.PPP)",
+        "on_hit": "+7~+9 (IAD j.PPP)",
+        "invuln": null
+      },
+      "notes": "Fastest air attack; can self-gatling"
+    },
+    {
+      "name": "j.K",
+      "category": "normal",
+      "input": "j.K",
+      "nickname": null,
+      "frame_data": {
+        "damage": "23",
+        "guard": "High",
+        "startup": "7",
+        "active": "6",
+        "recovery": "12",
+        "on_block": null,
+        "on_hit": null,
+        "invuln": null
+      },
+      "notes": "Fast rising air-to-air with long reach"
+    },
+    {
+      "name": "j.S",
+      "category": "normal",
+      "input": "j.S",
+      "nickname": "Heads up, safe jump",
+      "frame_data": {
+        "damage": "28",
+        "guard": "High",
+        "startup": "11",
+        "active": "5",
+        "recovery": "21",
+        "on_block": "+3 (IAD)",
+        "on_hit": "+6 (IAD)",
+        "invuln": null
+      },
+      "notes": "Deeper-hitting sister to j.H; strong jump-in"
+    },
+    {
+      "name": "j.H",
+      "category": "normal",
+      "input": "j.H",
+      "nickname": null,
+      "frame_data": {
+        "damage": "20, 15",
+        "guard": "High",
+        "startup": "11",
+        "active": "3,3",
+        "recovery": "32",
+        "on_block": "+5 (IAD)",
+        "on_hit": "+8 (IAD)",
+        "invuln": null
+      },
+      "notes": null
+    },
+    {
+      "name": "j.D",
+      "category": "normal",
+      "input": "j.D",
+      "nickname": "Ever wondered how cancelling a projectile would work?",
+      "frame_data": {
+        "damage": "30",
+        "guard": "All",
+        "startup": "21",
+        "active": null,
+        "recovery": "Total 44",
+        "on_block": "-8 (IAS)",
+        "on_hit": "-5 (IAS)",
+        "invuln": null
+      },
+      "notes": null
+    },
+    {
+      "name": "Ground Throw",
+      "category": "universal",
+      "input": "6D | 4D",
+      "nickname": null,
+      "frame_data": {
+        "damage": "80",
+        "guard": "Ground Throw",
+        "startup": "2",
+        "active": "3",
+        "recovery": "38",
+        "on_block": null,
+        "on_hit": "HKD +60",
+        "invuln": null
+      },
+      "notes": null
+    },
+    {
+      "name": "Air Throw",
+      "category": "universal",
+      "input": "j.6D | j.4D",
+      "nickname": null,
+      "frame_data": {
+        "damage": "80",
+        "guard": "Air Throw",
+        "startup": "2",
+        "active": "3",
+        "recovery": "38 or Until Landing+10",
+        "on_block": null,
+        "on_hit": "HKD +48 (IAD)",
+        "invuln": null
+      },
+      "notes": null
+    },
+    {
+      "name": "Servant Shoot",
+      "category": "special",
+      "input": "236K",
+      "nickname": "Good for kicking more than just servants",
+      "notes": "Air OK",
+      "frame_data": {
+        "damage": "31",
+        "guard": "All",
+        "startup": "15",
+        "active": "4",
+        "recovery": "25",
+        "on_block": "-12",
+        "on_hit": "KD +22",
+        "invuln": null
+      }
+    },
+    {
+      "name": "Summon Servant",
+      "category": "special",
+      "input": "236P",
+      "nickname": "Yeah, we don't know where they come from either",
+      "notes": "Hold OK",
+      "frame_data": {
+        "damage": null,
+        "guard": null,
+        "startup": "10",
+        "active": null,
+        "recovery": "Total 25",
+        "on_block": null,
+        "on_hit": null,
+        "invuln": null
+      }
+    },
+    {
+      "name": "Pick Up Servant",
+      "category": "special",
+      "input": "2P",
+      "nickname": "Aw, how cute!",
+      "notes": "When near Servant",
+      "frame_data": {
+        "damage": null,
+        "guard": null,
+        "startup": null,
+        "active": null,
+        "recovery": "Total 14",
+        "on_block": null,
+        "on_hit": null,
+        "invuln": null
+      }
+    },
+    {
+      "name": "Throw Servant",
+      "category": "special",
+      "input": "6P / 6K / 6S / 6H / 6D",
+      "nickname": null,
+      "notes": "While holding Servant; Air OK",
+      "frame_data": {
+        "damage": "30",
+        "guard": "All",
+        "startup": "12",
+        "active": null,
+        "recovery": "Total 27",
+        "on_block": "+5",
+        "on_hit": "+8",
+        "invuln": null
+      }
+    },
+    {
+      "name": "Release Servant",
+      "category": "special",
+      "input": "5D / [D]",
+      "nickname": "The longest 11 frames of your life",
+      "notes": "Air OK; [D] while holding Servant",
+      "frame_data": {
+        "damage": null,
+        "guard": null,
+        "startup": null,
+        "active": null,
+        "recovery": "Total 11",
+        "on_hit": null,
+        "on_block": null,
+        "invuln": null
+      }
+    },
+    {
+      "name": "Recover Servant",
+      "category": "special",
+      "input": "214P / P",
+      "nickname": "Ironically, best used without servants.",
+      "notes": "Air OK; P while holding Servant",
+      "frame_data": {
+        "damage": null,
+        "guard": null,
+        "startup": "10",
+        "active": null,
+        "recovery": "Total 19",
+        "on_hit": null,
+        "on_block": null,
+        "invuln": null
+      }
+    },
+    {
+      "name": "Attack Command",
+      "category": "special",
+      "input": "214K / K",
+      "nickname": "Slash! This is the entire reason you want servants.",
+      "notes": "Air OK; K while holding Servant; on-hit/on-block values: normal / held",
+      "frame_data": {
+        "damage": "50",
+        "guard": "All",
+        "startup": "12",
+        "active": "6",
+        "recovery": "Total 23",
+        "on_hit": "KD +62 / KD +50",
+        "on_block": "+15 / +3",
+        "invuln": null
+      }
+    },
+    {
+      "name": "Defend Command",
+      "category": "special",
+      "input": "214S / S",
+      "nickname": "Shield! Cover yourself in neutral.",
+      "notes": "Air OK; S while holding Servant; recovery/on-hit/on-block values: normal / held",
+      "frame_data": {
+        "damage": "33",
+        "guard": null,
+        "startup": "4",
+        "active": "28",
+        "recovery": "Total 30 / Total 24",
+        "on_hit": "KD +48 / KD +54",
+        "on_block": "+25 / +31",
+        "invuln": null
+      }
+    },
+    {
+      "name": "Countdown",
+      "category": "special",
+      "input": "214H / H",
+      "nickname": "We're starting to remember she had this move",
+      "notes": "Air OK; also H while holding Servant (Air OK)",
+      "frame_data": {
+        "damage": "80",
+        "guard": "All",
+        "startup": "3+90+25",
+        "active": "19",
+        "recovery": "Total 24",
+        "on_hit": "HKD +205",
+        "on_block": null,
+        "invuln": null
+      }
+    },
+    {
+      "name": "Forever Elysion Driver",
+      "category": "overdrive",
+      "input": "632146P",
+      "nickname": "Deals more in emotional damage than actual damage.",
+      "notes": null,
+      "frame_data": {
+        "damage": "120",
+        "guard": "All",
+        "startup": "10+1",
+        "active": "2",
+        "recovery": "58",
+        "on_hit": "HKD +59",
+        "on_block": "-41",
+        "invuln": "1-12F Full, 1-55F Throw"
+      }
+    },
+    {
+      "name": "Cheer Servant On S",
+      "category": "overdrive",
+      "input": "236236S",
+      "nickname": "Neutral is for people without meter",
+      "notes": null,
+      "frame_data": {
+        "damage": null,
+        "guard": null,
+        "startup": "3",
+        "active": "360",
+        "recovery": "Total 15",
+        "on_hit": null,
+        "on_block": "See Notes",
+        "invuln": "Jack-O: None Servants: 4-14F Full"
+      }
+    },
+    {
+      "name": "Cheer Servant On H",
+      "category": "overdrive",
+      "input": "236236H",
+      "nickname": "Let the onslaught begin!",
+      "notes": null,
+      "frame_data": {
+        "damage": null,
+        "guard": null,
+        "startup": "3",
+        "active": "180",
+        "recovery": "Total 15",
+        "on_hit": null,
+        "on_block": "See Notes",
+        "invuln": "Jack-O: None Servants: 4-14F Full"
+      }
+    }
+  ]
+}

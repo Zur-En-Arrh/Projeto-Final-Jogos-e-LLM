@@ -1,0 +1,12 @@
+import torch
+print("PyTorch:",torch.__version__)
+print("Compiled CUDA:",torch.version.cuda)
+print("CUDA available:",torch.cuda.is_available())
+if not torch.cuda.is_available():raise SystemExit("CUDA unavailable: install the CUDA wheel and verify NVIDIA driver.")
+print("GPU:",torch.cuda.get_device_name(0))
+print("Capability:",torch.cuda.get_device_capability(0))
+print("Wheel architectures:",torch.cuda.get_arch_list())
+print("Total VRAM GiB:",round(torch.cuda.get_device_properties(0).total_memory/2**30,2))
+print("BF16:",torch.cuda.is_bf16_supported())
+x=torch.ones((32,32),device="cuda",dtype=torch.bfloat16 if torch.cuda.is_bf16_supported() else torch.float16)
+print("GPU math test:",(x@x).mean().item())

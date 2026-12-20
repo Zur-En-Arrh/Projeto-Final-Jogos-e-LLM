@@ -1,0 +1,464 @@
+{
+  "character": "Testament",
+  "moves": [
+    {
+      "name": "5P",
+      "category": "normal",
+      "input": "5P",
+      "nickname": null,
+      "frame_data": {
+        "damage": "24",
+        "guard": "All",
+        "startup": "6",
+        "active": "3",
+        "recovery": "9",
+        "on_block": "-2",
+        "on_hit": "+1",
+        "invuln": null
+      },
+      "notes": null
+    },
+    {
+      "name": "5K",
+      "category": "normal",
+      "input": "5K",
+      "nickname": "Abusable",
+      "frame_data": {
+        "damage": "28",
+        "guard": "All",
+        "startup": "7",
+        "active": "4",
+        "recovery": "11",
+        "on_block": "-3",
+        "on_hit": "0",
+        "invuln": null
+      },
+      "notes": null
+    },
+    {
+      "name": "c.S",
+      "category": "normal",
+      "input": "c.S",
+      "nickname": null,
+      "frame_data": {
+        "damage": "39",
+        "guard": "All",
+        "startup": "8",
+        "active": "6",
+        "recovery": "10",
+        "on_block": "+1",
+        "on_hit": "+13",
+        "invuln": null
+      },
+      "notes": null
+    },
+    {
+      "name": "f.S",
+      "category": "normal",
+      "input": "f.S",
+      "nickname": "This space is my space...",
+      "frame_data": {
+        "damage": "33",
+        "guard": "All",
+        "startup": "12",
+        "active": "3",
+        "recovery": "18",
+        "on_block": "-7",
+        "on_hit": "-4",
+        "invuln": null
+      },
+      "notes": null
+    },
+    {
+      "name": "5H",
+      "category": "normal",
+      "input": "5H",
+      "nickname": "f.S's disjointed cousin",
+      "frame_data": {
+        "damage": "46",
+        "guard": "All",
+        "startup": "13",
+        "active": "2",
+        "recovery": "25",
+        "on_block": "-8",
+        "on_hit": "KD +31",
+        "invuln": null
+      },
+      "notes": "Can cancel into Grave Reaper"
+    },
+    {
+      "name": "5D",
+      "category": "normal",
+      "input": "5D",
+      "nickname": null,
+      "frame_data": {
+        "damage": "45 / 56",
+        "guard": "High / High",
+        "startup": "20 / 28",
+        "active": "3 / 3",
+        "recovery": "26 / 26",
+        "on_block": "-15 / -10",
+        "on_hit": "±0 / KD +36",
+        "invuln": null
+      },
+      "notes": "Universal overhead. Values: Dust Attack / Charged Dust Attack (hold D)"
+    },
+    {
+      "name": "2P",
+      "category": "normal",
+      "input": "2P",
+      "nickname": "Just use 2K",
+      "frame_data": {
+        "damage": "22",
+        "guard": "All",
+        "startup": "5",
+        "active": "3",
+        "recovery": "10",
+        "on_block": "-3",
+        "on_hit": "0",
+        "invuln": null
+      },
+      "notes": "Used to challenge pressure and establish tick throws"
+    },
+    {
+      "name": "2K",
+      "category": "normal",
+      "input": "2K",
+      "nickname": "Great on Stain State, too",
+      "frame_data": {
+        "damage": "25",
+        "guard": "Low",
+        "startup": "6",
+        "active": "2",
+        "recovery": "13",
+        "on_block": "-3",
+        "on_hit": "0",
+        "invuln": null
+      },
+      "notes": "Best abare option; true blockstring into 6P"
+    },
+    {
+      "name": "2S",
+      "category": "normal",
+      "input": "2S",
+      "nickname": "Way shorter than f.S, but safer",
+      "frame_data": {
+        "damage": "30",
+        "guard": "Low",
+        "startup": "10",
+        "active": "3",
+        "recovery": "18",
+        "on_block": "-7",
+        "on_hit": "-4",
+        "invuln": null
+      },
+      "notes": null
+    },
+    {
+      "name": "2H",
+      "category": "normal",
+      "input": "2H",
+      "nickname": "Not a low",
+      "frame_data": {
+        "damage": "49",
+        "guard": "All",
+        "startup": "21",
+        "active": "9",
+        "recovery": "12",
+        "on_block": "-2",
+        "on_hit": "KD +36",
+        "invuln": null
+      },
+      "notes": null
+    },
+    {
+      "name": "2D",
+      "category": "normal",
+      "input": "2D",
+      "nickname": "Mind the gap",
+      "frame_data": {
+        "damage": "32",
+        "guard": "Low",
+        "startup": "14",
+        "active": "3",
+        "recovery": "22",
+        "on_block": "-8",
+        "on_hit": "HKD +50",
+        "invuln": null
+      },
+      "notes": null
+    },
+    {
+      "name": "6P",
+      "category": "normal",
+      "input": "6P",
+      "nickname": "Content Warning: Hitbox",
+      "frame_data": {
+        "damage": "31",
+        "guard": "All",
+        "startup": "11",
+        "active": "6",
+        "recovery": "23",
+        "on_block": "-15",
+        "on_hit": "KD +20",
+        "invuln": "1-3 Below Crouch 4-17 Low Profile"
+      },
+      "notes": null
+    },
+    {
+      "name": "6H",
+      "category": "normal",
+      "input": "6H",
+      "nickname": "Take a precious moment to embrace how much this move covers",
+      "frame_data": {
+        "damage": "71",
+        "guard": "All",
+        "startup": "23",
+        "active": "6",
+        "recovery": "32",
+        "on_block": "-19",
+        "on_hit": "HKD +56",
+        "invuln": null
+      },
+      "notes": null
+    },
+    {
+      "name": "j.P",
+      "category": "normal",
+      "input": "j.P",
+      "nickname": null,
+      "frame_data": {
+        "damage": "19",
+        "guard": "High",
+        "startup": "6",
+        "active": "4",
+        "recovery": "10",
+        "on_block": "+5~+6 (IAD j.PPP)",
+        "on_hit": "+8~+9 (IAD j.PPP)",
+        "invuln": null
+      },
+      "notes": null
+    },
+    {
+      "name": "j.K",
+      "category": "normal",
+      "input": "j.K",
+      "nickname": "Best used as a cross-up",
+      "frame_data": {
+        "damage": "25",
+        "guard": "High",
+        "startup": "8",
+        "active": "6",
+        "recovery": "12",
+        "on_block": "-3 (IAD)",
+        "on_hit": "0 (IAD)",
+        "invuln": null
+      },
+      "notes": null
+    },
+    {
+      "name": "j.S",
+      "category": "normal",
+      "input": "j.S",
+      "nickname": null,
+      "frame_data": {
+        "damage": "31",
+        "guard": "High",
+        "startup": "9",
+        "active": "3",
+        "recovery": "19",
+        "on_block": "0 (IAD)",
+        "on_hit": "+3 (IAD)",
+        "invuln": null
+      },
+      "notes": null
+    },
+    {
+      "name": "j.H",
+      "category": "normal",
+      "input": "j.H",
+      "nickname": null,
+      "frame_data": {
+        "damage": "40",
+        "guard": "High",
+        "startup": "13",
+        "active": "5",
+        "recovery": "16",
+        "on_block": "+5 (IAD)",
+        "on_hit": "+8 (IAD)",
+        "invuln": null
+      },
+      "notes": "Good jump-in and air combo filler; reaches at an aggressive angle for IAD approaches."
+    },
+    {
+      "name": "j.D",
+      "category": "normal",
+      "input": "j.D",
+      "nickname": "Misleading appearance, the hitbox is smaller than it looks.",
+      "frame_data": {
+        "damage": "46",
+        "guard": "High",
+        "startup": "12",
+        "active": "6",
+        "recovery": "22",
+        "on_block": null,
+        "on_hit": null,
+        "invuln": null
+      },
+      "notes": "Used after j.H to extend air combos or push for a wall stick in the corner."
+    },
+    {
+      "name": "Ground Throw",
+      "category": "universal",
+      "input": "6D or 4D",
+      "nickname": null,
+      "frame_data": {
+        "damage": "80",
+        "guard": "Ground Throw",
+        "startup": "2",
+        "active": "3",
+        "recovery": "38",
+        "on_block": null,
+        "on_hit": "HKD +59",
+        "invuln": null
+      },
+      "notes": null
+    },
+    {
+      "name": "Air Throw",
+      "category": "universal",
+      "input": "j.6D or j.4D",
+      "nickname": "Visions of dolls past",
+      "frame_data": {
+        "damage": "80",
+        "guard": "Air Throw",
+        "startup": "2",
+        "active": "3",
+        "recovery": "38 or Until Landing+10",
+        "on_block": null,
+        "on_hit": "HKD +53 (IAD)",
+        "invuln": null
+      },
+      "notes": "Reliable anti-air option that scores a knockdown for okizeme."
+    },
+    {
+      "name": "Stain",
+      "category": "special",
+      "input": "Stain",
+      "nickname": "Go take a bath...",
+      "notes": "Automatic follow-up when hitting an opponent in Stain State",
+      "frame_data": {
+        "startup": "24",
+        "active": "3",
+        "recovery": "0",
+        "on_block": "-6~+24",
+        "on_hit": "HKD",
+        "damage": "40",
+        "guard": "All",
+        "invuln": null
+      }
+    },
+    {
+      "name": "Grave Reaper",
+      "category": "special",
+      "input": "236S / 236H",
+      "nickname": "...this land is my land",
+      "notes": "Air OK; chargeable, partial and full charge versions",
+      "frame_data": {
+        "startup": "16~22",
+        "active": "4, (5), 30",
+        "recovery": "27",
+        "on_block": "-4",
+        "on_hit": "KD +39",
+        "damage": "43, 31",
+        "guard": "All",
+        "invuln": null
+      }
+    },
+    {
+      "name": "Unholy Diver",
+      "category": "special",
+      "input": "214P",
+      "nickname": "Not much damage for wallbreaking, but you'll need the Stain",
+      "notes": "Hold OK",
+      "frame_data": {
+        "startup": "16",
+        "active": null,
+        "recovery": "Total 42",
+        "on_block": "-12",
+        "on_hit": "-9",
+        "damage": "23",
+        "guard": "All",
+        "invuln": null
+      }
+    },
+    {
+      "name": "Possession",
+      "category": "special",
+      "input": "214K",
+      "nickname": "Don't get predictable",
+      "notes": "Air OK, Hold OK",
+      "frame_data": {
+        "startup": "16",
+        "active": null,
+        "recovery": "Total 31",
+        "on_block": null,
+        "on_hit": null,
+        "damage": null,
+        "guard": null,
+        "invuln": "16-25F Full"
+      }
+    },
+    {
+      "name": "Arbiter Sign",
+      "category": "special",
+      "input": "214S / H",
+      "nickname": "Oh, you're blocking high?",
+      "notes": "S hits low, H hits overhead. Frame data shown as S / H where it differs.",
+      "frame_data": {
+        "damage": "63",
+        "guard": "Low / High",
+        "startup": "24 / 28",
+        "active": "3",
+        "recovery": "26",
+        "on_block": "-12",
+        "on_hit": "KD +36 / KD +35",
+        "invuln": null
+      }
+    },
+    {
+      "name": "Nostrovia",
+      "category": "overdrive",
+      "input": "236236P",
+      "nickname": "It's all fun and games...",
+      "notes": "Succubi three-hit projectile combo; applies Stain on last hit",
+      "frame_data": {
+        "damage": "20×2, 57",
+        "guard": "All",
+        "startup": "11+19",
+        "active": "6, (20), 6, (24), 4",
+        "recovery": "Total 53",
+        "on_block": "+63",
+        "on_hit": "HKD +134",
+        "invuln": null
+      }
+    },
+    {
+      "name": "Calamity One",
+      "category": "overdrive",
+      "input": "236236K",
+      "nickname": "Ol' unreliable",
+      "notes": "Invincible reversal; summons a beast from the ground",
+      "frame_data": {
+        "damage": "123",
+        "guard": "All",
+        "startup": "11+4",
+        "active": "5",
+        "recovery": "67",
+        "on_block": "-38",
+        "on_hit": "HKD +48",
+        "invuln": "1-19F Full"
+      }
+    }
+  ]
+}

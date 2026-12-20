@@ -1,0 +1,220 @@
+{
+  "format": "ggst-input-log/2",
+  "app": {
+    "name": "Strive Input Logger",
+    "version": "2.0.0"
+  },
+  "session_id": "match_003_elphelt-sol",
+  "started_at": "2026-12-14T20:25:22.438084-04:00",
+  "ended_at": "2026-12-14T20:27:13.339331-04:00",
+  "duration_s": 110.904,
+  "rows": 27681,
+  "sample_hz": 250,
+  "frame_rate": 60,
+  "files": {
+    "commands": "match_003_elphelt-sol_comandos.csv",
+    "metadata": "match_003_elphelt-sol_metadados.json"
+  },
+  "timestamp": {
+    "column": "Timestamp",
+    "unit": "seconds since session start",
+    "perf_counter_t0_ns": 13600265346700,
+    "wall_clock_t0_s": 1797294322.434764,
+    "app_run_id": "8100bb88b35a"
+  },
+  "columns": [
+    "Timestamp",
+    "Round",
+    "LEFTJ1",
+    "RIGHTJ1",
+    "UPJ1",
+    "DOWNJ1",
+    "PJ1",
+    "KJ1",
+    "SJ1",
+    "HSJ1",
+    "DJ1",
+    "DASHJ1",
+    "FDJ1",
+    "RCJ1",
+    "LEFTJ2",
+    "RIGHTJ2",
+    "UPJ2",
+    "DOWNJ2",
+    "PJ2",
+    "KJ2",
+    "SJ2",
+    "HSJ2",
+    "DJ2",
+    "DASHJ2",
+    "FDJ2",
+    "RCJ2",
+    "Evento"
+  ],
+  "input_columns": {
+    "p1": [
+      "LEFTJ1",
+      "RIGHTJ1",
+      "UPJ1",
+      "DOWNJ1",
+      "PJ1",
+      "KJ1",
+      "SJ1",
+      "HSJ1",
+      "DJ1",
+      "DASHJ1",
+      "FDJ1",
+      "RCJ1"
+    ],
+    "p2": [
+      "LEFTJ2",
+      "RIGHTJ2",
+      "UPJ2",
+      "DOWNJ2",
+      "PJ2",
+      "KJ2",
+      "SJ2",
+      "HSJ2",
+      "DJ2",
+      "DASHJ2",
+      "FDJ2",
+      "RCJ2"
+    ]
+  },
+  "event_codes": {
+    "0": "neutral",
+    "1": "press",
+    "2": "hold",
+    "3": "release"
+  },
+  "event_codes_note": "Per input column, per sample. A key already held when the capture started is coded 2 (hold) on the first row.",
+  "event_column": {
+    "column": "Evento",
+    "format": "tokens separated by ';' on the row of the event: duel:N, round_end:N, character:pX=Name, mapping:pX"
+  },
+  "round_rule": {
+    "column": "Round",
+    "values": [
+      1,
+      2,
+      3
+    ],
+    "rule": "1 from capture start; 2 from the instant 'Duel 2' is spoken; 3 from 'Duel 3'. Detected from game audio (late by a few seconds) and applied retroactively to the real instant of the Duel.",
+    "retroactive_hold_s": 10.0
+  },
+  "players": {
+    "p1": {
+      "column_suffix": "J1",
+      "character": "Elphelt Valentine",
+      "controller": {
+        "index": 1,
+        "name": "Xbox 360 Controller",
+        "guid": "030003f05e0400008e02000000007200"
+      },
+      "movement": "D-pad + stick",
+      "deadzone": 15,
+      "mapping": {
+        "P": {
+          "type": "button",
+          "index": 2
+        },
+        "K": {
+          "type": "button",
+          "index": 0
+        },
+        "S": {
+          "type": "button",
+          "index": 3
+        },
+        "HS": {
+          "type": "button",
+          "index": 1
+        },
+        "D": {
+          "type": "button",
+          "index": 5
+        },
+        "RC": {
+          "type": "axis",
+          "index": 5,
+          "direction": 1
+        },
+        "FD": {
+          "type": "button",
+          "index": 4
+        },
+        "DASH": {
+          "type": "axis",
+          "index": 4,
+          "direction": 1
+        }
+      },
+      "character_changes": [],
+      "mapping_changes": []
+    },
+    "p2": {
+      "column_suffix": "J2",
+      "character": "Sol Badguy",
+      "controller": {
+        "index": 0,
+        "name": "Xbox 360 Controller",
+        "guid": "030003f05e0400008e02000000007200"
+      },
+      "movement": "D-pad + stick",
+      "deadzone": 15,
+      "mapping": {
+        "P": {
+          "type": "button",
+          "index": 2
+        },
+        "K": {
+          "type": "button",
+          "index": 0
+        },
+        "S": {
+          "type": "button",
+          "index": 3
+        },
+        "HS": {
+          "type": "button",
+          "index": 1
+        },
+        "D": {
+          "type": "button",
+          "index": 5
+        },
+        "RC": {
+          "type": "axis",
+          "index": 4,
+          "direction": 1
+        },
+        "FD": {
+          "type": "button",
+          "index": 4
+        },
+        "DASH": {
+          "type": "axis",
+          "index": 5,
+          "direction": 1
+        }
+      },
+      "character_changes": [],
+      "mapping_changes": []
+    }
+  },
+  "rounds": [
+    {
+      "round": 1,
+      "start_s": 0.0,
+      "source": "capture_start"
+    }
+  ],
+  "round_ends": [],
+  "health": {
+    "enrichment_version": 1,
+    "mode": "import_later",
+    "status": "pending",
+    "source": null,
+    "anchors": "rounds[].start_s, round_ends[].end_s (game audio) and timestamp.*; import the recording later to fill the health columns"
+  }
+}

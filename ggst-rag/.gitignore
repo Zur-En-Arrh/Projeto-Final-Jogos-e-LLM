@@ -1,0 +1,36 @@
+# Local environment and secrets
+.env
+.env.*
+!.env.example
+.venv/
+venv/
+
+# Python caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage*
+
+# Generated local content and caches
+cache/
+match_data/
+dustloop_pages/
+*.zip
+
+# Large/generated artifacts
+*.pdf
+*.mp4
+*.avi
+*.mkv
+*.mov
+*.wav
+*.pt
+*.pth
+*.safetensors
+*.onnx
+*.pkl
+*.pickle
+*.npy
+*.npz

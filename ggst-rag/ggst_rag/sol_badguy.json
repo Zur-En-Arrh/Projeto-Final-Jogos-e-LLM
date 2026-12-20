@@ -1,0 +1,549 @@
+{
+  "character": "Sol_Badguy",
+  "moves": [
+    {
+      "name": "5P",
+      "category": "normal",
+      "input": "5P",
+      "nickname": null,
+      "frame_data": {
+        "damage": "28",
+        "guard": "All",
+        "startup": "5",
+        "active": "5",
+        "recovery": "9",
+        "on_block": "-2",
+        "on_hit": "+1",
+        "invuln": null
+      },
+      "notes": null
+    },
+    {
+      "name": "5K",
+      "category": "normal",
+      "input": "5K",
+      "nickname": null,
+      "frame_data": {
+        "damage": "14, 28",
+        "guard": "All",
+        "startup": "5",
+        "active": "1, 3",
+        "recovery": "25",
+        "on_block": "-14",
+        "on_hit": "-11",
+        "invuln": null
+      },
+      "notes": null
+    },
+    {
+      "name": "c.S",
+      "category": "normal",
+      "input": "c.S",
+      "nickname": "Bullying 101",
+      "frame_data": {
+        "damage": "44",
+        "guard": "All",
+        "startup": "7",
+        "active": "6",
+        "recovery": "10",
+        "on_block": "+3",
+        "on_hit": "+13",
+        "invuln": null
+      },
+      "notes": null
+    },
+    {
+      "name": "f.S",
+      "category": "normal",
+      "input": "f.S",
+      "nickname": "Oppression in a Can",
+      "frame_data": {
+        "damage": "29",
+        "guard": "All",
+        "startup": "10",
+        "active": "2",
+        "recovery": "13",
+        "on_block": "+2",
+        "on_hit": "+5",
+        "invuln": null
+      },
+      "notes": null
+    },
+    {
+      "name": "5H",
+      "category": "normal",
+      "input": "5H",
+      "nickname": "COUNTER!",
+      "frame_data": {
+        "damage": "52",
+        "guard": "All",
+        "startup": "11",
+        "active": "4",
+        "recovery": "20",
+        "on_block": "-5",
+        "on_hit": "-2",
+        "invuln": null
+      },
+      "notes": null
+    },
+    {
+      "name": "5D",
+      "category": "normal",
+      "input": "5D",
+      "nickname": null,
+      "frame_data": {
+        "damage": "50",
+        "guard": "High",
+        "startup": "20",
+        "active": "3",
+        "recovery": "26",
+        "on_block": "-15",
+        "on_hit": "±0",
+        "invuln": null
+      },
+      "notes": "Dust Attack; Charged: dmg 62, startup 28, on-block -10, on-hit KD +36"
+    },
+    {
+      "name": "2P",
+      "category": "normal",
+      "input": "2P",
+      "nickname": null,
+      "frame_data": {
+        "damage": "22",
+        "guard": "All",
+        "startup": "5",
+        "active": "4",
+        "recovery": "8",
+        "on_block": "-2",
+        "on_hit": "+1",
+        "invuln": null
+      },
+      "notes": null
+    },
+    {
+      "name": "2K",
+      "category": "normal",
+      "input": "2K",
+      "nickname": "Damned by faint praise",
+      "frame_data": {
+        "damage": "28",
+        "guard": "Low",
+        "startup": "6",
+        "active": "3",
+        "recovery": "11",
+        "on_block": "-2",
+        "on_hit": "+1",
+        "invuln": null
+      },
+      "notes": null
+    },
+    {
+      "name": "2S",
+      "category": "normal",
+      "input": "2S",
+      "nickname": null,
+      "frame_data": {
+        "damage": "34",
+        "guard": "All",
+        "startup": "10",
+        "active": "6",
+        "recovery": "15",
+        "on_block": "-7",
+        "on_hit": "-4",
+        "invuln": null
+      },
+      "notes": null
+    },
+    {
+      "name": "2H",
+      "category": "normal",
+      "input": "2H",
+      "nickname": null,
+      "frame_data": {
+        "damage": "46",
+        "guard": "All",
+        "startup": "11",
+        "active": "5",
+        "recovery": "31",
+        "on_block": "-17",
+        "on_hit": "-2",
+        "invuln": null
+      },
+      "notes": null
+    },
+    {
+      "name": "2D",
+      "category": "normal",
+      "input": "2D",
+      "nickname": "Get Down, Make Love",
+      "frame_data": {
+        "damage": "36",
+        "guard": "Low",
+        "startup": "10",
+        "active": "3",
+        "recovery": "18",
+        "on_block": "-4",
+        "on_hit": "HKD +49",
+        "invuln": "5-24 Low Profile 25-27 Below Crouch"
+      },
+      "notes": null
+    },
+    {
+      "name": "6P",
+      "category": "normal",
+      "input": "6P",
+      "nickname": "Your head is a hitbox too!",
+      "frame_data": {
+        "damage": "36",
+        "guard": "All",
+        "startup": "9",
+        "active": "5",
+        "recovery": "22",
+        "on_block": "-13",
+        "on_hit": "-10",
+        "invuln": "1-3 Below Crouch 4-13 Low Profile"
+      },
+      "notes": null
+    },
+    {
+      "name": "6S",
+      "category": "normal",
+      "input": "6S",
+      "nickname": "Kara Cancelable",
+      "frame_data": {
+        "damage": "45",
+        "guard": "All",
+        "startup": "15",
+        "active": "6",
+        "recovery": "24",
+        "on_block": "-13",
+        "on_hit": "-10",
+        "invuln": null
+      },
+      "notes": null
+    },
+    {
+      "name": "6H",
+      "category": "normal",
+      "input": "6H",
+      "nickname": "Big Blast Sonic",
+      "frame_data": {
+        "damage": "60",
+        "guard": "All",
+        "startup": "9",
+        "active": "3",
+        "recovery": "43",
+        "on_block": "-27",
+        "on_hit": "HKD +9",
+        "invuln": null
+      },
+      "notes": null
+    },
+    {
+      "name": "j.P",
+      "category": "normal",
+      "input": "j.P",
+      "nickname": "Doesn't retract your hurtbox into the sky like it did in previous games",
+      "frame_data": {
+        "damage": "24",
+        "guard": "High",
+        "startup": "6",
+        "active": "3",
+        "recovery": "8",
+        "on_block": "+4~+6 (IAD j.PPP)",
+        "on_hit": "+7~+9 (IAD j.PPP)",
+        "invuln": null
+      },
+      "notes": null
+    },
+    {
+      "name": "j.K",
+      "category": "normal",
+      "input": "j.K",
+      "nickname": null,
+      "frame_data": {
+        "damage": "30",
+        "guard": "High",
+        "startup": "6",
+        "active": "3",
+        "recovery": "20",
+        "on_block": null,
+        "on_hit": null,
+        "invuln": null
+      },
+      "notes": null
+    },
+    {
+      "name": "j.S",
+      "category": "normal",
+      "input": "j.S",
+      "nickname": null,
+      "frame_data": {
+        "damage": "36",
+        "guard": "High",
+        "startup": "10",
+        "active": "3",
+        "recovery": "23",
+        "on_block": "+2 (IAD)",
+        "on_hit": "+5 (IAD)",
+        "invuln": null
+      },
+      "notes": null
+    },
+    {
+      "name": "j.H",
+      "category": "normal",
+      "input": "j.H",
+      "nickname": "The recovery is STILL not a typo.",
+      "frame_data": {
+        "damage": "24×2",
+        "guard": "High",
+        "startup": "11",
+        "active": "4, 8",
+        "recovery": "0",
+        "on_block": "+7 (IAD)",
+        "on_hit": "+10 (IAD)",
+        "invuln": null
+      },
+      "notes": null
+    },
+    {
+      "name": "j.D",
+      "category": "normal",
+      "input": "j.D",
+      "nickname": "Another One Bites The Dust",
+      "frame_data": {
+        "damage": "45",
+        "guard": "High",
+        "startup": "9",
+        "active": "3",
+        "recovery": "17",
+        "on_block": "+4 (IAD)",
+        "on_hit": "KD +37 (IAD)",
+        "invuln": null
+      },
+      "notes": null
+    },
+    {
+      "name": "Ground Throw",
+      "category": "universal",
+      "input": "6D or 4D",
+      "nickname": "Remind them that blocking isn't everything",
+      "frame_data": {
+        "damage": "80",
+        "guard": "Ground Throw",
+        "startup": "2",
+        "active": "3",
+        "recovery": "38",
+        "on_block": null,
+        "on_hit": "HKD +40",
+        "invuln": null
+      },
+      "notes": null
+    },
+    {
+      "name": "Air Throw",
+      "category": "universal",
+      "input": "j.6D / j.4D",
+      "nickname": null,
+      "frame_data": {
+        "damage": "80",
+        "guard": "Air Throw",
+        "startup": "2",
+        "active": "3",
+        "recovery": "38 or Until Landing+10",
+        "on_block": null,
+        "on_hit": "HKD +50 (IAD)",
+        "invuln": null
+      },
+      "notes": null
+    },
+    {
+      "name": "Gun Flame",
+      "category": "special",
+      "input": "236P",
+      "nickname": "Trigger discipline",
+      "frame_data": {
+        "damage": "40→35→30→25→20",
+        "guard": "All",
+        "startup": "16",
+        "active": "6, 6, 6, 6, 6",
+        "recovery": "Total 54",
+        "on_block": "-12",
+        "on_hit": "KD +35",
+        "invuln": null
+      },
+      "notes": "Plus on block if it hits late"
+    },
+    {
+      "name": "Gun Flame (Feint)",
+      "category": "special",
+      "input": "214P",
+      "nickname": "Misfire",
+      "frame_data": {
+        "damage": null,
+        "guard": null,
+        "startup": null,
+        "active": null,
+        "recovery": "Total 25",
+        "on_block": null,
+        "on_hit": null,
+        "invuln": null
+      },
+      "notes": "No projectile fired"
+    },
+    {
+      "name": "Volcanic Viper",
+      "category": "special",
+      "input": "623S / 623H",
+      "nickname": "Keep Yourself Alive",
+      "frame_data": {
+        "damage": "40",
+        "guard": "All",
+        "startup": "9",
+        "active": "14",
+        "recovery": "40",
+        "on_block": "-40",
+        "on_hit": "KD +5",
+        "invuln": "1-11 Full 12-40 Airborne"
+      },
+      "notes": "Air OK. Frame data shown is 623S; 623H and j. versions exist"
+    },
+    {
+      "name": "Sidewinder Ignited",
+      "category": "special",
+      "input": "6H",
+      "nickname": "Put Out the Fire",
+      "notes": "After 623H connects; follow-up to Volcanic Viper, usable on hit or block",
+      "frame_data": {
+        "startup": "12",
+        "active": "5",
+        "recovery": "Until Landing+8",
+        "on_block": "-10 (Min. height)",
+        "on_hit": "HKD+30~+52 [HKD +51]",
+        "damage": "50 [90]",
+        "guard": "All",
+        "invuln": null
+      }
+    },
+    {
+      "name": "Bandit Revolver",
+      "category": "special",
+      "input": "236K",
+      "nickname": "Spread Your Wings",
+      "notes": "Air OK; 236K, 236KK, j.236K, j.236KK versions",
+      "frame_data": {
+        "startup": "12",
+        "active": "6",
+        "recovery": "15+6 Landing",
+        "on_block": "-13",
+        "on_hit": "-10",
+        "damage": "20",
+        "guard": "All",
+        "invuln": "6-26 Airborne"
+      }
+    },
+    {
+      "name": "Bandit Bringer",
+      "category": "special",
+      "input": "214K",
+      "nickname": "Don't Stop Me Now",
+      "notes": "Air OK; j.214K version also exists",
+      "frame_data": {
+        "startup": "30",
+        "active": "7",
+        "recovery": "16",
+        "on_block": "-4~+2",
+        "on_hit": "HKD +52",
+        "damage": "60",
+        "guard": "High",
+        "invuln": null
+      }
+    },
+    {
+      "name": "Wild Throw",
+      "category": "special",
+      "input": "623K",
+      "nickname": "Pros: High mental damage",
+      "notes": "Untechable command grab",
+      "frame_data": {
+        "startup": "6",
+        "active": "2",
+        "recovery": "41",
+        "on_block": null,
+        "on_hit": "HKD +15",
+        "damage": "110",
+        "guard": "Ground Throw",
+        "invuln": null
+      }
+    },
+    {
+      "name": "Night Raid Vortex",
+      "category": "special",
+      "input": "214S",
+      "nickname": "Under Pressure",
+      "notes": "Hold OK; startup and distance increase the longer it is held",
+      "frame_data": {
+        "damage": "40 [60]",
+        "guard": "All",
+        "startup": "15~29 [30]",
+        "active": "2",
+        "recovery": "32",
+        "on_block": "-17[-15]",
+        "on_hit": "KD +35 [HKD +64]",
+        "invuln": "3-6 Below Crouch (Gradual) 7-(1F before Active) Low Profile"
+      }
+    },
+    {
+      "name": "Fafnir",
+      "category": "special",
+      "input": "41236H",
+      "nickname": "Don't get greedy",
+      "notes": null,
+      "frame_data": {
+        "damage": "60 [80]",
+        "guard": "All",
+        "startup": "20",
+        "active": "4",
+        "recovery": "18",
+        "on_block": "-3",
+        "on_hit": "KD +24",
+        "invuln": null
+      }
+    },
+    {
+      "name": "Tyrant Rave",
+      "category": "overdrive",
+      "input": "632146H",
+      "nickname": "Flick of the Wrist",
+      "notes": null,
+      "frame_data": {
+        "damage": "40, 100 [60, 120]",
+        "guard": "All",
+        "startup": "7+2",
+        "active": "3(20)20",
+        "recovery": "41",
+        "on_block": "-44",
+        "on_hit": "HKD +20 [HKD +48]",
+        "invuln": "1-11F Full"
+      }
+    },
+    {
+      "name": "Heavy Mob Cemetery",
+      "category": "overdrive",
+      "input": "214214H",
+      "nickname": "I Want (To Spend) It All",
+      "notes": "Costs 100% Tension; flying hitgrab",
+      "frame_data": {
+        "damage": "40, 230",
+        "guard": "Throw",
+        "startup": "13+1",
+        "active": "16",
+        "recovery": "49",
+        "on_block": null,
+        "on_hit": "HKD +27",
+        "invuln": "14-35F Throw, Guardpoint"
+      }
+    }
+  ]
+}

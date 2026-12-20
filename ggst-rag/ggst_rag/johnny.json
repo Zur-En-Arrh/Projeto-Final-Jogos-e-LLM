@@ -1,0 +1,528 @@
+{
+  "character": "Johnny",
+  "moves": [
+    {
+      "name": "5P",
+      "category": "normal",
+      "input": "5P",
+      "nickname": null,
+      "frame_data": {
+        "damage": "23",
+        "guard": "All",
+        "startup": "6",
+        "active": "4",
+        "recovery": "8",
+        "on_block": "-2",
+        "on_hit": "+1",
+        "invuln": null
+      },
+      "notes": null
+    },
+    {
+      "name": "5K",
+      "category": "normal",
+      "input": "5K",
+      "nickname": null,
+      "frame_data": {
+        "damage": "29",
+        "guard": "All",
+        "startup": "7",
+        "active": "5",
+        "recovery": "9",
+        "on_block": "-2",
+        "on_hit": "+1",
+        "invuln": null
+      },
+      "notes": null
+    },
+    {
+      "name": "c.S",
+      "category": "normal",
+      "input": "c.S",
+      "nickname": null,
+      "frame_data": {
+        "damage": "41",
+        "guard": "All",
+        "startup": "7",
+        "active": "6",
+        "recovery": "10",
+        "on_block": "+1",
+        "on_hit": "+4",
+        "invuln": null
+      },
+      "notes": null
+    },
+    {
+      "name": "f.S",
+      "category": "normal",
+      "input": "f.S",
+      "nickname": null,
+      "frame_data": {
+        "damage": "32",
+        "guard": "All",
+        "startup": "9",
+        "active": "3",
+        "recovery": "22",
+        "on_block": "-11 [-9]",
+        "on_hit": "-8",
+        "invuln": null
+      },
+      "notes": null
+    },
+    {
+      "name": "5H",
+      "category": "normal",
+      "input": "5H",
+      "nickname": null,
+      "frame_data": {
+        "damage": "43",
+        "guard": "All",
+        "startup": "13",
+        "active": "4",
+        "recovery": "30",
+        "on_block": "-15 [-4]",
+        "on_hit": "0",
+        "invuln": null
+      },
+      "notes": null
+    },
+    {
+      "name": "5D",
+      "category": "normal",
+      "input": "5D",
+      "nickname": null,
+      "frame_data": {
+        "damage": "45",
+        "guard": "High",
+        "startup": "20",
+        "active": "3",
+        "recovery": "26",
+        "on_block": "-15",
+        "on_hit": "0",
+        "invuln": null
+      },
+      "notes": "Dust Attack shown. Charged: dmg 56, startup 28, active 3, rec 26, block -10, hit KD +36"
+    },
+    {
+      "name": "2P",
+      "category": "normal",
+      "input": "2P",
+      "nickname": null,
+      "frame_data": {
+        "damage": "20",
+        "guard": "All",
+        "startup": "5",
+        "active": "3",
+        "recovery": "9",
+        "on_block": "-2",
+        "on_hit": "+1",
+        "invuln": null
+      },
+      "notes": null
+    },
+    {
+      "name": "2K",
+      "category": "normal",
+      "input": "2K",
+      "nickname": "Your hat lost its invulnerability in the transition from Xrd",
+      "frame_data": {
+        "damage": "24",
+        "guard": "Low",
+        "startup": "6",
+        "active": "3",
+        "recovery": "11",
+        "on_block": "-2",
+        "on_hit": "+1",
+        "invuln": null
+      },
+      "notes": null
+    },
+    {
+      "name": "2S",
+      "category": "normal",
+      "input": "2S",
+      "nickname": null,
+      "notes": null,
+      "frame_data": {
+        "startup": "11",
+        "active": "3",
+        "recovery": "21",
+        "on_block": "-10 [-9]",
+        "on_hit": "-7",
+        "damage": "30",
+        "guard": "Low",
+        "invuln": null
+      }
+    },
+    {
+      "name": "2H",
+      "category": "normal",
+      "input": "2H",
+      "nickname": null,
+      "notes": "Cancellable from first hit; second hit launches",
+      "frame_data": {
+        "startup": "18",
+        "active": "3(10)3",
+        "recovery": "30",
+        "on_block": "-14 [-4]",
+        "on_hit": "KD +33",
+        "damage": "20, 25",
+        "guard": "All",
+        "invuln": null
+      }
+    },
+    {
+      "name": "2D",
+      "category": "normal",
+      "input": "2D",
+      "nickname": null,
+      "notes": "Both hits cancellable",
+      "frame_data": {
+        "startup": "10",
+        "active": "3(3)3",
+        "recovery": "26",
+        "on_block": "-15 [-9]",
+        "on_hit": "HKD +42",
+        "damage": "22, 17",
+        "guard": "Low",
+        "invuln": null
+      }
+    },
+    {
+      "name": "6P",
+      "category": "normal",
+      "input": "6P",
+      "nickname": null,
+      "notes": null,
+      "frame_data": {
+        "startup": "11",
+        "active": "6",
+        "recovery": "19",
+        "on_block": "-11",
+        "on_hit": "KD +22",
+        "damage": "33",
+        "guard": "All",
+        "invuln": "1-3 Below Crouch 4-16 Low Profile"
+      }
+    },
+    {
+      "name": "6K",
+      "category": "normal",
+      "input": "6K",
+      "nickname": "Niche corner escape",
+      "frame_data": {
+        "damage": "31",
+        "guard": "All",
+        "startup": "15",
+        "active": "4",
+        "recovery": "18",
+        "on_block": "-5",
+        "on_hit": "KD +34",
+        "invuln": null
+      }
+    },
+    {
+      "name": "6H",
+      "category": "normal",
+      "input": "6H",
+      "nickname": "Mist Cancelling 101",
+      "frame_data": {
+        "damage": "53",
+        "guard": "All",
+        "startup": "18",
+        "active": "2",
+        "recovery": "36",
+        "on_block": "-19 [-4]",
+        "on_hit": "KD +15",
+        "invuln": null
+      }
+    },
+    {
+      "name": "j.P",
+      "category": "normal",
+      "input": "j.P",
+      "nickname": null,
+      "frame_data": {
+        "damage": "21",
+        "guard": "High",
+        "startup": "7",
+        "active": "4",
+        "recovery": "10",
+        "on_block": "0~+6 (IAD j.PP)",
+        "on_hit": "+3~+9 (IAD j.PP)",
+        "invuln": null
+      }
+    },
+    {
+      "name": "j.K",
+      "category": "normal",
+      "input": "j.K",
+      "nickname": null,
+      "frame_data": {
+        "damage": "23",
+        "guard": "High",
+        "startup": "8",
+        "active": "4",
+        "recovery": "10",
+        "on_block": "0 (IAD)",
+        "on_hit": "-3 (IAD)",
+        "invuln": null
+      }
+    },
+    {
+      "name": "j.S",
+      "category": "normal",
+      "input": "j.S",
+      "nickname": null,
+      "frame_data": {
+        "damage": "29",
+        "guard": "High",
+        "startup": "10",
+        "active": "2",
+        "recovery": "22",
+        "on_block": "+1 (IAD)",
+        "on_hit": "+4 (IAD)",
+        "invuln": null
+      },
+      "notes": "Great air-to-air with far reach and slight disjoint."
+    },
+    {
+      "name": "j.H",
+      "category": "normal",
+      "input": "j.H",
+      "nickname": null,
+      "frame_data": {
+        "damage": "43",
+        "guard": "High",
+        "startup": "15",
+        "active": "4",
+        "recovery": "25",
+        "on_block": "+7 (IAD)",
+        "on_hit": "+10 (IAD)",
+        "invuln": null
+      },
+      "notes": "Basic jump-in and common safejump button; large vertical hitbox."
+    },
+    {
+      "name": "j.D",
+      "category": "normal",
+      "input": "j.D",
+      "nickname": null,
+      "frame_data": {
+        "damage": "46",
+        "guard": "High",
+        "startup": "8",
+        "active": "7",
+        "recovery": "25",
+        "on_block": null,
+        "on_hit": "KD",
+        "invuln": null
+      },
+      "notes": "Blows far back on hit; creates distance or links to ground normal in corner."
+    },
+    {
+      "name": "Ground Throw",
+      "category": "universal",
+      "input": "6D / 4D",
+      "nickname": null,
+      "frame_data": {
+        "damage": "80",
+        "guard": "Ground Throw",
+        "startup": "2",
+        "active": "3",
+        "recovery": "38",
+        "on_block": null,
+        "on_hit": "HKD +58",
+        "invuln": null
+      },
+      "notes": "Good mixup option; allows card toss meaty or safejump setups."
+    },
+    {
+      "name": "Air Throw",
+      "category": "universal",
+      "input": "j.6D / j.4D",
+      "nickname": null,
+      "frame_data": {
+        "damage": "80",
+        "guard": "Air Throw",
+        "startup": "2",
+        "active": "3",
+        "recovery": "38 or Until Landing+10",
+        "on_hit": "HKD +48 (IAD)",
+        "on_block": null,
+        "invuln": null
+      },
+      "notes": null
+    },
+    {
+      "name": "Mist Finer Stance",
+      "category": "special",
+      "input": "214[P/K/S]",
+      "nickname": "The centerpiece",
+      "frame_data": {
+        "damage": null,
+        "guard": null,
+        "startup": "7",
+        "active": null,
+        "recovery": "25",
+        "on_hit": null,
+        "on_block": null,
+        "invuln": null
+      },
+      "notes": "Air OK; recovery 25 is for dash fwd/back, Cancel is 15"
+    },
+    {
+      "name": "Mist Finer : Upward",
+      "category": "special",
+      "input": "214]P[",
+      "nickname": "Ground",
+      "frame_data": {
+        "damage": "36",
+        "guard": "All",
+        "startup": "7+5",
+        "active": "2",
+        "recovery": "30",
+        "on_hit": "KD +40",
+        "on_block": "-15",
+        "invuln": null
+      },
+      "notes": "Air OK; air version: Guard High, Recovery Until Landing+13, On-Hit KD"
+    },
+    {
+      "name": "Mist Finer : Horizontal",
+      "category": "special",
+      "input": "214]K[",
+      "nickname": "Ground",
+      "frame_data": {
+        "damage": "36",
+        "guard": "All",
+        "startup": "7+5",
+        "active": "2",
+        "recovery": "30",
+        "on_hit": "KD +41",
+        "on_block": "-15",
+        "invuln": null
+      },
+      "notes": "Air OK; air version: Guard High, Recovery Until Landing+13, On-Hit KD"
+    },
+    {
+      "name": "Mist Finer : Downward",
+      "category": "special",
+      "input": "214]S[",
+      "nickname": "Ground",
+      "notes": "Air OK; ground hits low, air version hits high",
+      "frame_data": {
+        "damage": "36",
+        "guard": "Low (Air: High)",
+        "startup": "7+5",
+        "active": "2",
+        "recovery": "30 (Air: Until Landing+13)",
+        "on_block": "-15",
+        "on_hit": "HKD +52 (Air: KD)",
+        "invuln": null
+      }
+    },
+    {
+      "name": "Deal",
+      "category": "special",
+      "input": "236P / K / S",
+      "nickname": "Instills the fear of God in your opponent",
+      "notes": "Card throw; frame data for card hit by Mist Finer",
+      "frame_data": {
+        "damage": "33",
+        "guard": "All (Guard Crush)",
+        "startup": "16",
+        "active": "6",
+        "recovery": "Total 32",
+        "on_block": "+24 [+27~+32]",
+        "on_hit": "KD",
+        "invuln": null
+      }
+    },
+    {
+      "name": "Deal (Mid-Air)",
+      "category": "special",
+      "input": "j.236H / H during Vault",
+      "nickname": null,
+      "notes": "Air Deal and Vault Deal versions; Vault Deal startup 3, recovery Until Landing+22",
+      "frame_data": {
+        "damage": "32, 23",
+        "guard": "All",
+        "startup": "15 (Vault: 3)",
+        "active": "2, Until Card Lands+2",
+        "recovery": "Until Landing+17 (Vault: Until Landing+22)",
+        "on_block": null,
+        "on_hit": "KD",
+        "invuln": null
+      }
+    },
+    {
+      "name": "Vault",
+      "category": "special",
+      "input": "236H",
+      "nickname": null,
+      "notes": "Can be cancelled into",
+      "frame_data": {
+        "damage": null,
+        "guard": null,
+        "startup": null,
+        "active": null,
+        "recovery": "Total 31+7 Landing",
+        "on_block": null,
+        "on_hit": null,
+        "invuln": null
+      }
+    },
+    {
+      "name": "Ensenga",
+      "category": "special",
+      "input": "214H",
+      "nickname": null,
+      "frame_data": {
+        "damage": "60 [40]",
+        "guard": "All",
+        "startup": "18",
+        "active": "6",
+        "recovery": "17",
+        "on_block": "-4 [-6]",
+        "on_hit": "KD +39",
+        "invuln": "4-26 Airborne"
+      },
+      "notes": null
+    },
+    {
+      "name": "That's My Name",
+      "category": "overdrive",
+      "input": "632146H",
+      "nickname": "Has a unique cinematic depending on which side Johnny attacks from!",
+      "frame_data": {
+        "damage": "42, 100",
+        "guard": "All",
+        "startup": "9+2",
+        "active": "3",
+        "recovery": "60",
+        "on_block": "-44",
+        "on_hit": "HKD +45",
+        "invuln": "1-13F Full"
+      },
+      "notes": null
+    },
+    {
+      "name": "Joker Trick",
+      "category": "overdrive",
+      "input": "236236S",
+      "nickname": "Doubles up as both a combo ender and fullscreen whiff punish",
+      "frame_data": {
+        "damage": "42, 90",
+        "guard": "All",
+        "startup": "6+1",
+        "active": "Until Hit",
+        "recovery": "Total 48",
+        "on_block": "-16",
+        "on_hit": "HKD +58",
+        "invuln": null
+      },
+      "notes": null
+    }
+  ]
+}

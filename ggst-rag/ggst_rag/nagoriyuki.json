@@ -1,0 +1,557 @@
+{
+  "character": "Nagoriyuki",
+  "moves": [
+    {
+      "name": "5P",
+      "category": "normal",
+      "input": "5P",
+      "nickname": "Fast mash and anti-air tool",
+      "frame_data": {
+        "damage": "26",
+        "guard": "All",
+        "startup": "5",
+        "active": "3",
+        "recovery": "9",
+        "on_block": "0",
+        "on_hit": "+3",
+        "invuln": null
+      },
+      "notes": null
+    },
+    {
+      "name": "5K",
+      "category": "normal",
+      "input": "5K",
+      "nickname": "Powerful tool usable for almost anything",
+      "frame_data": {
+        "damage": "34",
+        "guard": "All",
+        "startup": "7",
+        "active": "2",
+        "recovery": "14",
+        "on_block": "-2",
+        "on_hit": "+1",
+        "invuln": null
+      },
+      "notes": null
+    },
+    {
+      "name": "c.S",
+      "category": "normal",
+      "input": "c.S",
+      "nickname": "Your best friend",
+      "frame_data": {
+        "damage": "40",
+        "guard": "All",
+        "startup": "7",
+        "active": "6",
+        "recovery": "10",
+        "on_block": "+3",
+        "on_hit": "KD +40",
+        "invuln": null
+      },
+      "notes": null
+    },
+    {
+      "name": "f.S",
+      "category": "normal",
+      "input": "f.S",
+      "nickname": "Not disjointed, use with caution",
+      "frame_data": {
+        "damage": "25 / 30 / 35 / 45",
+        "guard": "All",
+        "startup": "16 / 14 / 12 / 12",
+        "active": "3",
+        "recovery": "28",
+        "on_block": "-17",
+        "on_hit": "-14",
+        "invuln": null
+      },
+      "notes": "Versions: Level 1 / Level 2 / Level 3 / Blood Rage, in that order"
+    },
+    {
+      "name": "f.SS",
+      "category": "normal",
+      "input": "f.SS",
+      "nickname": null,
+      "frame_data": {
+        "damage": "25",
+        "guard": "All",
+        "startup": "13",
+        "active": "3",
+        "recovery": "19",
+        "on_block": "-8",
+        "on_hit": "-5",
+        "invuln": null
+      },
+      "notes": "Frame data is Level 1. Damage L2/L3/Blood Rage: 30/35/45. Rekka follow-up from f.S."
+    },
+    {
+      "name": "f.SSS",
+      "category": "normal",
+      "input": "f.SSS",
+      "nickname": null,
+      "frame_data": {
+        "damage": "25",
+        "guard": "All",
+        "startup": "14",
+        "active": "6",
+        "recovery": "35",
+        "on_block": "-22",
+        "on_hit": "HKD +35",
+        "invuln": null
+      },
+      "notes": "Frame data is Level 1. Damage L2/L3/Blood Rage: 30/35/80. Follow-up from f.SS. No special cancel."
+    },
+    {
+      "name": "5H",
+      "category": "normal",
+      "input": "5H",
+      "nickname": "Get really comfortable with the range of #3, as it's a vital tool.",
+      "frame_data": {
+        "damage": "60",
+        "guard": "All (Guard Crush)",
+        "startup": "20",
+        "active": "6",
+        "recovery": "27",
+        "on_block": "-8",
+        "on_hit": "HKD +36",
+        "invuln": null
+      },
+      "notes": "Level 1. L2/L3/BR: dmg 90/120/156, startup 16. BR on-hit HKD +52. No special cancel."
+    },
+    {
+      "name": "5D",
+      "category": "normal",
+      "input": "5D",
+      "nickname": null,
+      "frame_data": {
+        "damage": "50",
+        "guard": "High",
+        "startup": "20",
+        "active": "3",
+        "recovery": "26",
+        "on_block": "-15",
+        "on_hit": "0",
+        "invuln": null
+      },
+      "notes": "Dust Attack. Charged: dmg 62, startup 28, on-block -10, on-hit KD +36."
+    },
+    {
+      "name": "2P",
+      "category": "normal",
+      "input": "2P",
+      "nickname": null,
+      "frame_data": {
+        "damage": "22",
+        "guard": "All",
+        "startup": "6",
+        "active": "3",
+        "recovery": "11",
+        "on_block": "-2",
+        "on_hit": "+1",
+        "invuln": null
+      },
+      "notes": null
+    },
+    {
+      "name": "2K",
+      "category": "normal",
+      "input": "2K",
+      "nickname": "Stop sign in neutral",
+      "frame_data": {
+        "damage": "26",
+        "guard": "Low",
+        "startup": "7",
+        "active": "5",
+        "recovery": "8",
+        "on_block": "-1",
+        "on_hit": "+2",
+        "invuln": "Below Crouch 1-17"
+      },
+      "notes": null
+    },
+    {
+      "name": "2S",
+      "category": "normal",
+      "input": "2S",
+      "nickname": null,
+      "frame_data": {
+        "damage": "32 / 37 / 42 / 54",
+        "guard": "Low",
+        "startup": "12 / 11 / 10 / 10",
+        "active": "4",
+        "recovery": "21",
+        "on_block": "-11",
+        "on_hit": "-8",
+        "invuln": null
+      },
+      "notes": "Values by version: Level 1 / Level 2 / Level 3 / Blood Rage"
+    },
+    {
+      "name": "2H",
+      "category": "normal",
+      "input": "2H",
+      "nickname": null,
+      "frame_data": {
+        "damage": "50 / 80 / 110 / 143",
+        "guard": "All (Guard Crush)",
+        "startup": "19 / 17 / 15 / 15",
+        "active": "7",
+        "recovery": "29",
+        "on_block": "-11",
+        "on_hit": "HKD +48",
+        "invuln": null
+      },
+      "notes": "Values by version: Level 1 / Level 2 / Level 3 / Blood Rage. Anti-air; cannot be special canceled"
+    },
+    {
+      "name": "2D",
+      "category": "normal",
+      "input": "2D",
+      "nickname": null,
+      "frame_data": {
+        "damage": "30",
+        "guard": "Low",
+        "startup": "12",
+        "active": "3",
+        "recovery": "18",
+        "on_block": "-7",
+        "on_hit": "HKD +50",
+        "invuln": null
+      },
+      "notes": null
+    },
+    {
+      "name": "6P",
+      "category": "normal",
+      "input": "6P",
+      "nickname": null,
+      "frame_data": {
+        "damage": "34",
+        "guard": "All",
+        "startup": "12",
+        "active": "5",
+        "recovery": "22",
+        "on_block": "-13",
+        "on_hit": "-10",
+        "invuln": "1-3 Below Crouch 4-17 Low Profile"
+      },
+      "notes": null
+    },
+    {
+      "name": "6K",
+      "category": "normal",
+      "input": "6K",
+      "nickname": "Startup. Mediocre low crush",
+      "frame_data": {
+        "damage": "35",
+        "guard": "Low",
+        "startup": "15",
+        "active": "3",
+        "recovery": "13",
+        "on_block": "-2",
+        "on_hit": "Stagger +7",
+        "invuln": "3-14F Low Crush"
+      },
+      "notes": null
+    },
+    {
+      "name": "6H",
+      "category": "normal",
+      "input": "6H",
+      "nickname": "A critical pressure tool and combo ender",
+      "frame_data": {
+        "damage": "70 / 100 / 130 / 169",
+        "guard": "All (Guard Crush)",
+        "startup": "17 / 16 / 15 / 15",
+        "active": "6",
+        "recovery": "30",
+        "on_block": "-2",
+        "on_hit": "HKD +34",
+        "invuln": null
+      },
+      "notes": "Versoes: Level 1 / Level 2 / Level 3 / Blood Rage. Guard Crush, nao cancela em special."
+    },
+    {
+      "name": "j.P",
+      "category": "normal",
+      "input": "j.P",
+      "nickname": null,
+      "frame_data": {
+        "damage": "20",
+        "guard": "High",
+        "startup": "7",
+        "active": "3",
+        "recovery": "12",
+        "on_block": "+6 (Min. height)",
+        "on_hit": null,
+        "invuln": null
+      },
+      "notes": null
+    },
+    {
+      "name": "j.K",
+      "category": "normal",
+      "input": "j.K",
+      "nickname": null,
+      "frame_data": {
+        "damage": "26",
+        "guard": "High",
+        "startup": "7",
+        "active": "3",
+        "recovery": "19",
+        "on_block": "+8 (Min. height)",
+        "on_hit": null,
+        "invuln": null
+      },
+      "notes": null
+    },
+    {
+      "name": "j.S",
+      "category": "normal",
+      "input": "j.S",
+      "nickname": null,
+      "frame_data": {
+        "damage": "35 / 37 / 39 / 50",
+        "guard": "High",
+        "startup": "13 / 12 / 11 / 11",
+        "active": "3",
+        "recovery": "20",
+        "on_block": "+10 (Min. height)",
+        "on_hit": "+13 (Min. height)",
+        "invuln": null
+      },
+      "notes": "Valores por versao: Level 1 / Level 2 / Level 3 / Blood Rage"
+    },
+    {
+      "name": "j.H",
+      "category": "normal",
+      "input": "j.H",
+      "nickname": null,
+      "frame_data": {
+        "damage": "41 / 43 / 45 / 58",
+        "guard": "High",
+        "startup": "16 / 15 / 14 / 14",
+        "active": "4",
+        "recovery": "23",
+        "on_block": "+13 (Min. height)",
+        "on_hit": "+16 (Min. height)",
+        "invuln": null
+      },
+      "notes": "Valores por versao: Level 1 / Level 2 / Level 3 / Blood Rage"
+    },
+    {
+      "name": "j.D",
+      "category": "normal",
+      "input": "j.D",
+      "nickname": null,
+      "frame_data": {
+        "damage": "55 / 60 / 65 / 84",
+        "guard": "High",
+        "startup": "15 / 13 / 11 / 11",
+        "active": "3",
+        "recovery": "20",
+        "on_hit": "KD",
+        "on_block": "+8 (Min. height)",
+        "invuln": null
+      },
+      "notes": "Valores por versão: Level 1 / 2 / 3 / Blood Rage; on-block é do Level 1"
+    },
+    {
+      "name": "Ground Throw",
+      "category": "universal",
+      "input": "6D / 4D",
+      "nickname": "More range than an average Throw",
+      "frame_data": {
+        "damage": "90",
+        "guard": "Ground Throw",
+        "startup": "2",
+        "active": "3",
+        "recovery": "38",
+        "on_hit": "HKD +41",
+        "on_block": null,
+        "invuln": null
+      },
+      "notes": null
+    },
+    {
+      "name": "Air Throw",
+      "category": "universal",
+      "input": "j.6D / j.4D",
+      "nickname": "Vital air-to-air callout",
+      "frame_data": {
+        "damage": "90",
+        "guard": "Air Throw",
+        "startup": "2",
+        "active": "3",
+        "recovery": "38 or Until Landing+10",
+        "on_hit": "HKD +51 (IAS)",
+        "on_block": null,
+        "invuln": null
+      },
+      "notes": null
+    },
+    {
+      "name": "Note about Nagoriyuki's Special moves",
+      "category": "special",
+      "input": "Note about Nagoriyuki's Special moves",
+      "nickname": null,
+      "frame_data": null,
+      "notes": "Título de seção de nota, sem frame data nem input de golpe na página"
+    },
+    {
+      "name": "Fukyo",
+      "category": "special",
+      "input": "236K / 214K",
+      "nickname": "The glue that binds it all together - Scentless",
+      "frame_data": {
+        "damage": null,
+        "guard": null,
+        "startup": null,
+        "active": null,
+        "recovery": "Total 25 / Total 16",
+        "on_block": null,
+        "on_hit": null,
+        "invuln": "1-25F Above Chest / 1-16F Above Chest"
+      },
+      "notes": "Valores de frame data: 236K / 214K. Command dash, aumenta Blood Gauge."
+    },
+    {
+      "name": "Zarameyuki",
+      "category": "special",
+      "input": "236S",
+      "nickname": "For when you're tired of playing neutral - Grainy Snow",
+      "frame_data": {
+        "damage": "45",
+        "guard": "All",
+        "startup": "18~29",
+        "active": "9",
+        "recovery": "Total 39",
+        "on_block": "+5",
+        "on_hit": "+8",
+        "invuln": "Projectile Clash 12-[17~28]"
+      },
+      "notes": "Projetil; aumenta Blood Gauge."
+    },
+    {
+      "name": "Kamuriyuki",
+      "category": "special",
+      "input": "214H",
+      "nickname": "Gap closer, frame trapper, punisher: A 3 in 1 move! - Mountaintop Snow",
+      "frame_data": {
+        "damage": "50",
+        "guard": "All",
+        "startup": "14",
+        "active": "5",
+        "recovery": "17",
+        "on_block": "-3",
+        "on_hit": "HKD +56",
+        "invuln": "Airborne 5-12 Below Crouch 13-35"
+      },
+      "notes": "Ataque de avanco; aumenta Blood Gauge."
+    },
+    {
+      "name": "Shizuriyuki",
+      "category": "special",
+      "input": "623H",
+      "nickname": "Block and play smart, or die on round start",
+      "frame_data": {
+        "damage": "45 / 55",
+        "guard": "All / High",
+        "startup": "11 / 9",
+        "active": "3 / 6",
+        "recovery": "21 / 29",
+        "on_block": "-7 / -16",
+        "on_hit": "HKD +67 / HKD +23",
+        "invuln": "Below Crouch 1-13"
+      },
+      "notes": "Rekka de 2 hits; valores: 623H / 623HH (follow-up). Aumenta Blood Gauge."
+    },
+    {
+      "name": "Bloodsucking Universe",
+      "category": "special",
+      "input": "623P",
+      "nickname": "You're not winning when you're hungry",
+      "frame_data": {
+        "startup": "7",
+        "active": "2",
+        "recovery": "48",
+        "damage": "80/90/100",
+        "guard": "Ground Throw",
+        "on_hit": "HKD +36",
+        "on_block": null,
+        "invuln": null
+      },
+      "notes": "Command grab; drains 1.5 bars of Blood on hit and heals Nagoriyuki"
+    },
+    {
+      "name": "Yukimoyoi",
+      "category": "special",
+      "input": "214S",
+      "nickname": "Swipe once, pay later",
+      "frame_data": {
+        "startup": "29",
+        "active": "4",
+        "recovery": "9",
+        "damage": "61",
+        "guard": "Low",
+        "on_hit": "HKD +57",
+        "on_block": "+6",
+        "invuln": null
+      },
+      "notes": "Grants a unique install that alters the Blood gauge; half-screen blood explosion"
+    },
+    {
+      "name": "Blood Rage",
+      "category": "special",
+      "input": "Automatically when Blood Gauge is full",
+      "nickname": "Now pray they got hit by the explosion",
+      "frame_data": {
+        "startup": "4+(38 Flash)+3",
+        "active": "10",
+        "recovery": "70",
+        "damage": "0",
+        "guard": "All (Guard Crush)",
+        "on_hit": "KD (+36)",
+        "on_block": "-12",
+        "invuln": "1-16F Full"
+      },
+      "notes": "BR Activation data; BR Deactivation: startup 1+(59 Flash), recovery 0, invuln 1F Full"
+    },
+    {
+      "name": "Wasureyuki",
+      "category": "overdrive",
+      "input": "632146S",
+      "nickname": null,
+      "frame_data": {
+        "startup": "7+(173 Flash)+2",
+        "active": "2",
+        "recovery": "54",
+        "damage": "65, 2×17, 52 [65]",
+        "guard": "All",
+        "on_hit": "HKD +39 [HKD +73]",
+        "on_block": "-39",
+        "invuln": "1-10F Full"
+      },
+      "notes": "Invincible; reduces Blood Gauge; cinematic if first hit connects up close"
+    },
+    {
+      "name": "Zansetsu",
+      "category": "overdrive",
+      "input": "632146H",
+      "nickname": "Lingering Snow",
+      "frame_data": {
+        "damage": "200",
+        "guard": "All",
+        "startup": "11+(58 Flash)+10",
+        "active": "6",
+        "recovery": "80",
+        "on_block": "-66",
+        "on_hit": "HKD +15",
+        "invuln": "1-26F Full"
+      },
+      "notes": "Only during Blood Rage; exits Blood Rage after recovery"
+    }
+  ]
+}
